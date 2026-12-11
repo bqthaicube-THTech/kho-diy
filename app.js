@@ -81,9 +81,13 @@ async function loadCatalog() {
 function sub(ref, cb, label) {
   return ref.onSnapshot(snap => { cb(snap); S.loaded = true; render(true); }, err => { S.err = (label || '') + ': ' + (err && err.message || err); render(true); });
 }
+const PUBLIC_VIEWS = ['kho', 'linh-kien'];
+const publicView = v => PUBLIC_VIEWS.includes(v) || v.startsWith('sp-');
 async function boot() {
+  S.static = !(window.claude && window.claude.use);
   render();
-  loadCatalog(); loadVideos(); loadLinks();
+  if (S.static) $$('nav.main a').forEach(a => (a.hidden = !PUBLIC_VIEWS.includes(a.dataset.v)));
+  loadCatalog(); if (!S.static) { loadVideos(); loadLinks(); }
   const timer = setTimeout(() => { if (!S.loaded) { S.err = 'Chưa nhận được dữ liệu sau 10 giây. Hãy mở trang trong Claude khi đã đăng nhập.'; render(); } }, 10000);
   if (!window.claude || !window.claude.use) { clearTimeout(timer); return bootStatic(); }
   const [db, user] = await Promise.all([claude.use('db'), claude.use('user')]);
@@ -108,12 +112,11 @@ async function boot() {
 async function bootStatic() {
   S.static = true;
   $('#who').textContent = 'Bản công khai';
-  $$('nav.main a[data-v="them"]').forEach(a => (a.hidden = true));
   try {
     const r = await fetch('data/live.json', { cache: 'no-cache' });
     if (!r.ok) throw new Error('HTTP ' + r.status);
     const d = await r.json();
-    S.dbItems = d.items || []; S.dbVideos = d.videos || []; S.sources = d.sources || []; S.scans = d.scans || [];
+    S.dbItems = d.items || [];
     S.exportedAt = d.exportedAt || '';
     const f = $('footer .wrap'); if (f && S.exportedAt) f.append(' Dữ liệu cập nhật lúc ' + fmtTime(S.exportedAt) + '.');
     S.loaded = true; merge(); render(true);
@@ -132,6 +135,7 @@ let lastView = null;
 window.addEventListener('hashchange', () => render());
 function setHash(h) { if (location.hash !== h) { location.hash = h; } }
 function render(fromData) {
+  if (S.static && !publicView(C.parseHash(location.hash).view)) history.replaceState(null, '', '#kho');
   const { view, filters } = C.parseHash(location.hash);
   $$('nav.main a').forEach(a => { if (a.dataset.v === view) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
   const isList = ['kho', 'linh-kien', 'thanh-pham'].includes(view);
@@ -174,7 +178,7 @@ function viewList(view, f) {
      <h1>Kho linh kiện và thành phẩm tự làm</h1>
      <p class="lead">Tra theo mã viết liền hoặc có gạch, tên tiếng Việt, Anh hay Trung, hãng và chủ đề. Mỗi thông số đi kèm nguồn đã đối chiếu.</p>
      <p><a class="btn" href="#linh-kien--cd-linh-kien-co-ban">Linh kiện, mạch, module cơ bản (${pub.filter(i => i.tier === 'co-ban').length})</a></p>
-     <div class="stats"><div class="stat"><b>${pub.filter(i => i.kind === 'component').length.toLocaleString('vi-VN')}</b><span>linh kiện</span></div><div class="stat"><b>${pub.filter(i => i.kind === 'build').length}</b><span>thành phẩm</span></div><div class="stat"><b>${S.sources.filter(s => s.enabled).length}</b><span>nguồn đang theo dõi</span></div></div>
+     <div class="stats"><div class="stat"><b>${pub.filter(i => i.kind === 'component').length.toLocaleString('vi-VN')}</b><span>linh kiện</span></div><div class="stat"><b>${pub.filter(i => i.kind === 'build').length}</b><span>thành phẩm</span></div>${S.static ? '' : `<div class="stat"><b>${S.sources.filter(s => s.enabled).length}</b><span>nguồn đang theo dõi</span></div>`}</div>
     </div><div class="heroart">${art({ id: 'hero', image: { motif: 'board' }, codes: ['KHO-DIY'] })}<span class="tag">Minh họa</span></div></div></section>` : '';
   return `${hero}<section class="wrap band">${view !== 'kho' ? `<h1>${title}</h1>` : ''}
    <div class="toolbar" role="search">
@@ -202,7 +206,7 @@ function renderList(view, f) {
   const shown = rows.slice(0, S.limit);
   if (S.catalogState) $('#count').textContent += ' · ' + S.catalogState;
   $('#list').innerHTML = rows.length ? `<div class="grid">${shown.map(r => card(r.it, f.q)).join('')}</div>${rows.length > shown.length ? `<p style="text-align:center;margin-top:18px"><button class="ghost" id="more">Xem thêm (còn ${rows.length - shown.length})</button></p>` : ''}`
-    : `<div class="empty">${S.loaded ? (view === 'thanh-pham' && !f.q ? 'Chưa có thành phẩm nào. <a href="#them">Thêm thành phẩm đầu tiên</a>.' : 'Không có mục khớp. Thử mã viết liền, tên tiếng Anh, hoặc <a href="' + esc(C.buildHash('radar', { q: f.q })) + '">tra SourceRadar</a>.') : 'Đang tải…'}</div>`;
+    : `<div class="empty">${S.loaded ? (view === 'thanh-pham' && !f.q ? 'Chưa có thành phẩm nào. <a href="#them">Thêm thành phẩm đầu tiên</a>.' : (S.static ? 'Không có mục khớp. Thử mã viết liền hoặc tên tiếng Anh.' : 'Không có mục khớp. Thử mã viết liền, tên tiếng Anh, hoặc <a href="' + esc(C.buildHash('radar', { q: f.q })) + '">tra SourceRadar</a>.')) : 'Đang tải…'}</div>`;
 }
 function why(it, q) {
   if (!q) return '';
@@ -252,7 +256,7 @@ function viewDetail(id) {
   const term = (it.codes && it.codes[0]) || it.nameEn;
   const img = https(it.image?.sourceUrl);
   return `<section class="wrap band">
-  <p class="meta"><a href="#${it.kind === 'build' ? 'thanh-pham' : 'linh-kien'}">${esc(KIND[it.kind])}</a> › ${esc(it.nameVi || it.nameEn)}</p>
+  <p class="meta"><a href="#${it.kind === 'build' ? (S.static ? 'kho' : 'thanh-pham') : 'linh-kien'}">${esc(KIND[it.kind])}</a> › ${esc(it.nameVi || it.nameEn)}</p>
   ${it.status === 'hidden' ? '<div class="note hot">Mục đang ẩn: chỉ chủ sở hữu nhìn thấy.</div>' : ''}
   <div class="detail"><div>
    <div class="heroart">${picture(it)}</div>
