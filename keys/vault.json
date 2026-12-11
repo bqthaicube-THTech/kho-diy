@@ -1,0 +1,26 @@
+{
+ "version": 1,
+ "repo": "bqthaicube-THTech/kho-diy",
+ "createdAt": "2026-12-11T09:37:08.148Z",
+ "updatedAt": "2026-12-11T09:37:08.148Z",
+ "password": {
+  "kdf": "PBKDF2-SHA256",
+  "salt": "qxyJLLlhX+ZxJ8htdeHdPw==",
+  "iterations": 600000,
+  "box": {
+   "alg": "A256GCM",
+   "iv": "pTcmrAYaYjTJiBof",
+   "ct": "wookRLHM5C9TpDvpg3oGDr13YslfL850uez5At2PBEStzmEqsmM/oK9UQ73VB2rQ"
+  }
+ },
+ "scanner": {
+  "alg": "RSA-OAEP-256",
+  "kid": "scanner-2026-12-11",
+  "ct": "ldM0jENV/hECYf6xZhQ+CGRevHWDr13tSzfcUr16cxLu1JuLv/KeG0MyfxwouXmY0EEGTFzSTFeCa1GaWXhBF95mO/MaRMrJwBcJPfXIKrHs/kcBWU4ZQD6yBxxjwsO8u0w8jelPLOROu4W6ltkP2wMs0Tb7W6PnviyXpuajAtn6tqlGpY3uM4zvu58P8/cNZhb3xjUoM47YgwcGobPjCGxvEFO+hGLlz6n4tLvDBUTha2u3DIZxxijT8wCsDQ4WMOT4tdt70wr7SSu9cXjzItmTXukkenKnHhRoIaRMGHXjvQobHS8VAEW4+N9W+EQmC6ujrPI/ds34FLjNWrBV4Aezj3I/SVxArhFdmnUXrVlX+67wb/wqxSLEkrsAl5tDAR8pJkLskGNdJ2O+bhPqHu3OMH9UzxtJ8MIbaeEiOCOUkHcW5UM/krMuwAOIFeqaQpoXwrldtGBvRnrZBXx50WYgzFVCw0e8rgwgNShfdoLoCweGxYdvd7E/sEIrdXOy"
+ },
+ "token": {
+  "alg": "A256GCM",
+  "iv": "3LGNLJZUDbsrVwci",
+  "ct": "tvk4QXyiZDBfmsFV8JQcXbJHZEbV24Nog+uEqfjaX2wu19bqLQxwGLhrwh881ZUHWAKFWYcM2XrNQUSzwxswquS0lyu+SlkF1RbtbUxPL1oL7FoTyp35JRSraKNk2FtNcFEJ6BTBVv/j98SRlyim"
+ }
+}
