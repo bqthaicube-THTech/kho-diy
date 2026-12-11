@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kho DIY</title>
+<meta name="claude:search" content="Kho DIY là kho tra cứu linh kiện điện tử mới và thành phẩm tự làm, có tìm kiếm theo mã, hãng, chủ đề bằng tiếng Việt, Anh và Trung. Mỗi mục có thông số kèm nguồn, ngày phát hiện và ngày công bố tách riêng, liên kết có mức liên quan. Chủ sở hữu duyệt hàng chờ từ bộ quét nguồn, ẩn và khôi phục mục. Giao diện kỹ thuật tông xanh kiểu bản vẽ mạch.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="top">
+ <div class="wrap bar">
+  <a class="logo" href="#kho" aria-label="Kho DIY, trang chủ">
+   <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect x="3" y="3" width="24" height="24" rx="5" fill="none" stroke="#fff" stroke-width="2"/><path d="M9 3v6h6M21 27v-6h-6M3 15h6M27 15h-6" stroke="#9fc0ff" stroke-width="2" fill="none"/><circle cx="15" cy="15" r="3" fill="#ff5a36"/></svg>
+   Kho DIY
+  </a>
+  <nav class="main" aria-label="Điều hướng chính">
+   <a href="#kho" data-v="kho">Kho DIY</a>
+   <a href="#linh-kien" data-v="linh-kien">Linh kiện mới</a>
+   <a href="#thanh-pham" data-v="thanh-pham">DIY hoàn thiện</a>
+   <a href="#video" data-v="video">Video DIY</a>
+   <a href="#tong-hop" data-v="tong-hop">Tổng hợp nguồn</a>
+   <a href="#nguon" data-v="nguon">Nguồn theo dõi</a>
+   <a href="#radar" data-v="radar">Tra cứu SourceRadar</a>
+   <a href="#them" data-v="them">Thêm thành phẩm</a>
+   <a href="#duyet" data-v="duyet" class="own" hidden>Duyệt</a>
+  </nav>
+  <span class="who" id="who">Đang kết nối…</span>
+ </div>
+</header>
+<main id="view"><div class="wrap band"><p class="meta">Đang tải kho dữ liệu…</p></div></main>
+<footer><div class="wrap">Kho DIY · bản riêng tư dùng thử. Thông số chỉ hiển thị khi có nguồn kiểm chứng; ảnh là minh họa có nhãn trừ khi ghi rõ ảnh nguồn.</div></footer>
+<script src="core.js"></script>
+<script src="art.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

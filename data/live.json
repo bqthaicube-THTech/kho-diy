@@ -1,0 +1,1361 @@
+{
+ "exportedAt": "2026-12-11T01:50:58Z",
+ "items": [
+  {
+   "brand": "Arduino",
+   "chip": "Renesas RA4M1",
+   "codes": [
+    "UNO R4 Minima"
+   ],
+   "dates": {
+    "announcedAt": {
+     "date": "2023-06-26",
+     "sourceLabel": "Arduino Blog, ngày trong đường dẫn bài ra mắt",
+     "sourceUrl": "https://blog.arduino.cc/2023/06/26/uno-r4-the-new-dimension-of-making/"
+    },
+    "discoveredAt": {
+     "date": "2026-12-08",
+     "evidence": "Nhập khi khởi tạo kho"
+    }
+   },
+   "examples": [
+    "Tạo sóng âm bằng DAC 12 bit",
+    "Đọc 6 cảm biến analog"
+   ],
+   "function": "Bo vi điều khiển khổ UNO quen thuộc, giữ tương thích shield, nâng bộ nhớ và tốc độ.",
+   "image": {
+    "kind": "illustration",
+    "label": "Minh họa bo mạch, không phải ảnh sản phẩm",
+    "motif": "uno"
+   },
+   "keywords": {
+    "en": [
+     "arduino uno r4",
+     "ra4m1 board",
+     "uno minima"
+    ],
+    "vi": [
+     "arduino uno đời 4",
+     "mạch arduino",
+     "bo học lập trình"
+    ],
+    "zh": [
+     "Arduino UNO R4 开发板",
+     "瑞萨 RA4M1"
+    ]
+   },
+   "kind": "component",
+   "links": [
+    {
+     "label": "Tài liệu kỹ thuật Arduino",
+     "relevance": "chinh-xac",
+     "type": "maker",
+     "url": "https://docs.arduino.cc/hardware/uno-r4-minima/"
+    },
+    {
+     "label": "Bài ra mắt UNO R4 trên Arduino Blog",
+     "relevance": "chinh-xac",
+     "type": "project",
+     "url": "https://blog.arduino.cc/2023/06/26/uno-r4-the-new-dimension-of-making/"
+    },
+    {
+     "label": "Tin trên Hackster",
+     "relevance": "lien-quan",
+     "type": "project",
+     "url": "https://www.hackster.io/news/arduino-launches-its-uno-r4-boards-with-surprise-features-including-an-led-matrix-dba18b15d5f2"
+    }
+   ],
+   "nameEn": "Arduino UNO R4 Minima",
+   "nameVi": "Bo Arduino UNO R4 Minima",
+   "principle": "RA4M1 chạy chương trình nạp qua USB-C; có DAC 12 bit, ADC tới 14 bit; nguồn VIN 6–24 V qua mạch hạ áp.",
+   "related": [
+    {
+     "id": "arduino-uno-r4-wifi",
+     "note": "Bo khác, cùng chip RA4M1, thêm ESP32-S3 và ma trận LED"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "checkedAt": "2026-12-08",
+     "fields": [
+      "Vi điều khiển",
+      "Xung nhịp",
+      "Bộ nhớ",
+      "Điện áp",
+      "I/O",
+      "USB"
+     ],
+     "title": "UNO R4 Minima | Arduino Documentation",
+     "url": "https://docs.arduino.cc/hardware/uno-r4-minima/"
+    },
+    {
+     "checkedAt": "2026-12-08",
+     "fields": [
+      "Giá"
+     ],
+     "title": "Arduino Launches Its UNO R4 Boards",
+     "url": "https://www.hackster.io/news/arduino-launches-its-uno-r4-boards-with-surprise-features-including-an-led-matrix-dba18b15d5f2"
+    }
+   ],
+   "specs": [
+    {
+     "label": "Vi điều khiển",
+     "source": "https://docs.arduino.cc/hardware/uno-r4-minima/",
+     "value": "Renesas RA4M1 (Arm Cortex-M4)"
+    },
+    {
+     "label": "Xung nhịp",
+     "source": "https://docs.arduino.cc/hardware/uno-r4-minima/",
+     "value": "48 MHz"
+    },
+    {
+     "label": "Flash / SRAM / EEPROM",
+     "source": "https://docs.arduino.cc/hardware/uno-r4-minima/",
+     "value": "256 kB / 32 kB / 8 kB"
+    },
+    {
+     "label": "Điện áp hoạt động",
+     "source": "https://docs.arduino.cc/hardware/uno-r4-minima/",
+     "value": "5 V"
+    },
+    {
+     "label": "VIN",
+     "source": "https://docs.arduino.cc/hardware/uno-r4-minima/",
+     "value": "6–24 V"
+    },
+    {
+     "label": "I/O",
+     "source": "https://docs.arduino.cc/hardware/uno-r4-minima/",
+     "value": "14 số, 6 analog (tới 14 bit), DAC 12 bit"
+    },
+    {
+     "label": "Cổng USB",
+     "source": "https://docs.arduino.cc/hardware/uno-r4-minima/",
+     "value": "USB-C"
+    },
+    {
+     "label": "Giá lúc ra mắt",
+     "source": "https://www.hackster.io/news/arduino-launches-its-uno-r4-boards-with-surprise-features-including-an-led-matrix-dba18b15d5f2",
+     "value": "20 USD"
+    }
+   ],
+   "status": "published",
+   "summary": "Bo UNO đời R4 bản cơ bản, dùng Renesas RA4M1 (Arm Cortex-M4) và cổng USB-C.",
+   "topics": [
+    "Vi điều khiển",
+    "Arm",
+    "Bo phát triển",
+    "Học tập"
+   ],
+   "uses": "Học Arduino, dự án dùng shield UNO, phát âm thanh qua DAC.",
+   "id": "arduino-uno-r4-minima"
+  },
+  {
+   "brand": "Arduino",
+   "chip": "Renesas RA4M1",
+   "codes": [
+    "UNO R4 WiFi"
+   ],
+   "dates": {
+    "announcedAt": {
+     "date": "2023-06-26",
+     "sourceLabel": "Arduino Blog, ngày trong đường dẫn bài ra mắt",
+     "sourceUrl": "https://blog.arduino.cc/2023/06/26/uno-r4-the-new-dimension-of-making/"
+    },
+    "discoveredAt": {
+     "date": "2026-12-08",
+     "evidence": "Nhập khi khởi tạo kho"
+    }
+   },
+   "examples": [
+    "Hiện biểu tượng trạng thái mạng trên ma trận LED",
+    "Gửi số liệu cảm biến lên dịch vụ đám mây"
+   ],
+   "function": "Bo UNO có kết nối không dây và màn hiển thị LED ngay trên bo.",
+   "image": {
+    "kind": "illustration",
+    "label": "Minh họa bo mạch, không phải ảnh sản phẩm",
+    "motif": "uno"
+   },
+   "keywords": {
+    "en": [
+     "arduino uno r4 wifi",
+     "led matrix arduino",
+     "esp32-s3 coprocessor"
+    ],
+    "vi": [
+     "arduino wifi",
+     "arduino ma trận led",
+     "uno đời 4 không dây"
+    ],
+    "zh": [
+     "Arduino UNO R4 WiFi",
+     "LED 点阵 开发板"
+    ]
+   },
+   "kind": "component",
+   "links": [
+    {
+     "label": "Tài liệu kỹ thuật Arduino",
+     "relevance": "chinh-xac",
+     "type": "maker",
+     "url": "https://docs.arduino.cc/hardware/uno-r4-wifi/"
+    },
+    {
+     "label": "Tin của Espressif về ESP32-S3 trên UNO R4 WiFi",
+     "relevance": "chinh-xac",
+     "type": "project",
+     "url": "https://www.espressif.com/en/news/UNO_R4_WiFi_ESP32-S3"
+    },
+    {
+     "label": "Bài ra mắt UNO R4 trên Arduino Blog",
+     "relevance": "chinh-xac",
+     "type": "project",
+     "url": "https://blog.arduino.cc/2023/06/26/uno-r4-the-new-dimension-of-making/"
+    }
+   ],
+   "nameEn": "Arduino UNO R4 WiFi",
+   "nameVi": "Bo Arduino UNO R4 WiFi",
+   "principle": "RA4M1 chạy ứng dụng; ESP32-S3 là bộ đồng xử lý lo Wi-Fi và Bluetooth LE, nạp riêng qua header; ma trận LED 12×8 điều khiển từ RA4M1.",
+   "related": [
+    {
+     "id": "arduino-uno-r4-minima",
+     "note": "Bo khác, cùng chip RA4M1, không có Wi-Fi"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "checkedAt": "2026-12-08",
+     "fields": [
+      "Vi điều khiển",
+      "Bộ nhớ",
+      "Ma trận LED",
+      "Điện áp",
+      "DAC"
+     ],
+     "title": "UNO R4 WiFi | Arduino Documentation",
+     "url": "https://docs.arduino.cc/hardware/uno-r4-wifi/"
+    },
+    {
+     "checkedAt": "2026-12-08",
+     "fields": [
+      "Đồng xử lý không dây"
+     ],
+     "title": "Espressif: UNO R4 WiFi with ESP32-S3",
+     "url": "https://www.espressif.com/en/news/UNO_R4_WiFi_ESP32-S3"
+    },
+    {
+     "checkedAt": "2026-12-08",
+     "fields": [
+      "Giá"
+     ],
+     "title": "Arduino Launches Its UNO R4 Boards",
+     "url": "https://www.hackster.io/news/arduino-launches-its-uno-r4-boards-with-surprise-features-including-an-led-matrix-dba18b15d5f2"
+    }
+   ],
+   "specs": [
+    {
+     "label": "Vi điều khiển",
+     "source": "https://docs.arduino.cc/hardware/uno-r4-wifi/",
+     "value": "Renesas RA4M1 (Arm Cortex-M4), 48 MHz"
+    },
+    {
+     "label": "Flash / SRAM",
+     "source": "https://docs.arduino.cc/hardware/uno-r4-wifi/",
+     "value": "256 kB / 32 kB"
+    },
+    {
+     "label": "Đồng xử lý không dây",
+     "source": "https://www.espressif.com/en/news/UNO_R4_WiFi_ESP32-S3",
+     "value": "ESP32-S3 (Wi-Fi, Bluetooth LE)"
+    },
+    {
+     "label": "Ma trận LED",
+     "source": "https://docs.arduino.cc/hardware/uno-r4-wifi/",
+     "value": "12×8"
+    },
+    {
+     "label": "Điện áp hoạt động",
+     "source": "https://docs.arduino.cc/hardware/uno-r4-wifi/",
+     "value": "5 V"
+    },
+    {
+     "label": "VIN",
+     "source": "https://docs.arduino.cc/hardware/uno-r4-wifi/",
+     "value": "6–24 V"
+    },
+    {
+     "label": "DAC",
+     "source": "https://docs.arduino.cc/hardware/uno-r4-wifi/",
+     "value": "12 bit"
+    },
+    {
+     "label": "Giá lúc ra mắt",
+     "source": "https://www.hackster.io/news/arduino-launches-its-uno-r4-boards-with-surprise-features-including-an-led-matrix-dba18b15d5f2",
+     "value": "27,50 USD"
+    }
+   ],
+   "status": "published",
+   "summary": "UNO R4 có thêm ESP32-S3 làm bộ đồng xử lý Wi-Fi/Bluetooth và ma trận LED 12×8.",
+   "topics": [
+    "Vi điều khiển",
+    "Wi-Fi",
+    "Bluetooth LE",
+    "Arm",
+    "Bo phát triển",
+    "Học tập"
+   ],
+   "uses": "Dự án IoT trên khổ UNO, hiển thị trạng thái bằng ma trận LED.",
+   "id": "arduino-uno-r4-wifi"
+  },
+  {
+   "brand": "Espressif",
+   "chip": "ESP32-C3",
+   "codes": [
+    "ESP32-C3"
+   ],
+   "dates": {
+    "announcedAt": null,
+    "discoveredAt": {
+     "date": "2026-12-08",
+     "evidence": "Nhập khi khởi tạo kho, đối chiếu trang hãng"
+    }
+   },
+   "examples": [
+    "Cảm biến nhiệt độ gửi số liệu lên máy chủ qua Wi-Fi",
+    "Công tắc relay điều khiển từ điện thoại qua Bluetooth LE"
+   ],
+   "function": "Xử lý chương trình nhúng và kết nối không dây Wi-Fi, Bluetooth LE trong một chip.",
+   "image": {
+    "kind": "illustration",
+    "label": "Minh họa chip, không phải ảnh sản phẩm",
+    "motif": "chip"
+   },
+   "keywords": {
+    "en": [
+     "microcontroller",
+     "wifi soc",
+     "bluetooth low energy",
+     "risc-v"
+    ],
+    "vi": [
+     "vi điều khiển",
+     "chip wifi",
+     "bluetooth năng lượng thấp",
+     "lõi RISC-V"
+    ],
+    "zh": [
+     "微控制器",
+     "无线芯片",
+     "低功耗蓝牙"
+    ]
+   },
+   "kind": "component",
+   "links": [
+    {
+     "label": "Trang SoC ESP32-C3 của Espressif",
+     "relevance": "chinh-xac",
+     "type": "maker",
+     "url": "https://www.espressif.com/en/products/socs/esp32-c3"
+    }
+   ],
+   "nameEn": "ESP32-C3 SoC",
+   "nameVi": "Vi điều khiển ESP32-C3",
+   "principle": "Lõi RISC-V 32 bit chạy firmware từ flash ngoài; khối vô tuyến tích hợp lo phần Wi-Fi và Bluetooth LE, ngoại vi GPIO cấu hình được nối cảm biến và cơ cấu chấp hành.",
+   "related": [
+    {
+     "id": "esp32-c3-devkitm-1",
+     "note": "Bo dùng chip này"
+    },
+    {
+     "id": "esp32-c3-devkitc-02",
+     "note": "Bo dùng chip này"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "checkedAt": "2026-12-08",
+     "fields": [
+      "Lõi CPU",
+      "Xung nhịp",
+      "SRAM",
+      "Không dây",
+      "GPIO"
+     ],
+     "title": "ESP32-C3 | Espressif",
+     "url": "https://www.espressif.com/en/products/socs/esp32-c3"
+    }
+   ],
+   "specs": [
+    {
+     "label": "Lõi CPU",
+     "source": "https://www.espressif.com/en/products/socs/esp32-c3",
+     "value": "RISC-V 32 bit, lõi đơn"
+    },
+    {
+     "label": "Xung nhịp tối đa",
+     "source": "https://www.espressif.com/en/products/socs/esp32-c3",
+     "value": "160 MHz"
+    },
+    {
+     "label": "SRAM trong",
+     "source": "https://www.espressif.com/en/products/socs/esp32-c3",
+     "value": "400 KB"
+    },
+    {
+     "label": "Không dây",
+     "source": "https://www.espressif.com/en/products/socs/esp32-c3",
+     "value": "Wi-Fi 4, Bluetooth 5 (LE)"
+    },
+    {
+     "label": "GPIO",
+     "source": "https://www.espressif.com/en/products/socs/esp32-c3",
+     "value": "22 chân cấu hình được"
+    }
+   ],
+   "status": "published",
+   "summary": "SoC lõi đơn RISC-V có Wi-Fi và Bluetooth LE, dùng làm bộ não cho bo phát triển và module IoT.",
+   "topics": [
+    "Wi-Fi",
+    "Bluetooth LE",
+    "RISC-V",
+    "Vi điều khiển",
+    "IoT"
+   ],
+   "uses": "Thiết bị IoT nhỏ, công tắc thông minh, cảm biến gửi dữ liệu qua Wi-Fi, cấu hình qua Bluetooth LE.",
+   "id": "esp32-c3"
+  },
+  {
+   "brand": "Espressif",
+   "chip": "ESP32-C3",
+   "codes": [
+    "ESP32-C3-DevKitC-02"
+   ],
+   "dates": {
+    "announcedAt": null,
+    "discoveredAt": {
+     "date": "2026-12-08",
+     "evidence": "Nhập khi khởi tạo kho, đối chiếu hướng dẫn của hãng"
+    }
+   },
+   "examples": [
+    "Thử tầm phủ Wi-Fi với anten PCB của module"
+   ],
+   "function": "Đưa chân của module ESP32-C3-WROOM-02 ra header, cấp nguồn và nạp chương trình qua USB.",
+   "image": {
+    "kind": "illustration",
+    "label": "Minh họa bo mạch, không phải ảnh sản phẩm",
+    "motif": "board"
+   },
+   "keywords": {
+    "en": [
+     "dev board",
+     "esp32 c3 wroom"
+    ],
+    "vi": [
+     "bo mạch ESP32 C3",
+     "kit phát triển WROOM"
+    ],
+    "zh": [
+     "开发板",
+     "ESP32-C3 开发板"
+    ]
+   },
+   "kind": "component",
+   "links": [
+    {
+     "label": "Hướng dẫn sử dụng của Espressif",
+     "relevance": "chinh-xac",
+     "type": "maker",
+     "url": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32c3/esp32-c3-devkitc-02/user_guide.html"
+    }
+   ],
+   "nameEn": "ESP32-C3-DevKitC-02",
+   "nameVi": "Bo phát triển ESP32-C3-DevKitC-02",
+   "principle": "Giống DevKitM-1 về cầu USB-UART, nhưng dùng module WROOM-02 lớn hơn có anten PCB trên module.",
+   "related": [
+    {
+     "id": "esp32-c3",
+     "note": "Chip chính"
+    },
+    {
+     "id": "esp32-c3-devkitm-1",
+     "note": "Bo khác, cùng chip, khác module"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "checkedAt": "2026-12-08",
+     "fields": [
+      "Module",
+      "Flash",
+      "Anten",
+      "LED"
+     ],
+     "title": "ESP32-C3-DevKitC-02 User Guide",
+     "url": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32c3/esp32-c3-devkitc-02/user_guide.html"
+    }
+   ],
+   "specs": [
+    {
+     "label": "Module",
+     "source": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32c3/esp32-c3-devkitc-02/user_guide.html",
+     "value": "ESP32-C3-WROOM-02"
+    },
+    {
+     "label": "Flash",
+     "source": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32c3/esp32-c3-devkitc-02/user_guide.html",
+     "value": "4 MB"
+    },
+    {
+     "label": "Anten",
+     "source": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32c3/esp32-c3-devkitc-02/user_guide.html",
+     "value": "Anten PCB trên module"
+    },
+    {
+     "label": "LED",
+     "source": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32c3/esp32-c3-devkitc-02/user_guide.html",
+     "value": "LED RGB định địa chỉ trên GPIO8"
+    }
+   ],
+   "status": "published",
+   "summary": "Bo phát triển gắn module ESP32-C3-WROOM-02 với anten PCB.",
+   "topics": [
+    "Wi-Fi",
+    "Bluetooth LE",
+    "RISC-V",
+    "Bo phát triển"
+   ],
+   "uses": "Mẫu thử sản phẩm dự định dùng module WROOM-02.",
+   "id": "esp32-c3-devkitc-02"
+  },
+  {
+   "brand": "Espressif",
+   "chip": "ESP32-C3",
+   "codes": [
+    "ESP32-C3-DevKitM-1"
+   ],
+   "dates": {
+    "announcedAt": null,
+    "discoveredAt": {
+     "date": "2026-12-08",
+     "evidence": "Nhập khi khởi tạo kho, đối chiếu hướng dẫn của hãng"
+    }
+   },
+   "examples": [
+    "Nháy LED RGB trên GPIO8",
+    "Gửi dữ liệu cảm biến qua Wi-Fi"
+   ],
+   "function": "Đưa chân của module ESP32-C3-MINI-1 ra header, cấp nguồn và nạp chương trình qua USB.",
+   "image": {
+    "kind": "illustration",
+    "label": "Minh họa bo mạch, không phải ảnh sản phẩm",
+    "motif": "board"
+   },
+   "keywords": {
+    "en": [
+     "dev board",
+     "development kit",
+     "esp32 c3 mini"
+    ],
+    "vi": [
+     "bo mạch ESP32 C3",
+     "kit phát triển",
+     "mạch nạp USB"
+    ],
+    "zh": [
+     "开发板",
+     "ESP32-C3 开发板"
+    ]
+   },
+   "kind": "component",
+   "links": [
+    {
+     "label": "Hướng dẫn sử dụng của Espressif",
+     "relevance": "chinh-xac",
+     "type": "maker",
+     "url": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32c3/esp32-c3-devkitm-1/user_guide.html"
+    },
+    {
+     "label": "Tài liệu bo (PDF, Mouser)",
+     "relevance": "chinh-xac",
+     "type": "datasheet",
+     "url": "https://mouser.com/pdfDocs/ESP32-C3-DevKitM-1.pdf"
+    },
+    {
+     "label": "Trang bo trong tài liệu Arduino-ESP32",
+     "relevance": "lien-quan",
+     "type": "project",
+     "url": "https://docs.espressif.com/projects/arduino-esp32/en/latest/boards/ESP32-C3-DevKitM-1.html"
+    }
+   ],
+   "nameEn": "ESP32-C3-DevKitM-1",
+   "nameVi": "Bo phát triển ESP32-C3-DevKitM-1",
+   "principle": "Cầu USB-UART chuyển dữ liệu từ máy tính sang cổng UART của chip để nạp firmware và xem log; module bên trên chứa chip, flash và anten.",
+   "related": [
+    {
+     "id": "esp32-c3",
+     "note": "Chip chính"
+    },
+    {
+     "id": "esp32-c3-devkitc-02",
+     "note": "Bo khác, cùng chip, khác module"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "checkedAt": "2026-12-08",
+     "fields": [
+      "Module",
+      "Flash",
+      "Cầu USB-UART",
+      "LED"
+     ],
+     "title": "ESP32-C3-DevKitM-1 User Guide",
+     "url": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32c3/esp32-c3-devkitm-1/user_guide.html"
+    }
+   ],
+   "specs": [
+    {
+     "label": "Module",
+     "source": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32c3/esp32-c3-devkitm-1/user_guide.html",
+     "value": "ESP32-C3-MINI-1"
+    },
+    {
+     "label": "Flash",
+     "source": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32c3/esp32-c3-devkitm-1/user_guide.html",
+     "value": "4 MB (trong module)"
+    },
+    {
+     "label": "Cầu USB-UART",
+     "source": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32c3/esp32-c3-devkitm-1/user_guide.html",
+     "value": "Tối đa 3 Mbps"
+    },
+    {
+     "label": "LED",
+     "source": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32c3/esp32-c3-devkitm-1/user_guide.html",
+     "value": "LED RGB định địa chỉ trên GPIO8"
+    }
+   ],
+   "status": "published",
+   "summary": "Bo phát triển cỡ nhỏ gắn module ESP32-C3-MINI-1, có LED RGB định địa chỉ.",
+   "topics": [
+    "Wi-Fi",
+    "Bluetooth LE",
+    "RISC-V",
+    "Bo phát triển"
+   ],
+   "uses": "Học lập trình ESP32-C3, làm mẫu thử thiết bị IoT trước khi thiết kế mạch riêng.",
+   "id": "esp32-c3-devkitm-1"
+  },
+  {
+   "brand": "Raspberry Pi",
+   "chip": "RP2350",
+   "codes": [
+    "Pico 2"
+   ],
+   "dates": {
+    "announcedAt": {
+     "date": "2024-08-08",
+     "sourceLabel": "Raspberry Pi News, ngày đăng bài",
+     "sourceUrl": "https://www.raspberrypi.com/news/raspberry-Pi-Pico-2-our-new-5-microcontroller-board-on-sale-now/"
+    },
+    "discoveredAt": {
+     "date": "2026-12-08",
+     "evidence": "Nhập khi khởi tạo kho"
+    }
+   },
+   "examples": [
+    "Điều khiển dải LED địa chỉ bằng PIO",
+    "Đọc cảm biến analog qua 3 kênh ADC"
+   ],
+   "function": "Chạy chương trình nhúng C/C++ hoặc MicroPython, điều khiển GPIO, PWM, ADC và khối PIO.",
+   "image": {
+    "kind": "illustration",
+    "label": "Minh họa bo mạch, không phải ảnh sản phẩm",
+    "motif": "pico"
+   },
+   "keywords": {
+    "en": [
+     "microcontroller board",
+     "rp2350 board",
+     "micropython"
+    ],
+    "vi": [
+     "mạch pico",
+     "vi điều khiển giá rẻ",
+     "bo RP2350"
+    ],
+    "zh": [
+     "树莓派 Pico 2",
+     "微控制器开发板"
+    ]
+   },
+   "kind": "component",
+   "links": [
+    {
+     "label": "Trang sản phẩm Raspberry Pi",
+     "relevance": "chinh-xac",
+     "type": "maker",
+     "url": "https://www.raspberrypi.com/products/raspberry-pi-pico-2/"
+    },
+    {
+     "label": "Bài công bố trên Raspberry Pi News",
+     "relevance": "chinh-xac",
+     "type": "project",
+     "url": "https://www.raspberrypi.com/news/raspberry-Pi-Pico-2-our-new-5-microcontroller-board-on-sale-now/"
+    },
+    {
+     "label": "Tin trên CNX Software",
+     "relevance": "lien-quan",
+     "type": "project",
+     "url": "https://www.cnx-software.com/2024/08/08/raspberry-pi-pico-2-raspberry-pi-rp2350-dual-core-risc-v-or-arm-cortex-m33-microcontroller/"
+    },
+    {
+     "label": "Adafruit (theo danh mục DIY Lab)",
+     "relevance": "chinh-xac",
+     "type": "seller",
+     "url": "https://www.adafruit.com/product/6006"
+    }
+   ],
+   "nameEn": "Raspberry Pi Pico 2",
+   "nameVi": "Bo vi điều khiển Raspberry Pi Pico 2",
+   "principle": "RP2350 có hai lõi Arm Cortex-M33 hoặc hai lõi RISC-V Hazard3 chọn lúc khởi động; chương trình nằm trên flash QSPI ngoài; PIO là các máy trạng thái lập trình được để tạo giao thức riêng.",
+   "related": [
+    {
+     "id": "raspberry-pi-pico-2-w",
+     "note": "Bo khác, cùng chip RP2350, có Wi-Fi"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "checkedAt": "2026-12-08",
+     "fields": [
+      "Ngày công bố",
+      "Vi điều khiển",
+      "Xung nhịp",
+      "SRAM",
+      "Flash",
+      "Giá"
+     ],
+     "title": "Raspberry Pi Pico 2, our new $5 microcontroller board, on sale now",
+     "url": "https://www.raspberrypi.com/news/raspberry-Pi-Pico-2-our-new-5-microcontroller-board-on-sale-now/"
+    },
+    {
+     "checkedAt": "2026-12-08",
+     "fields": [
+      "ADC",
+      "PIO"
+     ],
+     "title": "Raspberry Pi Pico 2 – product page",
+     "url": "https://www.raspberrypi.com/products/raspberry-pi-pico-2/"
+    }
+   ],
+   "specs": [
+    {
+     "label": "Vi điều khiển",
+     "source": "https://www.raspberrypi.com/news/raspberry-Pi-Pico-2-our-new-5-microcontroller-board-on-sale-now/",
+     "value": "RP2350: 2 lõi Arm Cortex-M33 hoặc 2 lõi RISC-V Hazard3"
+    },
+    {
+     "label": "Xung nhịp",
+     "source": "https://www.raspberrypi.com/news/raspberry-Pi-Pico-2-our-new-5-microcontroller-board-on-sale-now/",
+     "value": "150 MHz"
+    },
+    {
+     "label": "SRAM",
+     "source": "https://www.raspberrypi.com/news/raspberry-Pi-Pico-2-our-new-5-microcontroller-board-on-sale-now/",
+     "value": "520 KB"
+    },
+    {
+     "label": "Flash",
+     "source": "https://www.raspberrypi.com/news/raspberry-Pi-Pico-2-our-new-5-microcontroller-board-on-sale-now/",
+     "value": "4 MB QSPI"
+    },
+    {
+     "label": "ADC",
+     "source": "https://www.raspberrypi.com/products/raspberry-pi-pico-2/",
+     "value": "3 kênh"
+    },
+    {
+     "label": "PIO",
+     "source": "https://www.raspberrypi.com/products/raspberry-pi-pico-2/",
+     "value": "12 máy trạng thái"
+    },
+    {
+     "label": "Giá công bố",
+     "source": "https://www.raspberrypi.com/news/raspberry-Pi-Pico-2-our-new-5-microcontroller-board-on-sale-now/",
+     "value": "5 USD"
+    }
+   ],
+   "status": "published",
+   "summary": "Bo vi điều khiển dùng RP2350, cùng kích thước và tương thích điện với Pico đời đầu.",
+   "topics": [
+    "Vi điều khiển",
+    "Arm",
+    "RISC-V",
+    "Bo phát triển"
+   ],
+   "uses": "Điều khiển LED, động cơ, đọc cảm biến, tạo giao thức tùy biến bằng PIO.",
+   "id": "raspberry-pi-pico-2"
+  },
+  {
+   "brand": "Raspberry Pi",
+   "chip": "RP2350",
+   "codes": [
+    "Pico 2 W"
+   ],
+   "dates": {
+    "announcedAt": {
+     "date": "2024-11-25",
+     "sourceLabel": "Raspberry Pi News, ngày đăng bài",
+     "sourceUrl": "https://www.raspberrypi.com/news/raspberry-pi-pico-2-w-on-sale-now/"
+    },
+    "discoveredAt": {
+     "date": "2026-12-08",
+     "evidence": "Nhập khi khởi tạo kho"
+    }
+   },
+   "examples": [
+    "Trạm thời tiết gửi số liệu qua Wi-Fi",
+    "Điều khiển relay qua trang web nội bộ"
+   ],
+   "function": "Như Pico 2, thêm Wi-Fi 2,4 GHz và Bluetooth 5.2.",
+   "image": {
+    "kind": "illustration",
+    "label": "Minh họa bo mạch, không phải ảnh sản phẩm",
+    "motif": "pico"
+   },
+   "keywords": {
+    "en": [
+     "wireless microcontroller",
+     "pico w",
+     "iot board"
+    ],
+    "vi": [
+     "pico wifi",
+     "vi điều khiển không dây",
+     "bo RP2350 wifi"
+    ],
+    "zh": [
+     "树莓派 Pico 2 W",
+     "无线开发板"
+    ]
+   },
+   "kind": "component",
+   "links": [
+    {
+     "label": "Trang sản phẩm (biến thể Pico 2 W)",
+     "relevance": "chinh-xac",
+     "type": "maker",
+     "url": "https://www.raspberrypi.com/products/raspberry-pi-pico-2/?variant=pico-2-w"
+    },
+    {
+     "label": "Bài công bố trên Raspberry Pi News",
+     "relevance": "chinh-xac",
+     "type": "project",
+     "url": "https://www.raspberrypi.com/news/raspberry-pi-pico-2-w-on-sale-now/"
+    }
+   ],
+   "nameEn": "Raspberry Pi Pico 2 W",
+   "nameVi": "Bo vi điều khiển Raspberry Pi Pico 2 W",
+   "principle": "RP2350 giao tiếp với modem CYW43439 trên bo; modem lo phần vô tuyến, RP2350 chạy ứng dụng.",
+   "related": [
+    {
+     "id": "raspberry-pi-pico-2",
+     "note": "Bo khác, cùng chip RP2350, không có Wi-Fi"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "checkedAt": "2026-12-08",
+     "fields": [
+      "Ngày công bố",
+      "Modem",
+      "Wi-Fi",
+      "Bluetooth",
+      "Giá"
+     ],
+     "title": "Raspberry Pi Pico 2 W on sale now",
+     "url": "https://www.raspberrypi.com/news/raspberry-pi-pico-2-w-on-sale-now/"
+    },
+    {
+     "checkedAt": "2026-12-08",
+     "fields": [
+      "SRAM",
+      "Flash"
+     ],
+     "title": "Raspberry Pi Pico 2 – product page",
+     "url": "https://www.raspberrypi.com/products/raspberry-pi-pico-2/?variant=pico-2-w"
+    }
+   ],
+   "specs": [
+    {
+     "label": "Vi điều khiển",
+     "source": "https://www.raspberrypi.com/products/raspberry-pi-pico-2/",
+     "value": "RP2350"
+    },
+    {
+     "label": "Modem không dây",
+     "source": "https://www.raspberrypi.com/news/raspberry-pi-pico-2-w-on-sale-now/",
+     "value": "Infineon CYW43439"
+    },
+    {
+     "label": "Wi-Fi",
+     "source": "https://www.raspberrypi.com/news/raspberry-pi-pico-2-w-on-sale-now/",
+     "value": "802.11n, 2,4 GHz"
+    },
+    {
+     "label": "Bluetooth",
+     "source": "https://www.raspberrypi.com/news/raspberry-pi-pico-2-w-on-sale-now/",
+     "value": "5.2"
+    },
+    {
+     "label": "SRAM",
+     "source": "https://www.raspberrypi.com/products/raspberry-pi-pico-2/",
+     "value": "520 KB"
+    },
+    {
+     "label": "Flash",
+     "source": "https://www.raspberrypi.com/products/raspberry-pi-pico-2/",
+     "value": "4 MB QSPI"
+    },
+    {
+     "label": "Giá công bố",
+     "source": "https://www.raspberrypi.com/news/raspberry-pi-pico-2-w-on-sale-now/",
+     "value": "7 USD"
+    }
+   ],
+   "status": "published",
+   "summary": "Bản có không dây của Pico 2: RP2350 kèm modem Infineon CYW43439.",
+   "topics": [
+    "Vi điều khiển",
+    "Wi-Fi",
+    "Bluetooth LE",
+    "Arm",
+    "RISC-V",
+    "IoT",
+    "Bo phát triển"
+   ],
+   "uses": "Thiết bị IoT, máy chủ web nhỏ, cảm biến không dây.",
+   "id": "raspberry-pi-pico-2-w"
+  }
+ ],
+ "videos": [],
+ "sources": [
+  {
+   "enabled": true,
+   "kind": "component",
+   "lastError": null,
+   "lastFetched": 28,
+   "lastNew": 1,
+   "lastRunAt": "2026-12-10T07:21:33.101Z",
+   "lastRunId": "r20261210071738",
+   "lastStatus": "ok",
+   "match": [
+    "esp32",
+    "rp2350",
+    "rp2040",
+    "arduino",
+    "raspberry pi",
+    "risc-v",
+    "microcontroller",
+    "mcu",
+    "development board",
+    "dev board",
+    "module",
+    "sensor",
+    "open-source hardware",
+    "diy"
+   ],
+   "name": "CNX Software (RSS)",
+   "note": "Tin bo mạch, chip, module mới",
+   "platform": "web",
+   "type": "rss",
+   "url": "https://www.cnx-software.com/feed/",
+   "id": "cnx-software"
+  },
+  {
+   "enabled": false,
+   "kind": "build",
+   "match": [],
+   "name": "Etsy Open API",
+   "note": "Cần khóa API Etsy của chủ sở hữu. Đang tắt nên bộ quét không gọi.",
+   "platform": "etsy",
+   "type": "etsy-api",
+   "url": "https://openapi.etsy.com/v3/application/listings/active",
+   "id": "etsy"
+  },
+  {
+   "enabled": true,
+   "kind": "build",
+   "lastError": null,
+   "lastFetched": 7,
+   "lastNew": 2,
+   "lastRunAt": "2026-12-10T07:21:33.101Z",
+   "lastRunId": "r20261210071738",
+   "lastStatus": "ok",
+   "match": [
+    "esp32",
+    "rp2350",
+    "rp2040",
+    "arduino",
+    "pico",
+    "build",
+    "diy"
+   ],
+   "name": "Hackaday (RSS)",
+   "note": "Dự án DIY cộng đồng",
+   "platform": "web",
+   "type": "rss",
+   "url": "https://hackaday.com/blog/feed/",
+   "id": "hackaday"
+  },
+  {
+   "enabled": true,
+   "kind": "build",
+   "lastError": null,
+   "lastFetched": 8,
+   "lastNew": 1,
+   "lastRunAt": "2026-12-10T07:21:33.101Z",
+   "lastRunId": "r20261210071738",
+   "lastStatus": "ok",
+   "match": [
+    "pico",
+    "rp2350",
+    "rp2040",
+    "kit",
+    "build",
+    "hat",
+    "project"
+   ],
+   "name": "Raspberry Pi News (RSS)",
+   "note": "Tin chính hãng Raspberry Pi, có dự án tự làm",
+   "platform": "web",
+   "type": "rss",
+   "url": "https://www.raspberrypi.com/news/feed/",
+   "id": "raspberrypi-news"
+  },
+  {
+   "domains": [
+    "instructables.com",
+    "hackaday.com",
+    "hackaday.io",
+    "hackster.io",
+    "makezine.com"
+   ],
+   "enabled": true,
+   "kind": "video",
+   "lastError": null,
+   "lastFetched": 15,
+   "lastNew": 14,
+   "lastRunAt": "2026-12-10T07:21:33.101Z",
+   "lastRunId": "r20261210071738",
+   "lastStatus": "ok",
+   "match": [],
+   "name": "Trang DIY: bài hướng dẫn máy móc lạ (Instructables, Hackaday, Hackster, Make:)",
+   "note": "Tìm bằng WebSearch; chỉ lấy trang dự án hoặc bài viết có tiêu đề đọc được (WebFetch). Thêm 08/12/2026.",
+   "platform": "web",
+   "queries": [
+    "DIY fog machine",
+    "homemade air conditioner build",
+    "water from air DIY",
+    "wood gas DIY",
+    "tornado machine DIY",
+    "peltier cooler build",
+    "strange homemade machine"
+   ],
+   "type": "web-search",
+   "url": "https://www.instructables.com/",
+   "id": "video-diy-web-search"
+  },
+  {
+   "domains": [
+    "youtube.com"
+   ],
+   "enabled": true,
+   "kind": "video",
+   "lastError": null,
+   "lastFetched": 15,
+   "lastNew": 15,
+   "lastRunAt": "2026-12-10T07:21:33.101Z",
+   "lastRunId": "r20261210071738",
+   "lastStatus": "ok",
+   "match": [],
+   "name": "YouTube: video DIY máy móc lạ (tìm theo chủ đề)",
+   "note": "Tìm bằng WebSearch, kiểm tiêu đề và kênh qua noembed; mục mới vào hàng chờ duyệt. Thêm 08/12/2026.",
+   "platform": "youtube",
+   "queries": [
+    "DIY fog machine build",
+    "DIY smoke machine homemade",
+    "DIY mini air conditioner build",
+    "peltier cooler DIY build",
+    "DIY atmospheric water generator",
+    "DIY desalination build",
+    "DIY wood gas generator",
+    "HHO generator DIY",
+    "DIY tornado machine",
+    "DIY LoRa long range build",
+    "homemade strange machine invention",
+    "DIY cryocooler liquid nitrogen",
+    "tự chế máy tạo khói",
+    "chế điều hòa mini tại nhà",
+    "自制 烟雾机",
+    "奇葩 发明 自制 机器"
+   ],
+   "type": "web-search",
+   "url": "https://www.youtube.com/",
+   "id": "video-youtube-search"
+  }
+ ],
+ "scans": [
+  {
+   "finishedAt": "2026-12-10T07:21:33.605Z",
+   "runId": "r20261210071738",
+   "sources": [
+    {
+     "dupCount": 14,
+     "error": null,
+     "fetched": 28,
+     "matched": 15,
+     "name": "CNX Software (RSS)",
+     "newCount": 1,
+     "sourceId": "cnx-software",
+     "status": "ok"
+    },
+    {
+     "name": "Etsy Open API",
+     "note": "Nguồn đang tắt: không gọi",
+     "sourceId": "etsy",
+     "status": "skipped"
+    },
+    {
+     "dupCount": 0,
+     "error": null,
+     "fetched": 7,
+     "matched": 2,
+     "name": "Hackaday (RSS)",
+     "newCount": 2,
+     "sourceId": "hackaday",
+     "status": "ok"
+    },
+    {
+     "dupCount": 2,
+     "error": null,
+     "fetched": 8,
+     "matched": 3,
+     "name": "Raspberry Pi News (RSS)",
+     "newCount": 1,
+     "sourceId": "raspberrypi-news",
+     "status": "ok"
+    },
+    {
+     "dupCount": 1,
+     "error": null,
+     "fetched": 15,
+     "matched": 15,
+     "name": "Trang DIY: bài hướng dẫn máy móc lạ (Instructables, Hackaday, Hackster, Make:)",
+     "newCount": 14,
+     "sourceId": "video-diy-web-search",
+     "status": "ok"
+    },
+    {
+     "dupCount": 0,
+     "error": null,
+     "fetched": 15,
+     "matched": 15,
+     "name": "YouTube: video DIY máy móc lạ (tìm theo chủ đề)",
+     "newCount": 15,
+     "sourceId": "video-youtube-search",
+     "status": "ok"
+    }
+   ],
+   "startedAt": "2026-12-10T07:21:33.101Z",
+   "status": "ok",
+   "totals": {
+    "called": 5,
+    "duplicates": 17,
+    "errors": 0,
+    "newItems": 33
+   },
+   "trigger": "scheduled",
+   "id": "r20261210071738"
+  },
+  {
+   "finishedAt": "2026-12-09T07:21:10.693Z",
+   "runId": "r20261209071743",
+   "sources": [
+    {
+     "dupCount": 12,
+     "error": null,
+     "fetched": 32,
+     "matched": 14,
+     "name": "CNX Software (RSS)",
+     "newCount": 2,
+     "sourceId": "cnx-software",
+     "status": "ok"
+    },
+    {
+     "name": "Etsy Open API",
+     "note": "Nguồn đang tắt: không gọi",
+     "sourceId": "etsy",
+     "status": "skipped"
+    },
+    {
+     "dupCount": 0,
+     "error": null,
+     "fetched": 7,
+     "matched": 4,
+     "name": "Hackaday (RSS)",
+     "newCount": 4,
+     "sourceId": "hackaday",
+     "status": "ok"
+    },
+    {
+     "dupCount": 3,
+     "error": null,
+     "fetched": 9,
+     "matched": 3,
+     "name": "Raspberry Pi News (RSS)",
+     "newCount": 0,
+     "sourceId": "raspberrypi-news",
+     "status": "ok"
+    },
+    {
+     "dupCount": 1,
+     "error": null,
+     "fetched": 10,
+     "matched": 10,
+     "name": "Trang DIY: bài hướng dẫn máy móc lạ (Instructables, Hackaday, Hackster, Make:)",
+     "newCount": 9,
+     "sourceId": "video-diy-web-search",
+     "status": "ok"
+    },
+    {
+     "dupCount": 0,
+     "error": null,
+     "fetched": 15,
+     "matched": 15,
+     "name": "YouTube: video DIY máy móc lạ (tìm theo chủ đề)",
+     "newCount": 15,
+     "sourceId": "video-youtube-search",
+     "status": "ok"
+    }
+   ],
+   "startedAt": "2026-12-09T07:21:10.175Z",
+   "status": "ok",
+   "totals": {
+    "called": 5,
+    "duplicates": 16,
+    "errors": 0,
+    "newItems": 30
+   },
+   "trigger": "scheduled",
+   "id": "r20261209071743"
+  },
+  {
+   "finishedAt": "2026-12-08T07:19:47.853Z",
+   "runId": "r20261208071731",
+   "sources": [
+    {
+     "dupCount": 11,
+     "error": null,
+     "fetched": 32,
+     "matched": 17,
+     "name": "CNX Software (RSS)",
+     "newCount": 6,
+     "sourceId": "cnx-software",
+     "status": "ok"
+    },
+    {
+     "name": "Etsy Open API",
+     "note": "Nguồn đang tắt: không gọi",
+     "sourceId": "etsy",
+     "status": "skipped"
+    },
+    {
+     "dupCount": 0,
+     "error": null,
+     "fetched": 7,
+     "matched": 2,
+     "name": "Hackaday (RSS)",
+     "newCount": 2,
+     "sourceId": "hackaday",
+     "status": "ok"
+    },
+    {
+     "dupCount": 2,
+     "error": null,
+     "fetched": 9,
+     "matched": 3,
+     "name": "Raspberry Pi News (RSS)",
+     "newCount": 1,
+     "sourceId": "raspberrypi-news",
+     "status": "ok"
+    }
+   ],
+   "startedAt": "2026-12-08T07:17:31Z",
+   "status": "ok",
+   "totals": {
+    "called": 3,
+    "duplicates": 13,
+    "errors": 0,
+    "newItems": 9
+   },
+   "trigger": "scheduled",
+   "id": "r20261208071731"
+  },
+  {
+   "finishedAt": "2026-12-08T03:07:04.791Z",
+   "runId": "r20261208030637",
+   "sources": [
+    {
+     "dupCount": 0,
+     "error": null,
+     "fetched": 14,
+     "matched": 11,
+     "name": "CNX Software (RSS)",
+     "newCount": 11,
+     "sourceId": "cnx-software",
+     "status": "ok"
+    },
+    {
+     "dupCount": 0,
+     "error": null,
+     "fetched": 8,
+     "matched": 2,
+     "name": "Raspberry Pi News (RSS)",
+     "newCount": 2,
+     "sourceId": "raspberrypi-news",
+     "status": "ok"
+    },
+    {
+     "dupCount": 0,
+     "error": null,
+     "fetched": 7,
+     "matched": 2,
+     "name": "Hackaday (RSS)",
+     "newCount": 2,
+     "sourceId": "hackaday",
+     "status": "ok"
+    },
+    {
+     "name": "Etsy Open API",
+     "note": "Nguồn đang tắt: không gọi",
+     "sourceId": "etsy",
+     "status": "skipped"
+    }
+   ],
+   "startedAt": "2026-12-08T03:06:37Z",
+   "status": "ok",
+   "totals": {
+    "called": 3,
+    "duplicates": 0,
+    "errors": 0,
+    "newItems": 15
+   },
+   "trigger": "manual",
+   "id": "r20261208030637"
+  }
+ ]
+}
