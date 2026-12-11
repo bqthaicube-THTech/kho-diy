@@ -1,16 +1,31 @@
-# Kho DIY (bản công khai)
+# Kho DIY
 
-Bản tĩnh của Kho DIY, phục vụ qua GitHub Pages. Bản này chỉ có hai phần **Kho DIY** và **Linh kiện mới** (cùng trang chi tiết từng mục). Mọi phần khác, cùng việc duyệt, thêm, sửa, ẩn mục và quét nguồn, chỉ có trên bản quản trị trong Claude.
+Bản tĩnh của Kho DIY, phục vụ qua GitHub Pages.
 
-Trang tự nhận ra khi không chạy trong Claude và đọc các mục đã duyệt từ `data/live.json`.
+- **Khách** thấy hai phần **Kho DIY** và **Linh kiện mới** (cùng trang chi tiết từng mục), đọc từ `data/live.json`: chỉ các mục đã duyệt.
+- **Quản trị**: bấm **Đăng nhập**, nhập mật khẩu. Trang mở khóa dữ liệu ẩn ngay trong trình duyệt và hiện mọi phần còn lại (DIY hoàn thiện, Video, Tổng hợp nguồn, Link chú ý, Nguồn theo dõi, SourceRadar, Thêm thành phẩm, Duyệt). Sửa, duyệt, ẩn mục được lưu thẳng lên repo.
 
-## Cập nhật dữ liệu
+## Mã hóa
 
-Tác vụ quét định kỳ làm việc này sau mỗi lượt quét (bước 7 trong RUNBOOK của dự án):
+| Tệp | Nội dung |
+| --- | --- |
+| `data/live.json` | Mục đã duyệt, dạng rõ (công khai). |
+| `data/private.enc.json` | Toàn bộ dữ liệu ẩn (mục, hàng chờ, nguồn, lịch sử quét, video, link chú ý), mã hóa AES-256-GCM bằng khóa dữ liệu. |
+| `keys/vault.json` | Khóa dữ liệu, được khóa hai lần: bằng mật khẩu (PBKDF2-SHA256, 600.000 vòng) và bằng khóa công khai RSA-OAEP của bộ quét. Kèm khóa GitHub để lưu từ web, mã hóa bằng khóa dữ liệu. |
+| `keys/scanner-public.json` | Khóa công khai của bộ quét. Khóa riêng chỉ nằm trong thư mục dự án riêng tư của chủ sở hữu. |
 
-1. Xuất collection `items` của artifact bằng `db_list` (mỗi dòng một JSON).
-2. `python3 -I tools/export_live.py --items items.txt --out data/live.json`
-   Chỉ mục có `status: "published"` được đưa ra; lịch sử sửa và mã người dùng bị bỏ. Nguồn, lịch sử quét, video, hàng chờ không bao giờ được đưa lên repo.
-3. Commit và push lên `main`. GitHub Pages tự đăng lại sau khoảng một phút.
+`vault.js` chứa toàn bộ phần mã hóa, dùng chung cho trang và công cụ Node.
 
-`catalog.json`, `basics.json` là danh mục gốc, chép từ thư mục `site/` của dự án khi chúng đổi.
+## Cài đặt
+
+1. Tạo khóa GitHub dạng fine-grained, chỉ cho repo này, quyền **Contents: Read and write**.
+2. Mở `setup.html` trên trang, đặt mật khẩu (ít nhất 12 ký tự) và dán khóa GitHub. Trang tự tạo `keys/vault.json`.
+   Dùng lại `setup.html` để đổi mật khẩu hoặc thay khóa GitHub khi khóa hết hạn.
+
+## Bộ quét
+
+`tools/vault-cli.js` giải mã, áp kết quả quét, mã hóa lại và ghi `data/live.json`. Xem RUNBOOK của dự án, mục "Cách B".
+
+## Kiểm thử
+
+`tests/admin-e2e.js` chạy toàn bộ luồng (cài đặt, đăng nhập, duyệt, gộp với bộ quét, ẩn mục, đăng xuất) trên GitHub API giả lập.

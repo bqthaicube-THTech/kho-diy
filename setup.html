@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Cài đặt mật khẩu · Kho DIY</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="app.css">
+<style>
+ label{display:block;margin:12px 0 4px;font-weight:600}
+ input{width:100%;box-sizing:border-box}
+ .step{margin:4px 0}
+ #log{white-space:pre-wrap}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap bar"><a class="logo" href="./#kho">Kho DIY</a><span class="who">Cài đặt quản trị</span></div></header>
+<main class="wrap band" style="max-width:640px">
+ <h1>Cài đặt mật khẩu quản trị</h1>
+ <p class="lead" id="intro">Đang kiểm tra…</p>
+ <form id="f" class="panel" autocomplete="off" hidden>
+  <div id="oldbox" hidden>
+   <label for="old">Mật khẩu hiện tại</label>
+   <input id="old" type="password" autocomplete="current-password">
+  </div>
+  <label for="pw" id="pwlabel">Mật khẩu mới (ít nhất 12 ký tự)</label>
+  <input id="pw" type="password" autocomplete="new-password">
+  <label for="pw2">Nhập lại mật khẩu mới</label>
+  <input id="pw2" type="password" autocomplete="new-password">
+  <label for="tok" id="toklabel">Khóa GitHub (fine-grained token, bắt đầu bằng github_pat_)</label>
+  <input id="tok" type="password" autocomplete="off" spellcheck="false">
+  <p><button class="btn" type="submit">Lưu cài đặt</button></p>
+  <p class="meta" id="log" role="status"></p>
+ </form>
+ <div class="panel">
+  <h3>Điều gì xảy ra khi bấm Lưu</h3>
+  <p class="step">Mật khẩu và khóa GitHub chỉ được dùng trên máy bạn, trong trình duyệt này. Trang tạo một khóa dữ liệu ngẫu nhiên, khóa nó bằng mật khẩu của bạn, mã hóa khóa GitHub bằng khóa dữ liệu, rồi lưu tệp <span class="mono">keys/vault.json</span> lên repo bằng chính khóa GitHub đó.</p>
+  <p class="step">Trên repo chỉ có chuỗi đã mã hóa. Không ai đọc được dữ liệu ẩn nếu không có mật khẩu. Bộ quét định kỳ có một khóa riêng nằm trong thư mục dự án riêng tư của bạn để ghi kết quả quét.</p>
+  <p class="step">Hãy dùng mật khẩu dài, khó đoán (ví dụ một câu 4–5 từ), và đừng dùng lại mật khẩu của tài khoản khác.</p>
+ </div>
+</main>
+<script src="vault.js"></script>
+<script>
+(async () => {
+  const V = window.KhoVault;
+  const REPO = 'bqthaicube-THTech/kho-diy';
+  const API = 'https://api.github.com/repos/' + REPO + '/contents/';
+  const $ = s => document.querySelector(s);
+  const log = m => { $('#log').textContent = m; };
+  const utf8b64 = s => V.b64(new TextEncoder().encode(s));
+  const b64utf8 = s => new TextDecoder().decode(V.unb64(s.replace(/\s/g, '')));
+  async function gh(token, method, file, body) {
+    const r = await fetch(API + file + (method === 'GET' ? '?ref=main&t=' + Date.now() : ''), { method, cache: 'no-store',
+      headers: Object.assign({ Accept: 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28' }, token ? { Authorization: 'Bearer ' + token } : {}),
+      body: body ? JSON.stringify(body) : undefined });
+    if (r.status === 404 && method === 'GET') return null;
+    if (!r.ok) throw new Error('GitHub trả lỗi ' + r.status + ': ' + ((await r.json().catch(() => ({}))).message || ''));
+    return r.json();
+  }
+  let existing = null, existingSha = null;
+  try {
+    const f = await gh(null, 'GET', 'keys/vault.json');
+    if (f) { existing = JSON.parse(b64utf8(f.content)); existingSha = f.sha; }
+  } catch (e) { $('#intro').textContent = 'Không đọc được repo: ' + e.message; return; }
+  if (existing) {
+    $('#intro').textContent = 'Đã có mật khẩu. Nhập mật khẩu hiện tại để đổi mật khẩu hoặc thay khóa GitHub. Ô nào để trống thì giữ nguyên.';
+    $('#oldbox').hidden = false;
+    $('#pwlabel').textContent = 'Mật khẩu mới (để trống nếu giữ nguyên)';
+    $('#toklabel').textContent = 'Khóa GitHub mới (để trống nếu giữ nguyên)';
+  } else {
+    $('#intro').textContent = 'Lần đầu cài đặt: đặt mật khẩu quản trị và dán khóa GitHub bạn vừa tạo.';
+  }
+  $('#f').hidden = false;
+
+  $('#f').addEventListener('submit', async e => {
+    e.preventDefault();
+    const btn = e.target.querySelector('button'); btn.disabled = true;
+    try {
+      const pw = $('#pw').value, pw2 = $('#pw2').value, tok = $('#tok').value.trim(), old = $('#old').value;
+      if (!existing && (!pw || !tok)) throw new Error('Cần nhập mật khẩu mới và khóa GitHub.');
+      if (pw && pw.length < 12) throw new Error('Mật khẩu cần ít nhất 12 ký tự.');
+      if (pw !== pw2) throw new Error('Hai lần nhập mật khẩu không khớp.');
+      let dek, token = tok;
+      if (existing) {
+        log('Đang kiểm tra mật khẩu hiện tại…');
+        try { dek = await V.unlockPassword(existing.password, old); } catch (err) { throw new Error('Mật khẩu hiện tại không đúng.'); }
+        if (!token) token = await V.openJSON(dek, existing.token);
+      } else dek = await V.newDek();
+      log('Đang kiểm tra khóa GitHub…');
+      const repo = await fetch('https://api.github.com/repos/' + REPO, { headers: { Authorization: 'Bearer ' + token, Accept: 'application/vnd.github+json' } });
+      if (!repo.ok) throw new Error('Khóa GitHub không dùng được cho repo kho-diy (lỗi ' + repo.status + '). Kiểm tra đã chọn đúng repo và cấp quyền Contents: Read and write.');
+      let scanner = existing && existing.scanner;
+      if (!scanner) {
+        const pk = await gh(null, 'GET', 'keys/scanner-public.json');
+        if (!pk) throw new Error('Thiếu keys/scanner-public.json trên repo.');
+        scanner = await V.scannerSlot(JSON.parse(b64utf8(pk.content)), dek);
+      }
+      log('Đang mã hóa (mất vài giây)…');
+      const now = new Date().toISOString();
+      const vault = {
+        version: 1, repo: REPO, createdAt: (existing && existing.createdAt) || now, updatedAt: now,
+        password: pw ? await V.passwordSlot(pw, dek) : existing.password,
+        scanner,
+        token: await V.sealJSON(dek, token)
+      };
+      log('Đang lưu lên GitHub…');
+      const put = await gh(token, 'PUT', 'keys/vault.json', { message: existing ? 'Cập nhật cài đặt quản trị' : 'Cài đặt mật khẩu quản trị', content: utf8b64(JSON.stringify(vault, null, 1) + '\n'), sha: existingSha || undefined, branch: 'main' });
+      existingSha = put.content.sha;
+      $('#f').reset();
+      log('Xong. ' + (existing ? 'Đã cập nhật cài đặt.' : 'Hãy báo Claude là đã cài xong để chuyển dữ liệu ẩn vào. Sau đó bạn đăng nhập ở trang chính bằng mật khẩu này.'));
+      existing = vault;
+    } catch (err) { log(err.message || String(err)); }
+    btn.disabled = false;
+  });
+})();
+</script>
+</body>
+</html>

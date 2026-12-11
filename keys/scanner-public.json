@@ -1,0 +1,11 @@
+{
+ "key_ops": [
+  "encrypt"
+ ],
+ "ext": true,
+ "alg": "RSA-OAEP-256",
+ "kty": "RSA",
+ "n": "w4f66xHlHbr0PYhXL61CIkrm_CMEOMl1fM5Kfv9hcO21a5Tpo3GF1Sjs_xnwBQbEV8uQMnzEeB3L7wjq7RgYfVnuNEcniOoqDTvsbPNSehBu9iKnRKlRi3yiGKQfpdtzwIFfV62hDLHszk-5L7683Pz7h_LvizVijhntP2QJBLStV8koKXylpkajMVvnaf8lbgZZOPaN8C_EAUuBKCuc1-2kijQwjW-HOHmv_7JtlfX7HFtzbEeMs-0n__WZmCPr8Kmgl6p-3BZN_JrXx7mbDmDZFFDoU29EaT1m8iOHkJzGWmlkZa584ov72YPSUrI2yS2fA5DSf8i1rTIezxaoqRQ3hGsYRC9USCZGP93nJOVmpQlvkdPlLZBytWPqQR-ozQZ1iCVBAIEJ6C05GbPKPxv1BfrTrhIKcD8nxnr_xRCm-C_pvtLq87JMU1FTkpaZpSoWQlFVQdofIIXKbcxWgNHvVz_X8WXLGb10vu2GfSXd7SH4wiSlr2R0-Wn4oioB",
+ "e": "AQAB",
+ "kid": "scanner-2026-12-11"
+}

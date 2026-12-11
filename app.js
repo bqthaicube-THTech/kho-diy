@@ -82,11 +82,13 @@ function sub(ref, cb, label) {
   return ref.onSnapshot(snap => { cb(snap); S.loaded = true; render(true); }, err => { S.err = (label || '') + ': ' + (err && err.message || err); render(true); });
 }
 const PUBLIC_VIEWS = ['kho', 'linh-kien'];
-const publicView = v => PUBLIC_VIEWS.includes(v) || v.startsWith('sp-');
+const publicView = v => PUBLIC_VIEWS.includes(v) || v.startsWith('sp-') || v === 'dang-nhap';
 async function boot() {
   S.static = !(window.claude && window.claude.use);
+  S.adminBooting = S.static && !!sessionStorage.getItem('khodiy-dek');
   render();
-  if (S.static) $$('nav.main a').forEach(a => (a.hidden = !PUBLIC_VIEWS.includes(a.dataset.v)));
+  if (S.static) $$('nav.main a').forEach(a => (a.hidden = !PUBLIC_VIEWS.concat(['dang-nhap']).includes(a.dataset.v)));
+  else $$('nav.main a[data-v="dang-nhap"]').forEach(a => (a.hidden = true));
   loadCatalog(); if (!S.static) { loadVideos(); loadLinks(); }
   const timer = setTimeout(() => { if (!S.loaded) { S.err = 'Chưa nhận được dữ liệu sau 10 giây. Hãy mở trang trong Claude khi đã đăng nhập.'; render(); } }, 10000);
   if (!window.claude || !window.claude.use) { clearTimeout(timer); return bootStatic(); }
@@ -96,7 +98,10 @@ async function boot() {
   $('#who').textContent = S.owner ? 'Chủ sở hữu' : (user ? 'Người xem' : 'Chưa đăng nhập');
   $$('.own').forEach(a => (a.hidden = !S.owner));
   if (!db) { S.err = 'Không mở được cơ sở dữ liệu cho phiên xem này.'; clearTimeout(timer); render(); return; }
-  sub(db.collection('items'), s => { clearTimeout(timer); S.dbItems = s.docs.map(d => Object.assign({}, d.data(), { id: d.id })); merge(); }, 'Mục');
+  subscribeAll(db, timer);
+}
+function subscribeAll(db, timer) {
+  sub(db.collection('items'), s => { if (timer) clearTimeout(timer); S.dbItems = s.docs.map(d => Object.assign({}, d.data(), { id: d.id })); merge(); }, 'Mục');
   sub(db.collection('sources'), s => { S.sources = s.docs.map(d => Object.assign({}, d.data(), { id: d.id })); }, 'Nguồn');
   sub(db.collection('scans').orderBy('startedAt', 'desc').limit(25), s => { S.scans = s.docs.map(d => Object.assign({}, d.data(), { id: d.id })); }, 'Lịch sử quét');
   sub(db.collection('scanErrors').orderBy('at', 'desc').limit(40), s => { S.errors = s.docs.map(d => Object.assign({}, d.data(), { id: d.id })); }, 'Lỗi quét');
@@ -121,9 +126,53 @@ async function bootStatic() {
     const f = $('footer .wrap'); if (f && S.exportedAt) f.append(' Dữ liệu cập nhật lúc ' + fmtTime(S.exportedAt) + '.');
     S.loaded = true; merge(); render(true);
   } catch (e) { S.err = 'Không tải được dữ liệu kho: ' + (e.message || e); render(); }
+  try { const dek = await KhoAdmin.resume(); if (dek) await adminUnlock(dek); } catch (e) { console.warn(e); KhoAdmin.logout(); S.adminBooting = false; setWho('Bản công khai'); toast('Phiên đăng nhập hết hạn: ' + (e.message || e)); render(); }
 }
+/* Quản trị trên web: mở khóa bằng mật khẩu, đọc dữ liệu ẩn, sửa và lưu lên GitHub. */
+function setWho(msg, bad) {
+  const w = $('#who'); if (!w) return;
+  w.innerHTML = S.admin ? `Quản trị · <span class="${bad ? 'hot' : ''}">${esc(msg || 'Đã mở khóa')}</span> · <a href="#" id="logout" style="color:inherit">Đăng xuất</a>` : esc(msg || 'Bản công khai');
+}
+async function adminUnlock(dek) {
+  S.adminBooting = true; setWho('Đang mở khóa…');
+  const ses = await KhoAdmin.openSession(dek, (m, bad) => setWho(m, bad));
+  S.session = ses; S.db = ses.db; S.admin = true; S.owner = true; S.uid = 'admin'; S.adminBooting = false;
+  S.videos = ses.bundle.videoCatalog || []; S.videoState = '';
+  S.links = ses.bundle.links || []; S.linkState = '';
+  $$('nav.main a').forEach(a => (a.hidden = a.dataset.v === 'dang-nhap'));
+  setWho('Đã mở khóa');
+  subscribeAll(S.db, null);
+  render();
+}
+function viewLogin() {
+  if (S.admin) return `<section class="wrap band"><h1>Đã đăng nhập</h1><p class="lead">Bạn đang ở chế độ quản trị.</p></section>`;
+  return `<section class="wrap band" style="max-width:520px"><h1>Đăng nhập quản trị</h1>
+   <p class="lead">Nhập mật khẩu để mở các phần ẩn và sửa, duyệt dữ liệu.</p>
+   <form id="loginform" class="panel" autocomplete="off"><label>Mật khẩu<br><input type="password" name="pw" required autocomplete="current-password" style="width:100%"></label>
+   <p><button type="submit" class="btn">Đăng nhập</button></p><p class="meta" id="loginmsg" role="status"></p></form>
+   <p class="meta">Mật khẩu không gửi đi đâu: trang dùng nó ngay trên máy bạn để mở khóa dữ liệu. Phiên đăng nhập hết khi đóng tab.</p></section>`;
+}
+document.addEventListener('submit', async e => {
+  if (e.target.id !== 'loginform') return;
+  e.preventDefault();
+  const msg = $('#loginmsg'); const btn = e.target.querySelector('button');
+  btn.disabled = true; msg.textContent = 'Đang kiểm tra mật khẩu…';
+  try {
+    const dek = await KhoAdmin.login(e.target.pw.value);
+    msg.textContent = 'Đang tải dữ liệu…';
+    history.replaceState(null, '', '#duyet');
+    await adminUnlock(dek);
+  } catch (err) { KhoAdmin.logout(); msg.textContent = err.message || String(err); btn.disabled = false; }
+});
+document.addEventListener('click', async e => {
+  if (e.target.id !== 'logout') return;
+  e.preventDefault();
+  if (S.session && S.session.pending.length) { try { await KhoAdmin.flush(S.session); } catch (err) { toast('Chưa lưu được, thử lại sau'); return; } }
+  KhoAdmin.logout(); location.hash = '#kho'; location.reload();
+});
+window.addEventListener('beforeunload', e => { if (S.session && S.session.pending.length) { e.preventDefault(); e.returnValue = ''; } });
 async function save(path, data, how) {
-  if (S.static) throw new Error('Bản công khai chỉ để xem. Hãy sửa trên bản Claude.');
+  if (S.static && !S.admin) throw new Error('Cần đăng nhập để sửa.');
   if (!S.db) throw new Error('Chưa có cơ sở dữ liệu');
   const ref = S.db.doc(path);
   return how === 'update' ? ref.update(data) : ref.set(data);
@@ -135,7 +184,7 @@ let lastView = null;
 window.addEventListener('hashchange', () => render());
 function setHash(h) { if (location.hash !== h) { location.hash = h; } }
 function render(fromData) {
-  if (S.static && !publicView(C.parseHash(location.hash).view)) history.replaceState(null, '', '#kho');
+  if (S.static && !S.admin && !publicView(C.parseHash(location.hash).view)) history.replaceState(null, '', S.adminBooting ? location.hash : '#kho');
   const { view, filters } = C.parseHash(location.hash);
   $$('nav.main a').forEach(a => { if (a.dataset.v === view) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
   const isList = ['kho', 'linh-kien', 'thanh-pham'].includes(view);
@@ -153,6 +202,7 @@ function render(fromData) {
   else if (view.startsWith('sp-')) html = viewDetail(view.slice(3));
   else if (view === 'tong-hop') html = viewAggregate(filters);
   else if (view === 'link-chu-y') html = viewLinks(filters);
+  else if (view === 'dang-nhap') html = viewLogin();
   else if (view === 'nguon') html = viewSources();
   else if (view === 'radar') html = viewRadar(filters);
   else if (view === 'them') html = viewForm(null, null);
@@ -178,7 +228,7 @@ function viewList(view, f) {
      <h1>Kho linh kiện và thành phẩm tự làm</h1>
      <p class="lead">Tra theo mã viết liền hoặc có gạch, tên tiếng Việt, Anh hay Trung, hãng và chủ đề. Mỗi thông số đi kèm nguồn đã đối chiếu.</p>
      <p><a class="btn" href="#linh-kien--cd-linh-kien-co-ban">Linh kiện, mạch, module cơ bản (${pub.filter(i => i.tier === 'co-ban').length})</a></p>
-     <div class="stats"><div class="stat"><b>${pub.filter(i => i.kind === 'component').length.toLocaleString('vi-VN')}</b><span>linh kiện</span></div><div class="stat"><b>${pub.filter(i => i.kind === 'build').length}</b><span>thành phẩm</span></div>${S.static ? '' : `<div class="stat"><b>${S.sources.filter(s => s.enabled).length}</b><span>nguồn đang theo dõi</span></div>`}</div>
+     <div class="stats"><div class="stat"><b>${pub.filter(i => i.kind === 'component').length.toLocaleString('vi-VN')}</b><span>linh kiện</span></div><div class="stat"><b>${pub.filter(i => i.kind === 'build').length}</b><span>thành phẩm</span></div>${S.static && !S.admin ? '' : `<div class="stat"><b>${S.sources.filter(s => s.enabled).length}</b><span>nguồn đang theo dõi</span></div>`}</div>
     </div><div class="heroart">${art({ id: 'hero', image: { motif: 'board' }, codes: ['KHO-DIY'] })}<span class="tag">Minh họa</span></div></div></section>` : '';
   return `${hero}<section class="wrap band">${view !== 'kho' ? `<h1>${title}</h1>` : ''}
    <div class="toolbar" role="search">
@@ -206,7 +256,7 @@ function renderList(view, f) {
   const shown = rows.slice(0, S.limit);
   if (S.catalogState) $('#count').textContent += ' · ' + S.catalogState;
   $('#list').innerHTML = rows.length ? `<div class="grid">${shown.map(r => card(r.it, f.q)).join('')}</div>${rows.length > shown.length ? `<p style="text-align:center;margin-top:18px"><button class="ghost" id="more">Xem thêm (còn ${rows.length - shown.length})</button></p>` : ''}`
-    : `<div class="empty">${S.loaded ? (view === 'thanh-pham' && !f.q ? 'Chưa có thành phẩm nào. <a href="#them">Thêm thành phẩm đầu tiên</a>.' : (S.static ? 'Không có mục khớp. Thử mã viết liền hoặc tên tiếng Anh.' : 'Không có mục khớp. Thử mã viết liền, tên tiếng Anh, hoặc <a href="' + esc(C.buildHash('radar', { q: f.q })) + '">tra SourceRadar</a>.')) : 'Đang tải…'}</div>`;
+    : `<div class="empty">${S.loaded ? (view === 'thanh-pham' && !f.q ? 'Chưa có thành phẩm nào. <a href="#them">Thêm thành phẩm đầu tiên</a>.' : (S.static && !S.admin ? 'Không có mục khớp. Thử mã viết liền hoặc tên tiếng Anh.' : 'Không có mục khớp. Thử mã viết liền, tên tiếng Anh, hoặc <a href="' + esc(C.buildHash('radar', { q: f.q })) + '">tra SourceRadar</a>.')) : 'Đang tải…'}</div>`;
 }
 function why(it, q) {
   if (!q) return '';
@@ -256,7 +306,7 @@ function viewDetail(id) {
   const term = (it.codes && it.codes[0]) || it.nameEn;
   const img = https(it.image?.sourceUrl);
   return `<section class="wrap band">
-  <p class="meta"><a href="#${it.kind === 'build' ? (S.static ? 'kho' : 'thanh-pham') : 'linh-kien'}">${esc(KIND[it.kind])}</a> › ${esc(it.nameVi || it.nameEn)}</p>
+  <p class="meta"><a href="#${it.kind === 'build' ? (S.static && !S.admin ? 'kho' : 'thanh-pham') : 'linh-kien'}">${esc(KIND[it.kind])}</a> › ${esc(it.nameVi || it.nameEn)}</p>
   ${it.status === 'hidden' ? '<div class="note hot">Mục đang ẩn: chỉ chủ sở hữu nhìn thấy.</div>' : ''}
   <div class="detail"><div>
    <div class="heroart">${picture(it)}</div>
