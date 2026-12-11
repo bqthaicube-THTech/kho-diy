@@ -295,6 +295,20 @@ function linkRow(l) {
   const u = https(l.url);
   return `<tr><td data-l="Loại">${esc(LINK_TYPES[l.type] || l.type)}</td><td data-l="Liên kết">${u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(l.label || host(u))}</a>` : esc(l.label || '')}<div class="meta">${esc(host(u))}</div></td><td data-l="Mức liên quan"><span class="rel-${esc(l.relevance)}">${esc(REL[l.relevance] || 'Chưa đánh giá')}</span></td></tr>`;
 }
+/* Công dụng, dùng vào việc gì, dự án thực tế: trường congDung/viecDung/duAn; mục cũ dùng function/uses/examples. */
+function usesPanel(it) {
+  const cd = it.congDung || it.function || '';
+  const vd = it.viecDung || it.uses || '';
+  const da = (it.duAn || []).length ? it.duAn : (it.examples || []);
+  const ex = (it.duAn || []).length ? (it.examples || []) : [];
+  return `<div class="panel uses"><h3>Công dụng</h3><p>${esc(cd || 'Chưa có mô tả')}</p>
+    <h3>Dùng vào việc gì</h3><p>${esc(vd || 'Chưa có mô tả')}</p>
+    <h3>Dự án thực tế có thể làm</h3>${da.length ? `<ul>${da.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : '<p class="meta">Chưa có gợi ý.</p>'}
+    ${it.principle ? `<h3>Nguyên lý</h3><p>${esc(it.principle)}</p>` : ''}
+    ${ex.length ? `<h3>Ví dụ</h3><ul>${ex.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}
+    ${it.price ? `<p class="meta">Giá tham khảo tại nguồn: ${esc(it.price)}</p>` : ''}
+    ${it.origin === 'scan' || it.origin === 'catalog' ? '<p class="meta">Công dụng và dự án gợi ý viết theo loại linh kiện, chưa kiểm chứng thông số của đúng sản phẩm.</p>' : ''}</div>`;
+}
 function viewDetail(id) {
   const it = itemById(id);
   if (!it) return `<div class="wrap band"><div class="empty">${S.loaded ? 'Không tìm thấy mục này.' : 'Đang tải…'} <a href="#kho">Về Kho DIY</a></div></div>`;
@@ -330,8 +344,7 @@ function viewDetail(id) {
    <h1 style="font-size:clamp(28px,4vw,40px)">${esc(it.nameVi || it.nameEn)}</h1>
    <p class="lead">${esc(it.nameEn && it.nameEn !== it.nameVi ? it.nameEn + ' · ' : '')}${esc(it.summary || '')}</p>
    ${it.summaryNote ? `<p class="meta">${esc(it.summaryNote)}.</p>` : ''}
-   <div class="panel"><h3>Chức năng</h3><p>${esc(it.function || 'Chưa có mô tả')}</p><h3>Nguyên lý</h3><p>${esc(it.principle || 'Chưa có mô tả')}</p><h3>Công dụng</h3><p>${esc(it.uses || 'Chưa có mô tả')}</p>
-    <h3>Ví dụ</h3>${(it.examples || []).length ? `<ul>${it.examples.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : '<p class="meta">Chưa có ví dụ.</p>'}</div>
+   ${usesPanel(it)}
    ${it.kind === 'build' && (it.components || []).length ? `<div class="panel"><h3>Linh kiện sử dụng</h3><ul>${it.components.map(cid => { const c = itemById(cid); return `<li>${c ? `<a href="#sp-${esc(c.id)}">${esc(c.nameVi || c.nameEn)}</a>` : esc(cid)}</li>`; }).join('')}</ul></div>` : ''}
    <div class="panel"><h3>Thông số đã kiểm chứng</h3>${(it.specs || []).length ? `<table class="stack"><thead><tr><th>Thông số</th><th>Giá trị</th><th>Nguồn</th></tr></thead><tbody>${it.specs.map(s => `<tr><td data-l="Thông số">${esc(s.label)}</td><td data-l="Giá trị"><b>${esc(s.value)}</b></td><td data-l="Nguồn">${https(s.source) ? `<a href="${esc(s.source)}" target="_blank" rel="noopener">${esc(host(s.source))}</a>` : '<span class="pill hid">Thiếu nguồn</span>'}</td></tr>`).join('')}</tbody></table>` : '<p class="meta">Chưa có thông số có nguồn.</p>'}</div>
    <div class="panel"><h3>Liên kết</h3>${(it.links || []).length ? `<table class="stack"><thead><tr><th>Loại</th><th>Liên kết</th><th>Mức liên quan</th></tr></thead><tbody>${it.links.map(linkRow).join('')}</tbody></table>` : '<p class="meta">Chưa có liên kết.</p>'}</div>
@@ -446,10 +459,14 @@ function viewSources() {
     <td data-l="Lượt gần nhất">${s.lastRunAt ? `${esc(fmtTime(s.lastRunAt))}<div class="meta">tải ${esc(s.lastFetched ?? 0)}, mới ${esc(s.lastNew ?? 0)}</div>` : '—'}</td>
     <td data-l="Lỗi">${s.lastError ? `<span style="color:var(--hot)">${esc(s.lastError)}</span>` : '—'}</td>
     ${S.owner ? `<td><button class="sm ghost" data-act="toggle-src" data-id="${esc(s.id)}">${s.enabled ? 'Tắt' : 'Bật'}</button></td>` : ''}</tr>`).join('') || `<tr><td colspan="6">${S.loaded ? 'Chưa cấu hình nguồn nào.' : 'Đang tải…'}</td></tr>`}</tbody></table></div>
-   ${S.owner ? `<details class="panel"><summary><b>Thêm nguồn</b></summary><form id="srcform" class="f" style="margin-top:10px"><div class="row2"><label>Mã nguồn<input name="id" required pattern="[a-z0-9-]+" placeholder="vd: adafruit-blog"></label><label>Tên<input name="name" required></label></div>
-    <div class="row2"><label>Loại<select name="type"><option value="rss">RSS/Atom</option><option value="github-releases">GitHub releases</option><option value="etsy-api">Etsy API</option></select></label><label>Áp dụng cho<select name="kind"><option value="component">Linh kiện</option><option value="build">Thành phẩm</option></select></label></div>
-    <label>URL<input name="url" type="url" required pattern="https://.*"></label><label>Từ khóa lọc <span class="hint">cách nhau bằng dấu phẩy; để trống là lấy hết</span><input name="match"></label>
-    <button>Lưu nguồn (đang tắt, bật khi sẵn sàng)</button></form></details>` : ''}
+   ${S.owner ? `<details class="panel" open><summary><b>Thêm nguồn</b></summary><p class="meta">Dán địa chỉ trang có danh sách sản phẩm mới (cửa hàng, trang tin, RSS). Lượt quét sau sẽ đọc trang này, tự thêm linh kiện mới vào Danh mục (bỏ trùng) kèm công dụng và dự án gợi ý.</p>
+    <form id="srcform" class="f" style="margin-top:10px">
+    <div class="row2"><label>Tên nguồn<input name="name" required placeholder="vd: Hshop - sản phẩm mới"></label><label>Địa chỉ trang<input name="url" type="url" required pattern="https://.*" placeholder="https://..."></label></div>
+    <div class="row2"><label>Kiểu nguồn<select name="type"><option value="web-page">Trang web có danh sách sản phẩm</option><option value="rss">RSS/Atom (trang tin)</option><option value="web-search">Tìm theo từ khóa trên trang này</option><option value="github-releases">GitHub releases</option></select></label>
+     <label>Loại trang<select name="platform"><option value="shop">Cửa hàng (có giá bán)</option><option value="maker">Hãng sản xuất</option><option value="news">Trang tin, blog, dự án</option></select></label></div>
+    <div class="row2"><label>Từ khóa tìm <span class="hint">chỉ cho kiểu "tìm theo từ khóa"; cách nhau bằng dấu phẩy</span><input name="queries" placeholder="vd: máy tạo khói, sò nóng lạnh, pin 21V"></label>
+     <label>Ghi chú cho bộ quét <span class="hint">không bắt buộc</span><input name="note" placeholder="vd: chỉ lấy module, bỏ phụ kiện"></label></div>
+    <button>Lưu và bật nguồn</button></form></details>` : ''}
    <h2 style="margin-top:28px">Lịch sử quét</h2>
    ${S.scans.length ? S.scans.map(r => `<details class="panel"><summary><b>${esc(fmtTime(r.startedAt))}</b> · ${esc(r.trigger === 'scheduled' ? 'Định kỳ' : 'Quét tay')} · <span class="pill ${r.status === 'ok' ? 'ok' : r.status === 'failed' ? 'err' : 'hid'}">${esc({ ok: 'Thành công', partial: 'Một phần lỗi', failed: 'Lỗi', empty: 'Không gọi nguồn nào' }[r.status] || r.status)}</span> · mới ${esc(r.totals?.newItems ?? 0)}, trùng ${esc(r.totals?.duplicates ?? 0)}, lỗi ${esc(r.totals?.errors ?? 0)} <span class="meta mono">${esc(r.runId)}</span></summary>
      <table class="stack"><thead><tr><th>Nguồn</th><th>Kết quả</th><th>Tải</th><th>Khớp</th><th>Mới</th><th>Trùng</th></tr></thead><tbody>${(r.sources || []).map(s => `<tr><td data-l="Nguồn">${esc(s.name)}</td><td data-l="Kết quả">${s.status === 'error' ? `<span style="color:var(--hot)">Lỗi: ${esc(s.error)}</span>` : s.status === 'skipped' ? esc(s.note || 'Bỏ qua') : 'Ổn'}</td><td class="num" data-l="Tải">${esc(s.fetched ?? '')}</td><td class="num" data-l="Khớp">${esc(s.matched ?? '')}</td><td class="num" data-l="Mới">${esc(s.newCount ?? '')}</td><td class="num" data-l="Trùng">${esc(s.dupCount ?? '')}</td></tr>`).join('')}</tbody></table></details>`).join('') : `<div class="empty">${S.loaded ? 'Chưa có lượt quét nào.' : 'Đang tải…'}</div>`}
@@ -459,9 +476,15 @@ function viewSources() {
 document.addEventListener('submit', async e => {
   if (e.target.id === 'srcform') {
     e.preventDefault(); const fd = new FormData(e.target);
-    const id = C.slug(fd.get('id'));
-    if (S.sources.some(s => s.id === id)) { toast('Mã nguồn đã tồn tại'); return; }
-    try { await save('sources/' + id, { name: fd.get('name'), type: fd.get('type'), kind: fd.get('kind'), url: fd.get('url'), match: list(fd.get('match')), enabled: false, platform: fd.get('type') === 'etsy-api' ? 'etsy' : 'web', note: 'Thêm bởi chủ sở hữu ' + today() }); toast('Đã lưu nguồn (đang tắt)'); e.target.reset(); } catch (err) { toast('Không lưu được: ' + err.message); }
+    const url = String(fd.get('url') || '').trim();
+    let host = ''; try { host = new URL(url).hostname.replace(/^www\./, ''); } catch (err) { toast('Địa chỉ không hợp lệ'); return; }
+    let id = C.slug(fd.get('name') || host).slice(0, 40) || C.slug(host);
+    if (S.sources.some(s => s.id === id)) id = id + '-' + C.hash(url).slice(0, 4);
+    if (S.sources.some(s => C.canonicalUrl(s.url) === C.canonicalUrl(url))) { toast('Nguồn này đã có trong danh sách'); return; }
+    const type = fd.get('type');
+    try { await save('sources/' + id, { name: fd.get('name'), type, kind: 'component', url, platform: fd.get('platform') || 'web', match: [],
+      queries: type === 'web-search' ? list(fd.get('queries')) : [], domains: type === 'web-search' ? [host] : [],
+      enabled: true, note: [fd.get('note'), 'Thêm bởi chủ sở hữu ' + today()].filter(Boolean).join(' · ') }); toast('Đã lưu và bật nguồn. Lượt quét sau sẽ đọc nguồn này.'); e.target.reset(); } catch (err) { toast('Không lưu được: ' + err.message); }
   }
   if (e.target.id === 'itemform') { e.preventDefault(); await submitItem(e.target); }
 });
@@ -506,6 +529,8 @@ function viewForm(it, q) {
     <label>Tóm tắt<textarea name="summary">${esc(d.summary || '')}</textarea></label>
     <div class="row2"><label>Chức năng<textarea name="function">${esc(d.function || '')}</textarea></label><label>Nguyên lý<textarea name="principle">${esc(d.principle || '')}</textarea></label></div>
     <div class="row2"><label>Công dụng<textarea name="uses">${esc(d.uses || '')}</textarea></label><label>Ví dụ <span class="hint">mỗi dòng một ví dụ</span><textarea name="examples">${esc((d.examples || []).join('\n'))}</textarea></label></div>
+    <div class="row2"><label>Công dụng (ngắn gọn)<textarea name="congDung">${esc(d.congDung || '')}</textarea></label><label>Dùng vào việc gì<textarea name="viecDung">${esc(d.viecDung || '')}</textarea></label></div>
+    <label>Dự án thực tế có thể làm <span class="hint">mỗi dòng một dự án</span><textarea name="duAn">${esc((d.duAn || []).join('\n'))}</textarea></label>
     ${comps.length ? `<fieldset><legend>Linh kiện sử dụng</legend><div class="chips">${comps.map(c => `<label class="chip" style="font-weight:400"><input type="checkbox" name="components" value="${esc(c.id)}" style="width:auto;min-height:0;margin-right:6px" ${(d.components || []).includes(c.id) ? 'checked' : ''}>${esc(c.nameEn || c.nameVi)}</label>`).join('')}</div></fieldset>` : ''}
     <fieldset><legend>Thông số đã kiểm chứng</legend><p class="hint">Mỗi thông số phải có URL nguồn https. Dòng thiếu nguồn sẽ không được lưu.</p><div id="specs">${(d.specs || []).map(repSpec).join('') || repSpec()}</div><button type="button" class="sm ghost" data-add="spec">+ Thêm thông số</button></fieldset>
     <fieldset><legend>Liên kết (hãng, nhà bán, datasheet, video, dự án, mô phỏng, Etsy, sàn khác)</legend><div id="links">${(d.links || []).map(repLink).join('') || repLink()}</div><button type="button" class="sm ghost" data-add="link">+ Thêm liên kết</button></fieldset>
@@ -547,7 +572,7 @@ async function submitItem(form) {
   if (!editId && S.items.some(i => i.id === id)) id += '-' + C.hash(now).slice(0, 4);
   const item = {
     kind: fd.get('kind'), nameVi, nameEn, codes, brand: String(fd.get('brand') || '').trim(), chip: String(fd.get('chip') || '').trim(),
-    topics: list(fd.get('topics')), summary: fd.get('summary'), function: fd.get('function'), principle: fd.get('principle'), uses: fd.get('uses'),
+    topics: list(fd.get('topics')), summary: fd.get('summary'), function: fd.get('function'), principle: fd.get('principle'), uses: fd.get('uses'), congDung: fd.get('congDung') || '', viecDung: fd.get('viecDung') || '', duAn: String(fd.get('duAn') || '').split('\n').map(x => x.trim()).filter(Boolean),
     examples: String(fd.get('examples') || '').split('\n').map(s => s.trim()).filter(Boolean), components: fd.getAll('components'),
     specs: specs.filter(s => https(s.source)), links,
     keywords: { vi: list(fd.get('kwvi')), en: list(fd.get('kwen')), zh: list(fd.get('kwzh')) },
