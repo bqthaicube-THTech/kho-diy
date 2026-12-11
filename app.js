@@ -83,7 +83,7 @@ function sub(ref, cb, label) {
 }
 async function boot() {
   render();
-  loadCatalog(); loadVideos();
+  loadCatalog(); loadVideos(); loadLinks();
   const timer = setTimeout(() => { if (!S.loaded) { S.err = 'Chưa nhận được dữ liệu sau 10 giây. Hãy mở trang trong Claude khi đã đăng nhập.'; render(); } }, 10000);
   if (!window.claude || !window.claude.use) { clearTimeout(timer); return bootStatic(); }
   const [db, user] = await Promise.all([claude.use('db'), claude.use('user')]);
@@ -148,6 +148,7 @@ function render(fromData) {
   else if (isList) html = viewList(view, filters);
   else if (view.startsWith('sp-')) html = viewDetail(view.slice(3));
   else if (view === 'tong-hop') html = viewAggregate(filters);
+  else if (view === 'link-chu-y') html = viewLinks(filters);
   else if (view === 'nguon') html = viewSources();
   else if (view === 'radar') html = viewRadar(filters);
   else if (view === 'them') html = viewForm(null, null);
@@ -334,6 +335,28 @@ async function requestScan() {
 }
 
 /* ---------- Tổng hợp nguồn ---------- */
+/* ---------- Tổng hợp các link chú ý ---------- */
+S.links = []; S.linkState = 'Đang tải…';
+async function loadLinks() {
+  try { const r = await fetch('data/links.json', { cache: 'no-cache' }); if (!r.ok) throw new Error('HTTP ' + r.status); S.links = await r.json(); S.linkState = ''; }
+  catch (e) { S.linkState = 'Không tải được danh sách link: ' + (e.message || e); }
+  render(true);
+}
+function viewLinks(f) {
+  const t = f.topic || '';
+  const topics = [...new Set(S.links.map(l => l.topic).filter(Boolean))];
+  const rows = S.links.filter(l => !t || C.slug(l.topic) === t).sort((a, b) => String(b.addedAt).localeCompare(String(a.addedAt)));
+  return `<section class="wrap band"><h1>Tổng hợp các link chú ý</h1><p class="lead">Link tham khảo chủ sở hữu gửi, kèm tóm tắt ngắn nội dung trang. Tóm tắt dựa trên nội dung đọc được vào ngày kiểm tra.</p>
+   ${topics.length > 1 ? `<div class="chips">${[['', 'Tất cả']].concat(topics.map(x => [C.slug(x), x])).map(([k, v]) => `<a class="chip" aria-pressed="${t === k}" href="${esc(C.buildHash('link-chu-y', { topic: k }))}">${esc(v)}</a>`).join('')}</div>` : ''}
+   <p class="meta">${S.linkState || rows.length + ' link'}</p>
+   ${rows.map(l => `<article class="panel"><div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">${l.topic ? `<span class="pill">${esc(l.topic)}</span>` : ''}<span class="meta mono">${esc(host(l.url))}</span></div>
+     <h3 style="margin:8px 0 4px"><a href="${esc(https(l.url))}" target="_blank" rel="noopener">${esc(l.title)}</a></h3>
+     ${l.site ? `<div class="meta">${esc(l.site)}</div>` : ''}
+     <p style="margin:8px 0">${esc(l.summary)}</p>
+     ${l.why ? `<p class="meta"><b>Vì sao chú ý:</b> ${esc(l.why)}</p>` : ''}
+     <p class="meta">Thêm ngày ${esc(fmtDate(l.addedAt))} · Kiểm tra nội dung ngày ${esc(fmtDate(l.checkedAt))}</p></article>`).join('')}
+  </section>`;
+}
 function viewAggregate(f) {
   const rows = [];
   for (const it of S.items.filter(visible)) {
