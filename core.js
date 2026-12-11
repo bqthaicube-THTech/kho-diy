@@ -31,7 +31,9 @@
     const comp = (item.codes || []).concat([item.nameEn, item.nameVi]).map(compact);
     // từ có gạch/chấm (ESP32-S3, Wi-Fi) cũng được lưu dạng viết liền
     const words = fold(parts.join(' ')).split(/\s+/).map(compact).filter(Boolean);
-    return { text, comp, toks: new Set(tokens(parts.join(' ')).concat(comp, words)) };
+    // Công dụng, việc dùng, dự án: chỉ khớp yếu (điểm thấp) để không lấn tên và mã.
+    const desc = fold([item.congDung, item.viecDung, (item.duAn || []).join(' ')].join(' '));
+    return { text, comp, desc, toks: new Set(tokens(parts.join(' ')).concat(comp, words)) };
   }
 
   // Điểm tìm kiếm. 0 = không khớp.
@@ -56,6 +58,7 @@
       if (h.toks.has(t)) s = 30;
       else if (h.comp.some(c => c.includes(t))) s = 20;
       else if (t.length >= 2 && h.text.includes(t)) s = 10;
+      else if (t.length >= 3 && h.desc && h.desc.includes(t)) s = 3;
       if (!s) { all = false; break; }
       tokScore += s;
     }
