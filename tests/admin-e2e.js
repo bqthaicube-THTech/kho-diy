@@ -18,6 +18,8 @@ const check = (cond, msg) => { console.log((cond ? 'OK   ' : 'FAIL ') + msg); if
 
 async function route(r) {
   const req = r.request(); const url = new URL(req.url());
+  const bm = url.pathname.match(/^\/repos\/[^/]+\/[^/]+\/git\/blobs\/([0-9a-f]+)$/);
+  if (bm) { const f = [...files.values()].find(x => x.sha === bm[1]); return f ? r.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify({ sha: f.sha, encoding: 'base64', content: Buffer.from(f.text).toString('base64') }) }) : r.fulfill({ status: 404, body: '{}' }); }
   const m = url.pathname.match(/^\/repos\/[^/]+\/[^/]+(?:\/contents\/(.+))?$/);
   if (!m) return r.fulfill({ status: 404, body: '{}' });
   if (!m[1]) return r.fulfill({ status: req.headers()['authorization'] === 'Bearer github_pat_TESTONLY' ? 200 : 401, contentType: 'application/json', body: JSON.stringify({ full_name: REPO }) });
@@ -25,7 +27,7 @@ async function route(r) {
   if (req.method() === 'GET') {
     const f = files.get(p);
     if (!f) return r.fulfill({ status: 404, contentType: 'application/json', body: '{"message":"Not Found"}' });
-    return r.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify({ sha: f.sha, content: Buffer.from(f.text).toString('base64') }) });
+    return r.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(Buffer.byteLength(f.text) > 1e6 ? { sha: f.sha, size: Buffer.byteLength(f.text), encoding: 'none', content: '' } : { sha: f.sha, size: Buffer.byteLength(f.text), encoding: 'base64', content: Buffer.from(f.text).toString('base64') }) });
   }
   if (req.method() === 'PUT') {
     if (req.headers()['authorization'] !== 'Bearer github_pat_TESTONLY') return r.fulfill({ status: 401, body: '{"message":"Bad credentials"}' });

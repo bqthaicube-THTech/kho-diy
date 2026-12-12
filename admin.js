@@ -21,9 +21,22 @@
     if (!r.ok) { const e = new Error('GitHub ' + r.status + ': ' + ((await r.json().catch(() => ({}))).message || '')); e.status = r.status; throw e; }
     return r.json();
   }
+  // Tệp trên 1 MB: API contents trả content rỗng (encoding "none"), nên đọc qua git/blobs (tới 100 MB).
   async function getJson(token, file) {
     const f = await gh(token, 'GET', file);
-    return f ? { sha: f.sha, data: JSON.parse(b64utf8(f.content)) } : null;
+    if (!f) return null;
+    let content = f.content || '';
+    if (!content && (f.encoding === 'none' || f.size > 0)) {
+      const r = await fetch('https://api.github.com/repos/' + REPO + '/git/blobs/' + f.sha, {
+        cache: 'no-store',
+        headers: Object.assign({ Accept: 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28' }, token ? { Authorization: 'Bearer ' + token } : {})
+      });
+      if (!r.ok) { const e = new Error('GitHub ' + r.status + ' khi tải ' + file); e.status = r.status; throw e; }
+      content = (await r.json()).content || '';
+    }
+    if (!content) throw new Error('Tệp ' + file + ' trên GitHub đang trống.');
+    try { return { sha: f.sha, data: JSON.parse(b64utf8(content)) }; }
+    catch (e) { throw new Error('Tệp ' + file + ' trên GitHub bị hỏng (không đọc được JSON).'); }
   }
 
   // Cơ sở dữ liệu giả lập đúng phần API mà app.js dùng: collection/orderBy/limit/onSnapshot, doc/set/update.
@@ -69,10 +82,15 @@
   async function openSession(dek, onStatus) {
     const vault = await loadVault();
     if (!vault.token) throw new Error('Chưa có khóa GitHub trong vault. Mở setup.html để thêm.');
-    const token = await V.openJSON(dek, vault.token);
-    const pf = await getJson(token, 'data/private.enc.json');
-    if (!pf) throw new Error('Chưa có dữ liệu ẩn trên repo. Hãy báo Claude chuyển dữ liệu vào.');
-    const s = { dek, token, sha: pf.sha, bundle: await V.openJSON(dek, pf.data), pending: [], timer: null, saving: null, onStatus };
+    let token, pf, bundle;
+    try { token = await V.openJSON(dek, vault.token); }
+    catch (e) { throw new Error('Mật khẩu đúng nhưng không mở được khóa GitHub trong vault. Mở setup.html để thêm lại khóa GitHub.'); }
+    try { pf = await getJson(token, 'data/private.enc.json'); }
+    catch (e) { throw new Error('Mật khẩu đúng nhưng không tải được dữ liệu ẩn từ GitHub (' + e.message + '). Thử lại sau ít phút.'); }
+    if (!pf) throw new Error('Mật khẩu đúng nhưng chưa có dữ liệu ẩn trên repo. Hãy báo Claude chuyển dữ liệu vào.');
+    try { bundle = await V.openJSON(dek, pf.data); }
+    catch (e) { throw new Error('Mật khẩu đúng nhưng không giải mã được dữ liệu ẩn (tệp có thể bị hỏng). Hãy báo Claude kiểm tra.'); }
+    const s = { dek, token, sha: pf.sha, bundle, pending: [], timer: null, saving: null, onStatus };
     s.schedule = () => { clearTimeout(s.timer); onStatus('Có thay đổi chưa lưu…'); s.timer = setTimeout(() => commit(s), 1200); };
     s.db = makeDb(s);
     return s;
@@ -112,7 +130,9 @@
   }
 
   async function login(password) {
-    const vault = await loadVault();
+    let vault;
+    try { vault = await loadVault(); }
+    catch (e) { throw new Error(/setup\.html/.test(e.message) ? e.message : 'Không tải được tệp khóa (keys/vault.json). Kiểm tra mạng rồi thử lại.'); }
     let dek;
     try { dek = await V.unlockPassword(vault.password, password); } catch (e) { throw new Error('Sai mật khẩu.'); }
     sessionStorage.setItem(SS, V.b64(await V.rawDek(dek)));
