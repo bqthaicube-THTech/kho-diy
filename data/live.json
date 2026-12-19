@@ -1,5 +1,5 @@
 {
- "exportedAt": "2026-12-16T07:30:38.562Z",
+ "exportedAt": "2026-12-19T07:29:30.663Z",
  "items": [
   {
    "brand": "Arduino",
@@ -2549,6 +2549,85 @@
    }
   },
   {
+   "id": "sc-7inch-fhd-hdmi-amoled-touch-display-48fd",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "7inch FHD HDMI AMOLED Touch Display",
+   "nameEn": "7inch FHD HDMI AMOLED Touch Display",
+   "codes": [
+    "36655"
+   ],
+   "modelRefs": [],
+   "brand": "",
+   "chip": "",
+   "topics": [
+    "OLED, TFT, E-Ink & HMI"
+   ],
+   "group": "OLED, TFT, E-Ink & HMI",
+   "summary": "Màn hình AMOLED 7 inch Full HD, cảm ứng, cắm cổng HDMI.",
+   "summaryNote": "Tự động thêm từ Waveshare: sản phẩm mới. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Màn hình AMOLED 7 inch Full HD, cảm ứng, cắm cổng HDMI.",
+   "viecDung": "Dùng làm màn hình phụ cho Raspberry Pi, máy tính mini, máy chơi game tự làm.",
+   "duAn": [
+    "Máy chơi game cầm tay Raspberry Pi",
+    "Màn hình phụ hiển thị thông số máy tính",
+    "Cyberdeck (máy tính xách tay tự chế)"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "$125.91 - $129.99",
+   "keywords": {
+    "vi": [
+     "7inch FHD HDMI AMOLED Touch Display"
+    ],
+    "en": [
+     "7inch FHD HDMI AMOLED Touch Display"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-19",
+     "evidence": "Bộ quét tìm thấy tại Waveshare: sản phẩm mới, lượt r20261219071939"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "maker",
+     "label": "Waveshare: sản phẩm mới: 7inch FHD HDMI AMOLED Touch Display",
+     "url": "https://www.waveshare.com/7inch-fhd-amoled.htm",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.waveshare.com/7inch-fhd-amoled.htm",
+     "title": "7inch FHD HDMI AMOLED Touch Display",
+     "fields": [
+      "tên",
+      "giá"
+     ],
+     "checkedAt": "2026-12-19"
+    }
+   ],
+   "scan": {
+    "runId": "r20261219071939",
+    "sourceId": "waveshare-new"
+   }
+  },
+  {
    "id": "sc-8-14in-e-ink-spectra-6-full-color-display-42e1",
    "kind": "component",
    "status": "published",
@@ -4697,6 +4776,88 @@
    }
   },
   {
+   "id": "sc-advantech-mio-5380-ryzen-ai-embedded-sbc-00ad",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Advantech MIO-5380 Ryzen AI embedded SBC",
+   "nameEn": "Advantech MIO-5380 Ryzen AI embedded SBC",
+   "codes": [
+    "MIO-5380"
+   ],
+   "modelRefs": [],
+   "brand": "Advantech",
+   "chip": "",
+   "topics": [
+    "Linh kiện mới"
+   ],
+   "group": "Linh kiện mới",
+   "summary": "Máy tính nhúng 3.5 inch dùng chip AMD Ryzen AI, hiệu năng AI 80 TOPS, RAM tới 128GB.",
+   "summaryNote": "Tự động thêm từ Electronics-Lab (RSS). Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Máy tính nhúng 3.5 inch dùng chip AMD Ryzen AI, hiệu năng AI 80 TOPS, RAM tới 128GB.",
+   "viecDung": "Dùng cho thiết bị công nghiệp cần xử lý AI mạnh: thị giác máy, robot, kiosk.",
+   "duAn": [
+    "Robot tự hành có camera AI",
+    "Kiosk nhận diện khuôn mặt",
+    "Máy soi lỗi sản phẩm tốc độ cao"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "Advantech MIO-5380 Ryzen AI embedded SBC"
+    ],
+    "en": [
+     "Advantech MIO-5380 Ryzen AI embedded SBC"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-19",
+     "evidence": "Bộ quét tìm thấy tại Electronics-Lab (RSS), lượt r20261219071939"
+    },
+    "announcedAt": {
+     "date": "2026-12-17",
+     "sourceUrl": "https://www.electronics-lab.com/news/advantech-mio-5380-ryzen-ai-embedded-sbc-with-80-tops-ai-performance/",
+     "sourceLabel": "Electronics-Lab (RSS)"
+    }
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "project",
+     "label": "Electronics-Lab (RSS): Advantech MIO-5380 Ryzen AI embedded SBC",
+     "url": "https://www.electronics-lab.com/news/advantech-mio-5380-ryzen-ai-embedded-sbc-with-80-tops-ai-performance/",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.electronics-lab.com/news/advantech-mio-5380-ryzen-ai-embedded-sbc-with-80-tops-ai-performance/",
+     "title": "Advantech MIO-5380 Ryzen AI embedded SBC",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-19"
+    }
+   ],
+   "scan": {
+    "runId": "r20261219071939",
+    "sourceId": "electronics-lab"
+   }
+  },
+  {
    "id": "sc-agm-micro-ag32-risc-v-mcu-with-cpld-e430",
    "kind": "component",
    "status": "published",
@@ -4930,6 +5091,82 @@
    "scan": {
     "runId": "r20261216071739",
     "sourceId": "sparkfun-new"
+   }
+  },
+  {
+   "id": "sc-all-st-motion-sensor-breakout-board-e175",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "All-ST Motion Sensor Breakout Board",
+   "nameEn": "All-ST Motion Sensor Breakout Board",
+   "codes": [],
+   "modelRefs": [],
+   "brand": "Pesky Products",
+   "chip": "",
+   "topics": [
+    "Cảm biến & đo lường"
+   ],
+   "group": "Cảm biến & đo lường",
+   "summary": "Bo cảm biến chuyển động gồm các cảm biến ST: gia tốc, con quay, từ trường, áp suất.",
+   "summaryNote": "Tự động thêm từ Tindie: module cộng đồng. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Bo cảm biến chuyển động gồm các cảm biến ST: gia tốc, con quay, từ trường, áp suất.",
+   "viecDung": "Dùng để đo nghiêng, xoay, hướng và độ cao cho robot, flycam, thiết bị đeo.",
+   "duAn": [
+    "Bộ cân bằng cho xe hai bánh tự cân bằng",
+    "La bàn điện tử và đo độ cao",
+    "Bộ ghi chuyển động cho vận động viên"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "All-ST Motion Sensor Breakout Board"
+    ],
+    "en": [
+     "All-ST Motion Sensor Breakout Board"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-19",
+     "evidence": "Bộ quét tìm thấy tại Tindie: module cộng đồng, lượt r20261219071939"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "Tindie: module cộng đồng: All-ST Motion Sensor Breakout Board",
+     "url": "https://www.tindie.com/products/onehorse/all-st-motion-sensor-breakout-board/",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.tindie.com/products/onehorse/all-st-motion-sensor-breakout-board/",
+     "title": "All-ST Motion Sensor Breakout Board",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-19"
+    }
+   ],
+   "scan": {
+    "runId": "r20261219071939",
+    "sourceId": "tindie"
    }
   },
   {
@@ -6041,6 +6278,89 @@
    }
   },
   {
+   "id": "sc-arduino-uno-uwb-shield-065e",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Arduino UNO UWB Shield",
+   "nameEn": "Arduino UNO UWB Shield",
+   "codes": [
+    "ASX00087"
+   ],
+   "modelRefs": [],
+   "brand": "Arduino",
+   "chip": "",
+   "topics": [
+    "Vi điều khiển & board"
+   ],
+   "group": "Vi điều khiển & board",
+   "summary": "Shield gắn lên Arduino UNO, có module UWB (siêu băng rộng) để đo khoảng cách và định vị trong nhà chính xác tới cỡ centimet.",
+   "summaryNote": "Tự động thêm từ CNX Software (RSS). Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Shield gắn lên Arduino UNO, có module UWB (siêu băng rộng) để đo khoảng cách và định vị trong nhà chính xác tới cỡ centimet.",
+   "viecDung": "Dùng để định vị người, xe, robot trong nhà nơi GPS không bắt được, hoặc đo khoảng cách giữa hai thiết bị.",
+   "duAn": [
+    "Robot tự đi theo người cầm thẻ UWB",
+    "Hệ thống tìm đồ thất lạc trong kho",
+    "Cửa tự mở khi chủ nhà mang thẻ tới gần"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "$36",
+   "keywords": {
+    "vi": [
+     "Arduino UNO UWB Shield"
+    ],
+    "en": [
+     "Arduino UNO UWB Shield"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-19",
+     "evidence": "Bộ quét tìm thấy tại CNX Software (RSS), lượt r20261219071939"
+    },
+    "announcedAt": {
+     "date": "2026-12-18",
+     "sourceUrl": "https://www.cnx-software.com/2026/12/18/36-arduino-uno-uwb-shield-adds-indoor-positioning-to-the-uno-q-sbc/",
+     "sourceLabel": "CNX Software (RSS)"
+    }
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "project",
+     "label": "CNX Software (RSS): Arduino UNO UWB Shield",
+     "url": "https://www.cnx-software.com/2026/12/18/36-arduino-uno-uwb-shield-adds-indoor-positioning-to-the-uno-q-sbc/",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.cnx-software.com/2026/12/18/36-arduino-uno-uwb-shield-adds-indoor-positioning-to-the-uno-q-sbc/",
+     "title": "Arduino UNO UWB Shield",
+     "fields": [
+      "tên",
+      "giá"
+     ],
+     "checkedAt": "2026-12-19"
+    }
+   ],
+   "scan": {
+    "runId": "r20261219071939",
+    "sourceId": "cnx-software"
+   }
+  },
+  {
    "id": "sc-arduino-ventuno-q-edge-ai-computer-qualcomm-stm32-cafb",
    "kind": "component",
    "status": "published",
@@ -6195,6 +6515,90 @@
    "scan": {
     "runId": "r20261216071739",
     "sourceId": "tindie"
+   }
+  },
+  {
+   "id": "sc-astronav-nano-rp2350a-model-rocket-flight-computer-9e03",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "AstroNav Nano RP2350A model rocket flight computer",
+   "nameEn": "AstroNav Nano RP2350A model rocket flight computer",
+   "codes": [
+    "AstroNav Nano"
+   ],
+   "modelRefs": [
+    "RP2350A"
+   ],
+   "brand": "YoupSpace",
+   "chip": "",
+   "topics": [
+    "Vi điều khiển & board"
+   ],
+   "group": "Vi điều khiển & board",
+   "summary": "Bo máy tính bay siêu nhỏ (16 x 13.6 mm) cho tên lửa mô hình, chip RP2350A, cảm biến quán tính ICM-45686 và cảm biến áp suất BMP581.",
+   "summaryNote": "Tự động thêm từ CNX Software (RSS). Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Bo máy tính bay siêu nhỏ (16 x 13.6 mm) cho tên lửa mô hình, chip RP2350A, cảm biến quán tính ICM-45686 và cảm biến áp suất BMP581.",
+   "viecDung": "Dùng để ghi độ cao, gia tốc khi bay và kích hoạt bung dù cho tên lửa mô hình.",
+   "duAn": [
+    "Tên lửa nước/tên lửa mô hình tự bung dù",
+    "Ghi dữ liệu bay để vẽ biểu đồ độ cao",
+    "Máy đo độ cao cho tàu lượn, flycam tự chế"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "AstroNav Nano RP2350A model rocket flight computer"
+    ],
+    "en": [
+     "AstroNav Nano RP2350A model rocket flight computer"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-19",
+     "evidence": "Bộ quét tìm thấy tại CNX Software (RSS), lượt r20261219071939"
+    },
+    "announcedAt": {
+     "date": "2026-12-17",
+     "sourceUrl": "https://www.cnx-software.com/2026/12/17/astronav-nano-a-tiny-rp2350a-powered-open-source-flight-computer-for-model-rockets/",
+     "sourceLabel": "CNX Software (RSS)"
+    }
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "project",
+     "label": "CNX Software (RSS): AstroNav Nano RP2350A model rocket flight computer",
+     "url": "https://www.cnx-software.com/2026/12/17/astronav-nano-a-tiny-rp2350a-powered-open-source-flight-computer-for-model-rockets/",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.cnx-software.com/2026/12/17/astronav-nano-a-tiny-rp2350a-powered-open-source-flight-computer-for-model-rockets/",
+     "title": "AstroNav Nano RP2350A model rocket flight computer",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-19"
+    }
+   ],
+   "scan": {
+    "runId": "r20261219071939",
+    "sourceId": "cnx-software"
    }
   },
   {
@@ -6354,6 +6758,85 @@
    ],
    "scan": {
     "runId": "r20261216071739",
+    "sourceId": "lcsc-tu-khoa"
+   }
+  },
+  {
+   "id": "sc-b1205m-2wr3-1722",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "B1205M-2WR3",
+   "nameEn": "B1205M-2WR3",
+   "codes": [
+    "B1205M-2WR3",
+    "C19724250"
+   ],
+   "modelRefs": [],
+   "brand": "",
+   "chip": "",
+   "topics": [
+    "Linh kiện mới"
+   ],
+   "group": "Linh kiện mới",
+   "summary": "Module nguồn DC-DC cách ly 2W, vào 12V ra 5V.",
+   "summaryNote": "Tự động thêm từ LCSC: tìm theo từ khóa. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Module nguồn DC-DC cách ly 2W, vào 12V ra 5V.",
+   "viecDung": "Dùng để lấy 5V cách ly từ nguồn 12V cho vi điều khiển, giao tiếp công nghiệp.",
+   "duAn": [
+    "Cấp 5V cách ly cho module RS485/CAN",
+    "Nguồn cho mạch đo điện áp cao",
+    "Tách đất giữa hai mạch điện khác nhau"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "B1205M-2WR3"
+    ],
+    "en": [
+     "B1205M-2WR3"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-19",
+     "evidence": "Bộ quét tìm thấy tại LCSC: tìm theo từ khóa, lượt r20261219071939"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "LCSC: tìm theo từ khóa: B1205M-2WR3",
+     "url": "https://www.lcsc.com/product-detail/C19724250.html",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.lcsc.com/product-detail/C19724250.html",
+     "title": "B1205M-2WR3",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-19"
+    }
+   ],
+   "scan": {
+    "runId": "r20261219071939",
     "sourceId": "lcsc-tu-khoa"
    }
   },
@@ -7066,6 +7549,84 @@
    "scan": {
     "runId": "r20261211150557",
     "sourceId": "hshop"
+   }
+  },
+  {
+   "id": "sc-bme280-breakout-temp-humidity-pressure-sensor-6dcd",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "BME280 Breakout Temp/Humidity/Pressure Sensor",
+   "nameEn": "BME280 Breakout Temp/Humidity/Pressure Sensor",
+   "codes": [],
+   "modelRefs": [
+    "BME280"
+   ],
+   "brand": "SB Components",
+   "chip": "",
+   "topics": [
+    "Cảm biến & đo lường"
+   ],
+   "group": "Cảm biến & đo lường",
+   "summary": "Cảm biến BME280 đo nhiệt độ, độ ẩm và áp suất không khí, giao tiếp I2C/SPI.",
+   "summaryNote": "Tự động thêm từ Tindie: module cộng đồng. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Cảm biến BME280 đo nhiệt độ, độ ẩm và áp suất không khí, giao tiếp I2C/SPI.",
+   "viecDung": "Dùng để làm trạm thời tiết, đo độ cao theo áp suất, giám sát phòng.",
+   "duAn": [
+    "Trạm thời tiết mini gửi dữ liệu lên điện thoại",
+    "Máy đo độ cao cho leo núi",
+    "Giám sát độ ẩm tủ chống ẩm máy ảnh"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "BME280 Breakout Temp/Humidity/Pressure Sensor"
+    ],
+    "en": [
+     "BME280 Breakout Temp/Humidity/Pressure Sensor"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-19",
+     "evidence": "Bộ quét tìm thấy tại Tindie: module cộng đồng, lượt r20261219071939"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "Tindie: module cộng đồng: BME280 Breakout Temp/Humidity/Pressure Sensor",
+     "url": "https://www.tindie.com/products/sbc/bme280-breakout-temphumiditypressure-sensor/",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.tindie.com/products/sbc/bme280-breakout-temphumiditypressure-sensor/",
+     "title": "BME280 Breakout Temp/Humidity/Pressure Sensor",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-19"
+    }
+   ],
+   "scan": {
+    "runId": "r20261219071939",
+    "sourceId": "tindie"
    }
   },
   {
@@ -10975,6 +11536,85 @@
    }
   },
   {
+   "id": "sc-ch32v203c8t6-cbaa",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "CH32V203C8T6",
+   "nameEn": "CH32V203C8T6",
+   "codes": [
+    "CH32V203C8T6",
+    "C3001172"
+   ],
+   "modelRefs": [],
+   "brand": "",
+   "chip": "",
+   "topics": [
+    "Vi điều khiển & board"
+   ],
+   "group": "Vi điều khiển & board",
+   "summary": "Vi điều khiển RISC-V giá rẻ của WCH, 144 MHz, có USB, chân tương thích STM32F103.",
+   "summaryNote": "Tự động thêm từ LCSC: tìm theo từ khóa. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Vi điều khiển RISC-V giá rẻ của WCH, 144 MHz, có USB, chân tương thích STM32F103.",
+   "viecDung": "Dùng thay STM32F103 trong mạch giá rẻ: đọc cảm biến, điều khiển LED, thiết bị USB.",
+   "duAn": [
+    "Bàn phím, chuột USB tự làm",
+    "Đèn LED hiệu ứng giá rẻ",
+    "Bộ chuyển USB sang UART/CAN"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "CH32V203C8T6"
+    ],
+    "en": [
+     "CH32V203C8T6"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-19",
+     "evidence": "Bộ quét tìm thấy tại LCSC: tìm theo từ khóa, lượt r20261219071939"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "LCSC: tìm theo từ khóa: CH32V203C8T6",
+     "url": "https://www.lcsc.com/product-detail/Microcontroller-Units-MCUs-MPUs-SOCs_WCH-Jiangsu-Qin-Heng-CH32V203C8T6_C3001172.html",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.lcsc.com/product-detail/Microcontroller-Units-MCUs-MPUs-SOCs_WCH-Jiangsu-Qin-Heng-CH32V203C8T6_C3001172.html",
+     "title": "CH32V203C8T6",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-19"
+    }
+   ],
+   "scan": {
+    "runId": "r20261219071939",
+    "sourceId": "lcsc-tu-khoa"
+   }
+  },
+  {
    "id": "sc-ch552g-cd66",
    "kind": "component",
    "status": "published",
@@ -12328,6 +12968,90 @@
    }
   },
   {
+   "id": "sc-congatec-conga-pc300-pico-itx-sbc-0e15",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Congatec conga-PC300 Pico-ITX SBC",
+   "nameEn": "Congatec conga-PC300 Pico-ITX SBC",
+   "codes": [
+    "conga-PC300"
+   ],
+   "modelRefs": [
+    "PC300"
+   ],
+   "brand": "congatec",
+   "chip": "",
+   "topics": [
+    "Vi điều khiển & board"
+   ],
+   "group": "Vi điều khiển & board",
+   "summary": "Máy tính nhúng công nghiệp cỡ Pico-ITX dùng chip Intel Core Series 3 có NPU, hai cổng mạng 2.5GbE.",
+   "summaryNote": "Tự động thêm từ Electronics-Lab (RSS). Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Máy tính nhúng công nghiệp cỡ Pico-ITX dùng chip Intel Core Series 3 có NPU, hai cổng mạng 2.5GbE.",
+   "viecDung": "Dùng cho máy công nghiệp, camera AI tại biên, hệ thống cần chạy Windows/Linux bền bỉ.",
+   "duAn": [
+    "Máy kiểm tra lỗi sản phẩm bằng camera AI",
+    "Bộ điều khiển dây chuyền nhỏ",
+    "Máy chủ mạng công nghiệp có TSN"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "Congatec conga-PC300 Pico-ITX SBC"
+    ],
+    "en": [
+     "Congatec conga-PC300 Pico-ITX SBC"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-19",
+     "evidence": "Bộ quét tìm thấy tại Electronics-Lab (RSS), lượt r20261219071939"
+    },
+    "announcedAt": {
+     "date": "2026-12-18",
+     "sourceUrl": "https://www.electronics-lab.com/news/congatec-pairs-intel-core-series-3-with-a-pico-itx-board-for-edge-ai/",
+     "sourceLabel": "Electronics-Lab (RSS)"
+    }
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "project",
+     "label": "Electronics-Lab (RSS): Congatec conga-PC300 Pico-ITX SBC",
+     "url": "https://www.electronics-lab.com/news/congatec-pairs-intel-core-series-3-with-a-pico-itx-board-for-edge-ai/",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.electronics-lab.com/news/congatec-pairs-intel-core-series-3-with-a-pico-itx-board-for-edge-ai/",
+     "title": "Congatec conga-PC300 Pico-ITX SBC",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-19"
+    }
+   ],
+   "scan": {
+    "runId": "r20261219071939",
+    "sourceId": "electronics-lab"
+   }
+  },
+  {
    "id": "sc-creltek-rj-11-sensor-breakout-2457",
    "kind": "component",
    "status": "published",
@@ -12946,6 +13670,86 @@
    "scan": {
     "runId": "r20261216071739",
     "sourceId": "icdayroi"
+   }
+  },
+  {
+   "id": "sc-dfrobot-gravity-geiger-muller-counter-b99c",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "DFRobot Gravity Geiger-Müller counter",
+   "nameEn": "DFRobot Gravity Geiger-Müller counter",
+   "codes": [],
+   "modelRefs": [],
+   "brand": "DFRobot",
+   "chip": "",
+   "topics": [
+    "Mạch chức năng & PCB"
+   ],
+   "group": "Mạch chức năng & PCB",
+   "summary": "Module đếm Geiger-Müller: phát hiện tia phóng xạ (beta, gamma) và xuất xung mỗi lần có hạt đi qua.",
+   "summaryNote": "Tự động thêm từ Hackaday: linh kiện trong bài. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Module đếm Geiger-Müller: phát hiện tia phóng xạ (beta, gamma) và xuất xung mỗi lần có hạt đi qua.",
+   "viecDung": "Dùng để đo mức phóng xạ môi trường hoặc tạo số ngẫu nhiên thật từ thời điểm phân rã phóng xạ.",
+   "duAn": [
+    "Máy đo phóng xạ cầm tay hiển thị trên OLED",
+    "Trạm đo phóng xạ gửi số liệu lên Internet",
+    "Máy tạo số ngẫu nhiên từ phân rã phóng xạ"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "DFRobot Gravity Geiger-Müller counter"
+    ],
+    "en": [
+     "DFRobot Gravity Geiger-Müller counter"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-19",
+     "evidence": "Bộ quét tìm thấy tại Hackaday: linh kiện trong bài, lượt r20261219071939"
+    },
+    "announcedAt": {
+     "date": "2026-12-17",
+     "sourceUrl": "https://hackaday.com/2026/12/17/random-bits-from-nuclear-decay-made-publicly-available/",
+     "sourceLabel": "Hackaday: linh kiện trong bài"
+    }
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "project",
+     "label": "Hackaday: linh kiện trong bài: DFRobot Gravity Geiger-Müller counter",
+     "url": "https://hackaday.com/2026/12/17/random-bits-from-nuclear-decay-made-publicly-available/",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://hackaday.com/2026/12/17/random-bits-from-nuclear-decay-made-publicly-available/",
+     "title": "DFRobot Gravity Geiger-Müller counter",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-19"
+    }
+   ],
+   "scan": {
+    "runId": "r20261219071939",
+    "sourceId": "hackaday-linh-kien"
    }
   },
   {
@@ -14066,6 +14870,165 @@
    }
   },
   {
+   "id": "sc-drv8873spwprq1-27f4",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "DRV8873SPWPRQ1",
+   "nameEn": "DRV8873SPWPRQ1",
+   "codes": [
+    "DRV8873SPWPRQ1",
+    "C2150678"
+   ],
+   "modelRefs": [],
+   "brand": "",
+   "chip": "",
+   "topics": [
+    "Điều khiển động cơ"
+   ],
+   "group": "Điều khiển động cơ",
+   "summary": "IC driver cầu H của TI cho động cơ DC, dòng lớn, có cảm biến dòng và bảo vệ.",
+   "summaryNote": "Tự động thêm từ LCSC: tìm theo từ khóa. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "IC driver cầu H của TI cho động cơ DC, dòng lớn, có cảm biến dòng và bảo vệ.",
+   "viecDung": "Dùng điều khiển động cơ DC, van, chấp hành trong xe và robot.",
+   "duAn": [
+    "Xe robot 2-4 bánh",
+    "Cửa cổng tự động",
+    "Bơm nước điều chỉnh tốc độ"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "DRV8873SPWPRQ1"
+    ],
+    "en": [
+     "DRV8873SPWPRQ1"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-19",
+     "evidence": "Bộ quét tìm thấy tại LCSC: tìm theo từ khóa, lượt r20261219071939"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "LCSC: tìm theo từ khóa: DRV8873SPWPRQ1",
+     "url": "https://www.lcsc.com/product-detail/stepper-motor-driver_texas-instruments-drv8873spwprq1_C2150678.html",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.lcsc.com/product-detail/stepper-motor-driver_texas-instruments-drv8873spwprq1_C2150678.html",
+     "title": "DRV8873SPWPRQ1",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-19"
+    }
+   ],
+   "scan": {
+    "runId": "r20261219071939",
+    "sourceId": "lcsc-tu-khoa"
+   }
+  },
+  {
+   "id": "sc-e-paper-driver-esp32-wifi-bluetooth-giao-tiep-spi-sku-15823-8115",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "E-Paper Driver ESP32 WiFi Bluetooth Giao Tiếp SPI, SKU: 15823",
+   "nameEn": "E-Paper Driver ESP32 WiFi Bluetooth Giao Tiếp SPI, SKU: 15823",
+   "codes": [
+    "15823"
+   ],
+   "modelRefs": [
+    "ESP32"
+   ],
+   "brand": "",
+   "chip": "",
+   "topics": [
+    "OLED, TFT, E-Ink & HMI"
+   ],
+   "group": "OLED, TFT, E-Ink & HMI",
+   "summary": "Bo ESP32 chuyên điều khiển màn hình giấy điện tử (e-paper) qua SPI, có Wi-Fi.",
+   "summaryNote": "Tự động thêm từ ThegioiIC. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Bo ESP32 chuyên điều khiển màn hình giấy điện tử (e-paper) qua SPI, có Wi-Fi.",
+   "viecDung": "Dùng để làm màn hình e-paper cập nhật nội dung qua mạng, chạy pin lâu.",
+   "duAn": [
+    "Lịch, thời tiết treo tường chạy pin nhiều tháng",
+    "Bảng giá điện tử cho cửa hàng",
+    "Bảng tên phòng họp cập nhật qua Wi-Fi"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "E-Paper Driver ESP32 WiFi Bluetooth Giao Tiếp SPI, SKU: 15823"
+    ],
+    "en": [
+     "E-Paper Driver ESP32 WiFi Bluetooth Giao Tiếp SPI, SKU: 15823"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-19",
+     "evidence": "Bộ quét tìm thấy tại ThegioiIC, lượt r20261219071939"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "ThegioiIC: E-Paper Driver ESP32 WiFi Bluetooth Giao Tiếp SPI, SKU: 15823",
+     "url": "https://www.thegioiic.com/e-paper-driver-esp32-wifi-bluetooth-giao-tiep-spi-sku-15823",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.thegioiic.com/e-paper-driver-esp32-wifi-bluetooth-giao-tiep-spi-sku-15823",
+     "title": "E-Paper Driver ESP32 WiFi Bluetooth Giao Tiếp SPI, SKU: 15823",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-19"
+    }
+   ],
+   "scan": {
+    "runId": "r20261219071939",
+    "sourceId": "thegioiic"
+   }
+  },
+  {
    "id": "sc-e22-400t-series-lora-module-collection-fd16",
    "kind": "component",
    "status": "published",
@@ -14218,6 +15181,84 @@
    ],
    "scan": {
     "runId": "r20261212071753",
+    "sourceId": "tindie"
+   }
+  },
+  {
+   "id": "sc-e32-900t20s-high-quality-lora-module-dfbb",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "E32-900T20S high quality LoRa module",
+   "nameEn": "E32-900T20S high quality LoRa module",
+   "codes": [],
+   "modelRefs": [
+    "E32-900T20S"
+   ],
+   "brand": "EBYTE",
+   "chip": "",
+   "topics": [
+    "RF, LoRa, Zigbee & anten"
+   ],
+   "group": "RF, LoRa, Zigbee & anten",
+   "summary": "Module LoRa EBYTE băng 900 MHz, giao tiếp UART, truyền xa vài km.",
+   "summaryNote": "Tự động thêm từ Tindie: module cộng đồng. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Module LoRa EBYTE băng 900 MHz, giao tiếp UART, truyền xa vài km.",
+   "viecDung": "Dùng để gửi dữ liệu cảm biến hoặc lệnh điều khiển đi xa mà không cần mạng điện thoại.",
+   "duAn": [
+    "Báo mực nước ao, ruộng từ xa",
+    "Điều khiển máy bơm cách vài km",
+    "Mạng cảm biến cho trang trại"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "E32-900T20S high quality LoRa module"
+    ],
+    "en": [
+     "E32-900T20S high quality LoRa module"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-19",
+     "evidence": "Bộ quét tìm thấy tại Tindie: module cộng đồng, lượt r20261219071939"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "Tindie: module cộng đồng: E32-900T20S high quality LoRa module",
+     "url": "https://www.tindie.com/products/ebyteiot/e32-900t20s-high-quality-lora-module/",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.tindie.com/products/ebyteiot/e32-900t20s-high-quality-lora-module/",
+     "title": "E32-900T20S high quality LoRa module",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-19"
+    }
+   ],
+   "scan": {
+    "runId": "r20261219071939",
     "sourceId": "tindie"
    }
   },
@@ -14704,6 +15745,166 @@
    }
   },
   {
+   "id": "sc-esp32-c3-mini-development-board-esp32-supermini-development--5d53",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "ESP32-C3 MINI Development Board ESP32 SuperMini Development Board ESP32-C3 Development Board WiFi Bluetooth Expansion Board",
+   "nameEn": "ESP32-C3 MINI Development Board ESP32 SuperMini Development Board ESP32-C3 Development Board WiFi Bluetooth Expansion Board",
+   "codes": [],
+   "modelRefs": [
+    "ESP32-C3",
+    "ESP32"
+   ],
+   "brand": "",
+   "chip": "",
+   "topics": [
+    "Vi điều khiển & board"
+   ],
+   "group": "Vi điều khiển & board",
+   "summary": "Bo ESP32-C3 SuperMini cực nhỏ, giá rẻ, có Wi-Fi và Bluetooth LE, cổng USB-C.",
+   "summaryNote": "Tự động thêm từ AliExpress: tìm theo từ khóa. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Bo ESP32-C3 SuperMini cực nhỏ, giá rẻ, có Wi-Fi và Bluetooth LE, cổng USB-C.",
+   "viecDung": "Dùng cho thiết bị IoT nhỏ gọn: cảm biến, công tắc, đèn điều khiển qua điện thoại.",
+   "duAn": [
+    "Ổ cắm Wi-Fi hẹn giờ",
+    "Cảm biến cửa mở gửi báo về điện thoại",
+    "Đèn LED RGB điều khiển bằng app"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "ESP32-C3 MINI Development Board ESP32 SuperMini Development Board ESP32-C3 Development Board WiFi Bluetooth Expansion Board"
+    ],
+    "en": [
+     "ESP32-C3 MINI Development Board ESP32 SuperMini Development Board ESP32-C3 Development Board WiFi Bluetooth Expansion Board"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-19",
+     "evidence": "Bộ quét tìm thấy tại AliExpress: tìm theo từ khóa, lượt r20261219071939"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "AliExpress: tìm theo từ khóa: ESP32-C3 MINI Development Board ESP32 SuperMini Development Board ESP32-C3 Development Board WiFi Bluetooth Expansion Board",
+     "url": "https://www.aliexpress.com/item/1005007446928015.html",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.aliexpress.com/item/1005007446928015.html",
+     "title": "ESP32-C3 MINI Development Board ESP32 SuperMini Development Board ESP32-C3 Development Board WiFi Bluetooth Expansion Board",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-19"
+    }
+   ],
+   "scan": {
+    "runId": "r20261219071939",
+    "sourceId": "aliexpress-tu-khoa"
+   }
+  },
+  {
+   "id": "sc-esp32-c5-1-54inch-lcd-touch-display-development-board-6316",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "ESP32-C5 1.54inch LCD Touch Display Development Board",
+   "nameEn": "ESP32-C5 1.54inch LCD Touch Display Development Board",
+   "codes": [
+    "ESP32-C5-Touch-LCD-1.54"
+   ],
+   "modelRefs": [
+    "ESP32-C5"
+   ],
+   "brand": "",
+   "chip": "",
+   "topics": [
+    "OLED, TFT, E-Ink & HMI"
+   ],
+   "group": "OLED, TFT, E-Ink & HMI",
+   "summary": "Bo phát triển ESP32-C5 (Wi-Fi 6 hai băng tần) kèm màn hình LCD cảm ứng 1.54 inch.",
+   "summaryNote": "Tự động thêm từ Waveshare: sản phẩm mới. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Bo phát triển ESP32-C5 (Wi-Fi 6 hai băng tần) kèm màn hình LCD cảm ứng 1.54 inch.",
+   "viecDung": "Dùng làm thiết bị hiển thị nhỏ kết nối Wi-Fi: đồng hồ, bảng thông báo, nút điều khiển cảm ứng.",
+   "duAn": [
+    "Đồng hồ thời tiết để bàn",
+    "Công tắc cảm ứng điều khiển đèn qua Wi-Fi",
+    "Màn hình báo tin nhắn, thông báo điện thoại"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "$19.99 - $20.99",
+   "keywords": {
+    "vi": [
+     "ESP32-C5 1.54inch LCD Touch Display Development Board"
+    ],
+    "en": [
+     "ESP32-C5 1.54inch LCD Touch Display Development Board"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-19",
+     "evidence": "Bộ quét tìm thấy tại Waveshare: sản phẩm mới, lượt r20261219071939"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "maker",
+     "label": "Waveshare: sản phẩm mới: ESP32-C5 1.54inch LCD Touch Display Development Board",
+     "url": "https://www.waveshare.com/esp32-c5-touch-lcd-1.54.htm",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.waveshare.com/esp32-c5-touch-lcd-1.54.htm",
+     "title": "ESP32-C5 1.54inch LCD Touch Display Development Board",
+     "fields": [
+      "tên",
+      "giá"
+     ],
+     "checkedAt": "2026-12-19"
+    }
+   ],
+   "scan": {
+    "runId": "r20261219071939",
+    "sourceId": "waveshare-new"
+   }
+  },
+  {
    "id": "sc-esp32-c5-3-5inch-rounded-corner-lcd-development-board-e43b",
    "kind": "component",
    "status": "published",
@@ -14857,6 +16058,84 @@
    ],
    "scan": {
     "runId": "r20261216071739",
+    "sourceId": "tindie"
+   }
+  },
+  {
+   "id": "sc-esp32-development-board-esp32-control-board-2ebd",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "ESP32 development board，ESP32 control board",
+   "nameEn": "ESP32 development board，ESP32 control board",
+   "codes": [],
+   "modelRefs": [
+    "ESP32"
+   ],
+   "brand": "Yichuang Space",
+   "chip": "",
+   "topics": [
+    "Vi điều khiển & board"
+   ],
+   "group": "Vi điều khiển & board",
+   "summary": "Bo phát triển ESP32 có Wi-Fi, Bluetooth, nhiều chân điều khiển.",
+   "summaryNote": "Tự động thêm từ Tindie: module cộng đồng. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Bo phát triển ESP32 có Wi-Fi, Bluetooth, nhiều chân điều khiển.",
+   "viecDung": "Dùng để làm thiết bị điều khiển qua mạng: bật tắt relay, đọc cảm biến, gửi dữ liệu lên app.",
+   "duAn": [
+    "Hệ thống tưới cây qua Wi-Fi",
+    "Ổ cắm thông minh hẹn giờ",
+    "Trạm đo nhiệt độ độ ẩm gửi lên điện thoại"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "ESP32 development board，ESP32 control board"
+    ],
+    "en": [
+     "ESP32 development board，ESP32 control board"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-19",
+     "evidence": "Bộ quét tìm thấy tại Tindie: module cộng đồng, lượt r20261219071939"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "Tindie: module cộng đồng: ESP32 development board，ESP32 control board",
+     "url": "https://www.tindie.com/products/shkjchh/esp32-development-boardesp32-control-board/",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.tindie.com/products/shkjchh/esp32-development-boardesp32-control-board/",
+     "title": "ESP32 development board，ESP32 control board",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-19"
+    }
+   ],
+   "scan": {
+    "runId": "r20261219071939",
     "sourceId": "tindie"
    }
   },
@@ -16211,6 +17490,86 @@
    }
   },
   {
+   "id": "sc-esp32-s31-function-coreboard-1-multi-protocol-wireless-devel-f849",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "ESP32-S31-Function-CoreBoard-1 Multi-Protocol Wireless Development Board Espressif System",
+   "nameEn": "ESP32-S31-Function-CoreBoard-1 Multi-Protocol Wireless Development Board Espressif System",
+   "codes": [
+    "ESP32-S31-Function-CoreBoard-1"
+   ],
+   "modelRefs": [
+    "ESP32-S31-Function"
+   ],
+   "brand": "Espressif",
+   "chip": "",
+   "topics": [
+    "Vi điều khiển & board"
+   ],
+   "group": "Vi điều khiển & board",
+   "summary": "Bo phát triển chính hãng Espressif cho chip ESP32-S31, hỗ trợ nhiều giao thức không dây.",
+   "summaryNote": "Tự động thêm từ AliExpress: tìm theo từ khóa. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Bo phát triển chính hãng Espressif cho chip ESP32-S31, hỗ trợ nhiều giao thức không dây.",
+   "viecDung": "Dùng để thử nghiệm chip ESP32-S31 mới cho thiết bị nhà thông minh, kết nối nhiều chuẩn.",
+   "duAn": [
+    "Cổng nối nhà thông minh nhiều chuẩn",
+    "Thiết bị điều khiển giọng nói",
+    "Camera Wi-Fi xem từ xa"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "ESP32-S31-Function-CoreBoard-1 Multi-Protocol Wireless Development Board Espressif System"
+    ],
+    "en": [
+     "ESP32-S31-Function-CoreBoard-1 Multi-Protocol Wireless Development Board Espressif System"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-19",
+     "evidence": "Bộ quét tìm thấy tại AliExpress: tìm theo từ khóa, lượt r20261219071939"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "AliExpress: tìm theo từ khóa: ESP32-S31-Function-CoreBoard-1 Multi-Protocol Wireless Development Board Espressif System",
+     "url": "https://www.aliexpress.com/item/1005012329349286.html",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.aliexpress.com/item/1005012329349286.html",
+     "title": "ESP32-S31-Function-CoreBoard-1 Multi-Protocol Wireless Development Board Espressif System",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-19"
+    }
+   ],
+   "scan": {
+    "runId": "r20261219071939",
+    "sourceId": "aliexpress-tu-khoa"
+   }
+  },
+  {
    "id": "sc-esp32-s31-wroom-3-n16r16v-module-wifi-bluetooth-929a",
    "kind": "component",
    "status": "published",
@@ -16442,6 +17801,86 @@
    ],
    "scan": {
     "runId": "r20261216071739",
+    "sourceId": "thegioiic"
+   }
+  },
+  {
+   "id": "sc-esp32-wroom-32u-mach-thu-phat-wifi-bluetooth-4mb-flash-dfe7",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "ESP32-WROOM-32U Mạch Thu Phát WiFi Bluetooth 4MB Flash",
+   "nameEn": "ESP32-WROOM-32U Mạch Thu Phát WiFi Bluetooth 4MB Flash",
+   "codes": [
+    "ESP32-WROOM-32U"
+   ],
+   "modelRefs": [
+    "ESP32-WROOM-32U M"
+   ],
+   "brand": "",
+   "chip": "",
+   "topics": [
+    "Vi điều khiển & board"
+   ],
+   "group": "Vi điều khiển & board",
+   "summary": "Module ESP32-WROOM-32U có Wi-Fi, Bluetooth, 4MB Flash, dùng anten ngoài (cổng U.FL).",
+   "summaryNote": "Tự động thêm từ ThegioiIC. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Module ESP32-WROOM-32U có Wi-Fi, Bluetooth, 4MB Flash, dùng anten ngoài (cổng U.FL).",
+   "viecDung": "Dùng cho thiết bị đặt trong hộp kim loại hoặc cần sóng xa nhờ gắn anten ngoài.",
+   "duAn": [
+    "Bộ điều khiển bơm ở xa nhà",
+    "Cảm biến trong tủ điện kim loại",
+    "Camera Wi-Fi ngoài vườn"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "ESP32-WROOM-32U Mạch Thu Phát WiFi Bluetooth 4MB Flash"
+    ],
+    "en": [
+     "ESP32-WROOM-32U Mạch Thu Phát WiFi Bluetooth 4MB Flash"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-19",
+     "evidence": "Bộ quét tìm thấy tại ThegioiIC, lượt r20261219071939"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "ThegioiIC: ESP32-WROOM-32U Mạch Thu Phát WiFi Bluetooth 4MB Flash",
+     "url": "https://www.thegioiic.com/esp32-wroom-32u-mach-thu-phat-wifi-bluetooth-4mb-flash",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.thegioiic.com/esp32-wroom-32u-mach-thu-phat-wifi-bluetooth-4mb-flash",
+     "title": "ESP32-WROOM-32U Mạch Thu Phát WiFi Bluetooth 4MB Flash",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-19"
+    }
+   ],
+   "scan": {
+    "runId": "r20261219071939",
     "sourceId": "thegioiic"
    }
   },
@@ -17247,6 +18686,85 @@
    }
   },
   {
+   "id": "sc-gc8548-d785",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "GC8548",
+   "nameEn": "GC8548",
+   "codes": [
+    "GC8548",
+    "C16197215"
+   ],
+   "modelRefs": [],
+   "brand": "",
+   "chip": "",
+   "topics": [
+    "Linh kiện mới"
+   ],
+   "group": "Linh kiện mới",
+   "summary": "IC driver động cơ cầu H kép, chạy được 2 động cơ DC hoặc 1 động cơ bước.",
+   "summaryNote": "Tự động thêm từ LCSC: tìm theo từ khóa. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "IC driver động cơ cầu H kép, chạy được 2 động cơ DC hoặc 1 động cơ bước.",
+   "viecDung": "Dùng cho robot nhỏ, đồ chơi, máy móc chạy pin cần điều khiển động cơ.",
+   "duAn": [
+    "Xe robot dò line",
+    "Máy cho cá ăn tự động",
+    "Camera xoay quét bằng động cơ bước"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "GC8548"
+    ],
+    "en": [
+     "GC8548"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-19",
+     "evidence": "Bộ quét tìm thấy tại LCSC: tìm theo từ khóa, lượt r20261219071939"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "LCSC: tìm theo từ khóa: GC8548",
+     "url": "https://www.lcsc.com/product-detail/Motor-Driver-ICs_SX-globalchip-GC8548_C16197215.html",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.lcsc.com/product-detail/Motor-Driver-ICs_SX-globalchip-GC8548_C16197215.html",
+     "title": "GC8548",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-19"
+    }
+   ],
+   "scan": {
+    "runId": "r20261219071939",
+    "sourceId": "lcsc-tu-khoa"
+   }
+  },
+  {
    "id": "sc-gc8838-2180",
    "kind": "component",
    "status": "published",
@@ -17327,6 +18845,85 @@
    }
   },
   {
+   "id": "sc-gc8870-f2db",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "GC8870",
+   "nameEn": "GC8870",
+   "codes": [
+    "GC8870",
+    "C16197217"
+   ],
+   "modelRefs": [],
+   "brand": "",
+   "chip": "",
+   "topics": [
+    "Linh kiện mới"
+   ],
+   "group": "Linh kiện mới",
+   "summary": "IC driver động cơ DC chổi than (cầu H) dòng lớn, điều khiển bằng PWM.",
+   "summaryNote": "Tự động thêm từ LCSC: tìm theo từ khóa. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "IC driver động cơ DC chổi than (cầu H) dòng lớn, điều khiển bằng PWM.",
+   "viecDung": "Dùng để chạy động cơ DC tiến/lùi, chỉnh tốc độ trong đồ chơi, robot, khóa cửa.",
+   "duAn": [
+    "Xe robot 2 bánh",
+    "Khóa cửa điện tử dùng motor",
+    "Rèm cửa tự động"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "GC8870"
+    ],
+    "en": [
+     "GC8870"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-19",
+     "evidence": "Bộ quét tìm thấy tại LCSC: tìm theo từ khóa, lượt r20261219071939"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "LCSC: tìm theo từ khóa: GC8870",
+     "url": "https://www.lcsc.com/product-detail/Brushed-DC-Motor-Drivers_SX-globalchip-GC8870_C16197217.html",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.lcsc.com/product-detail/Brushed-DC-Motor-Drivers_SX-globalchip-GC8870_C16197217.html",
+     "title": "GC8870",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-19"
+    }
+   ],
+   "scan": {
+    "runId": "r20261219071939",
+    "sourceId": "lcsc-tu-khoa"
+   }
+  },
+  {
    "id": "sc-gd32f303vet6-943e",
    "kind": "component",
    "status": "published",
@@ -17403,6 +19000,85 @@
    ],
    "scan": {
     "runId": "r20261216071739",
+    "sourceId": "lcsc-tu-khoa"
+   }
+  },
+  {
+   "id": "sc-gd32f407zet6-7948",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "GD32F407ZET6",
+   "nameEn": "GD32F407ZET6",
+   "codes": [
+    "GD32F407ZET6",
+    "C174272"
+   ],
+   "modelRefs": [],
+   "brand": "",
+   "chip": "",
+   "topics": [
+    "Vi điều khiển & board"
+   ],
+   "group": "Vi điều khiển & board",
+   "summary": "Vi điều khiển GigaDevice GD32F407 lõi ARM Cortex-M4, tương thích STM32F407, nhiều chân (LQFP144).",
+   "summaryNote": "Tự động thêm từ LCSC: tìm theo từ khóa. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Vi điều khiển GigaDevice GD32F407 lõi ARM Cortex-M4, tương thích STM32F407, nhiều chân (LQFP144).",
+   "viecDung": "Dùng thay STM32F407 cho bo điều khiển cần nhiều ngoại vi: động cơ, Ethernet, màn hình.",
+   "duAn": [
+    "Bộ điều khiển động cơ BLDC",
+    "Bo mạch máy in 3D",
+    "Bộ thu thập dữ liệu nhiều kênh"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "GD32F407ZET6"
+    ],
+    "en": [
+     "GD32F407ZET6"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-19",
+     "evidence": "Bộ quét tìm thấy tại LCSC: tìm theo từ khóa, lượt r20261219071939"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "LCSC: tìm theo từ khóa: GD32F407ZET6",
+     "url": "https://www.lcsc.com/product-detail/C174272.html",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.lcsc.com/product-detail/C174272.html",
+     "title": "GD32F407ZET6",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-19"
+    }
+   ],
+   "scan": {
+    "runId": "r20261219071939",
     "sourceId": "lcsc-tu-khoa"
    }
   },
@@ -18736,6 +20412,89 @@
    "scan": {
     "runId": "r20261211150557",
     "sourceId": "sparkfun-new"
+   }
+  },
+  {
+   "id": "sc-hardkernel-odroid-r1-sbc-c2ee",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Hardkernel ODROID-R1 SBC",
+   "nameEn": "Hardkernel ODROID-R1 SBC",
+   "codes": [
+    "ODROID-R1",
+    "RTD1501"
+   ],
+   "modelRefs": [],
+   "brand": "Hardkernel",
+   "chip": "",
+   "topics": [
+    "AI & thị giác máy"
+   ],
+   "group": "AI & thị giác máy",
+   "summary": "Máy tính nhúng chip Realtek RTD1501 bốn nhân Cortex-A78, RAM LPDDR5, cổng mạng 2.5GbE, giải mã video 4K.",
+   "summaryNote": "Tự động thêm từ CNX Software (RSS). Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Máy tính nhúng chip Realtek RTD1501 bốn nhân Cortex-A78, RAM LPDDR5, cổng mạng 2.5GbE, giải mã video 4K.",
+   "viecDung": "Dùng làm máy chủ mini, đầu phát phim 4K, hoặc máy tính Linux nhỏ gọn cho dự án cần mạng nhanh.",
+   "duAn": [
+    "Đầu phát phim 4K cho TV gia đình",
+    "NAS lưu trữ ảnh với ổ NVMe",
+    "Router/firewall tự cấu hình cho mạng nhà"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "Hardkernel ODROID-R1 SBC"
+    ],
+    "en": [
+     "Hardkernel ODROID-R1 SBC"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-19",
+     "evidence": "Bộ quét tìm thấy tại CNX Software (RSS), lượt r20261219071939"
+    },
+    "announcedAt": {
+     "date": "2026-12-17",
+     "sourceUrl": "https://www.cnx-software.com/2026/12/17/odroid-r1-sbc-features-realtek-rtd1501-quad-core-cortex-a78-4k-multimedia-soc-up-to-4gb-lpddr5/",
+     "sourceLabel": "CNX Software (RSS)"
+    }
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "project",
+     "label": "CNX Software (RSS): Hardkernel ODROID-R1 SBC",
+     "url": "https://www.cnx-software.com/2026/12/17/odroid-r1-sbc-features-realtek-rtd1501-quad-core-cortex-a78-4k-multimedia-soc-up-to-4gb-lpddr5/",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.cnx-software.com/2026/12/17/odroid-r1-sbc-features-realtek-rtd1501-quad-core-cortex-a78-4k-multimedia-soc-up-to-4gb-lpddr5/",
+     "title": "Hardkernel ODROID-R1 SBC",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-19"
+    }
+   ],
+   "scan": {
+    "runId": "r20261219071939",
+    "sourceId": "cnx-software"
    }
   },
   {
@@ -20096,6 +21855,85 @@
    }
   },
   {
+   "id": "sc-ib1212s-2w-00e5",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "IB1212S-2W",
+   "nameEn": "IB1212S-2W",
+   "codes": [
+    "IB1212S-2W",
+    "C5378097"
+   ],
+   "modelRefs": [],
+   "brand": "",
+   "chip": "",
+   "topics": [
+    "Linh kiện mới"
+   ],
+   "group": "Linh kiện mới",
+   "summary": "Module nguồn DC-DC cách ly 2W, vào 12V ra 12V.",
+   "summaryNote": "Tự động thêm từ LCSC: tìm theo từ khóa. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Module nguồn DC-DC cách ly 2W, vào 12V ra 12V.",
+   "viecDung": "Dùng để tách nguồn (cách ly) giữa mạch điều khiển và mạch công suất, chống nhiễu.",
+   "duAn": [
+    "Cách ly nguồn cho mạch RS485",
+    "Nguồn cách ly cho cảm biến đo dòng",
+    "Chống nhiễu cho mạch âm thanh"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "IB1212S-2W"
+    ],
+    "en": [
+     "IB1212S-2W"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-19",
+     "evidence": "Bộ quét tìm thấy tại LCSC: tìm theo từ khóa, lượt r20261219071939"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "LCSC: tìm theo từ khóa: IB1212S-2W",
+     "url": "https://www.lcsc.com/product-detail/Isolated-Power-Modules_rlt-IB1212S-2W_C5378097.html",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.lcsc.com/product-detail/Isolated-Power-Modules_rlt-IB1212S-2W_C5378097.html",
+     "title": "IB1212S-2W",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-19"
+    }
+   ],
+   "scan": {
+    "runId": "r20261219071939",
+    "sourceId": "lcsc-tu-khoa"
+   }
+  },
+  {
    "id": "sc-imx283-20-3mp-camera-module-2089",
    "kind": "component",
    "status": "published",
@@ -21143,6 +22981,87 @@
    }
   },
   {
+   "id": "sc-kim-cat-chan-linh-kien-plato-170-3d0d",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Kìm Cắt Chân Linh Kiện PLATO 170",
+   "nameEn": "Kìm Cắt Chân Linh Kiện PLATO 170",
+   "codes": [
+    "M-3902-008"
+   ],
+   "modelRefs": [
+    "PLATO 170"
+   ],
+   "brand": "",
+   "chip": "",
+   "topics": [
+    "Linh kiện mới"
+   ],
+   "group": "Linh kiện mới",
+   "summary": "Kìm cắt chân linh kiện PLATO 170, lưỡi mảnh, cắt sát.",
+   "summaryNote": "Tự động thêm từ Điện tử Tương Lai. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Kìm cắt chân linh kiện PLATO 170, lưỡi mảnh, cắt sát.",
+   "viecDung": "Dùng để cắt chân linh kiện thừa sau khi hàn, cắt dây điện nhỏ.",
+   "duAn": [
+    "Lắp ráp bộ kit điện tử",
+    "Hàn mạch đồng hồ LED",
+    "Sửa chữa bo mạch điện tử"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "26000 /Cái",
+   "keywords": {
+    "vi": [
+     "Kìm Cắt Chân Linh Kiện PLATO 170"
+    ],
+    "en": [
+     "Kìm Cắt Chân Linh Kiện PLATO 170"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-19",
+     "evidence": "Bộ quét tìm thấy tại Điện tử Tương Lai, lượt r20261219071939"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "Điện tử Tương Lai: Kìm Cắt Chân Linh Kiện PLATO 170",
+     "url": "https://dientutuonglai.com/kim-cat-plato-170.html",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://dientutuonglai.com/kim-cat-plato-170.html",
+     "title": "Kìm Cắt Chân Linh Kiện PLATO 170",
+     "fields": [
+      "tên",
+      "giá"
+     ],
+     "checkedAt": "2026-12-19"
+    }
+   ],
+   "scan": {
+    "runId": "r20261219071939",
+    "sourceId": "dientutuonglai"
+   }
+  },
+  {
    "id": "sc-kit-stm32f103c8t6-board-mini-6b2a",
    "kind": "component",
    "status": "published",
@@ -22097,6 +24016,84 @@
    }
   },
   {
+   "id": "sc-lilygo-t-halow-esp32-p4-development-board-3193",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "LILYGO T-Halow ESP32-P4 Development Board",
+   "nameEn": "LILYGO T-Halow ESP32-P4 Development Board",
+   "codes": [],
+   "modelRefs": [
+    "ESP32-P4"
+   ],
+   "brand": "LILYGO",
+   "chip": "",
+   "topics": [
+    "Vi điều khiển & board"
+   ],
+   "group": "Vi điều khiển & board",
+   "summary": "Bo phát triển ESP32-P4 kèm Wi-Fi HaLow (sóng dưới 1 GHz, đi xa hơn Wi-Fi thường).",
+   "summaryNote": "Tự động thêm từ Tindie: module cộng đồng. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Bo phát triển ESP32-P4 kèm Wi-Fi HaLow (sóng dưới 1 GHz, đi xa hơn Wi-Fi thường).",
+   "viecDung": "Dùng cho thiết bị cần truyền dữ liệu, kể cả hình ảnh, xa hàng trăm mét tới km.",
+   "duAn": [
+    "Camera giám sát vườn, ao xa nhà",
+    "Mạng cảm biến cho trang trại",
+    "Truyền hình ảnh từ flycam tự chế"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "LILYGO T-Halow ESP32-P4 Development Board"
+    ],
+    "en": [
+     "LILYGO T-Halow ESP32-P4 Development Board"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-19",
+     "evidence": "Bộ quét tìm thấy tại Tindie: module cộng đồng, lượt r20261219071939"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "Tindie: module cộng đồng: LILYGO T-Halow ESP32-P4 Development Board",
+     "url": "https://www.tindie.com/products/lilygo/lilygo-t-halow-esp32-p4-development-board/",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.tindie.com/products/lilygo/lilygo-t-halow-esp32-p4-development-board/",
+     "title": "LILYGO T-Halow ESP32-P4 Development Board",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-19"
+    }
+   ],
+   "scan": {
+    "runId": "r20261219071939",
+    "sourceId": "tindie"
+   }
+  },
+  {
    "id": "sc-long-range-spread-spectrum-sx1278-433m-lora-module-902a",
    "kind": "component",
    "status": "published",
@@ -22252,6 +24249,84 @@
    "scan": {
     "runId": "r20261216071739",
     "sourceId": "lcsc-tu-khoa"
+   }
+  },
+  {
+   "id": "sc-lora-sx1278-1276-wireless-module-9a80",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "LoRa SX1278/1276 Wireless Module",
+   "nameEn": "LoRa SX1278/1276 Wireless Module",
+   "codes": [],
+   "modelRefs": [
+    "SX1278"
+   ],
+   "brand": "EASYLIFE",
+   "chip": "",
+   "topics": [
+    "RF, LoRa, Zigbee & anten"
+   ],
+   "group": "RF, LoRa, Zigbee & anten",
+   "summary": "Module LoRa chip SX1278/SX1276, truyền không dây xa vài km với công suất thấp.",
+   "summaryNote": "Tự động thêm từ Tindie: module cộng đồng. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Module LoRa chip SX1278/SX1276, truyền không dây xa vài km với công suất thấp.",
+   "viecDung": "Dùng cho thiết bị chạy pin gửi dữ liệu đi xa: cảm biến, định vị, điều khiển.",
+   "duAn": [
+    "Thiết bị báo trộm gửi tin về nhà",
+    "Định vị bò, trâu chăn thả",
+    "Máy nhắn tin không cần sóng điện thoại"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "LoRa SX1278/1276 Wireless Module"
+    ],
+    "en": [
+     "LoRa SX1278/1276 Wireless Module"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-19",
+     "evidence": "Bộ quét tìm thấy tại Tindie: module cộng đồng, lượt r20261219071939"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "Tindie: module cộng đồng: LoRa SX1278/1276 Wireless Module",
+     "url": "https://www.tindie.com/products/blinkingsilver/lora-sx12781276-wireless-module/",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.tindie.com/products/blinkingsilver/lora-sx12781276-wireless-module/",
+     "title": "LoRa SX1278/1276 Wireless Module",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-19"
+    }
+   ],
+   "scan": {
+    "runId": "r20261219071939",
+    "sourceId": "tindie"
    }
   },
   {
@@ -22652,6 +24727,84 @@
    "scan": {
     "runId": "r20261216071739",
     "sourceId": "lcsc-tu-khoa"
+   }
+  },
+  {
+   "id": "sc-lora6103aes-usb-interface-1w-lora-wireless-module-1316",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Lora6103AES USB Interface 1W LORA Wireless Module",
+   "nameEn": "Lora6103AES USB Interface 1W LORA Wireless Module",
+   "codes": [],
+   "modelRefs": [
+    "Lora6103AES"
+   ],
+   "brand": "NiceRF",
+   "chip": "",
+   "topics": [
+    "RF, LoRa, Zigbee & anten"
+   ],
+   "group": "RF, LoRa, Zigbee & anten",
+   "summary": "Module LoRa công suất 1W cắm cổng USB, có mã hóa AES.",
+   "summaryNote": "Tự động thêm từ Tindie: module cộng đồng. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Module LoRa công suất 1W cắm cổng USB, có mã hóa AES.",
+   "viecDung": "Dùng để máy tính trao đổi dữ liệu trực tiếp với các nút LoRa ở xa.",
+   "duAn": [
+    "Trạm gốc thu dữ liệu cảm biến về máy tính",
+    "Liên lạc nhắn tin khi mất mạng",
+    "Điều khiển thiết bị từ xa bằng máy tính"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "Lora6103AES USB Interface 1W LORA Wireless Module"
+    ],
+    "en": [
+     "Lora6103AES USB Interface 1W LORA Wireless Module"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-19",
+     "evidence": "Bộ quét tìm thấy tại Tindie: module cộng đồng, lượt r20261219071939"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "Tindie: module cộng đồng: Lora6103AES USB Interface 1W LORA Wireless Module",
+     "url": "https://www.tindie.com/products/nicerf/lora6103aes-usb-interface-1w-lora-wireless-module/",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.tindie.com/products/nicerf/lora6103aes-usb-interface-1w-lora-wireless-module/",
+     "title": "Lora6103AES USB Interface 1W LORA Wireless Module",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-19"
+    }
+   ],
+   "scan": {
+    "runId": "r20261219071939",
+    "sourceId": "tindie"
    }
   },
   {
@@ -24881,6 +27034,85 @@
    "scan": {
     "runId": "r20261212071753",
     "sourceId": "dientutuonglai"
+   }
+  },
+  {
+   "id": "sc-may-hien-song-16ch-usb-hantek-6022bl-2520",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Máy hiện sóng 16CH USB Hantek 6022BL",
+   "nameEn": "Máy hiện sóng 16CH USB Hantek 6022BL",
+   "codes": [],
+   "modelRefs": [
+    "Hantek 6022BL"
+   ],
+   "brand": "",
+   "chip": "",
+   "topics": [
+    "Thiết bị đo DIY"
+   ],
+   "group": "Thiết bị đo DIY",
+   "summary": "Máy hiện sóng USB 2 kênh kiêm máy phân tích logic 16 kênh (Hantek 6022BL), xem trên máy tính.",
+   "summaryNote": "Tự động thêm từ Icdayroi. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Máy hiện sóng USB 2 kênh kiêm máy phân tích logic 16 kênh (Hantek 6022BL), xem trên máy tính.",
+   "viecDung": "Dùng để xem dạng sóng điện áp và tín hiệu số khi sửa mạch, lập trình vi điều khiển.",
+   "duAn": [
+    "Sửa mạch nguồn, ampli",
+    "Gỡ lỗi giao tiếp I2C/SPI/UART",
+    "Đo xung PWM điều khiển động cơ"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "1.800.000₫",
+   "keywords": {
+    "vi": [
+     "Máy hiện sóng 16CH USB Hantek 6022BL"
+    ],
+    "en": [
+     "Máy hiện sóng 16CH USB Hantek 6022BL"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-19",
+     "evidence": "Bộ quét tìm thấy tại Icdayroi, lượt r20261219071939"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "Icdayroi: Máy hiện sóng 16CH USB Hantek 6022BL",
+     "url": "https://icdayroi.com/may-hien-song-16ch-usb-hantek-6022bl",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://icdayroi.com/may-hien-song-16ch-usb-hantek-6022bl",
+     "title": "Máy hiện sóng 16CH USB Hantek 6022BL",
+     "fields": [
+      "tên",
+      "giá"
+     ],
+     "checkedAt": "2026-12-19"
+    }
+   ],
+   "scan": {
+    "runId": "r20261219071939",
+    "sourceId": "icdayroi"
    }
   },
   {
@@ -28752,6 +30984,84 @@
    }
   },
   {
+   "id": "sc-pico9918-pro-0a10",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "PICO9918 PRO",
+   "nameEn": "PICO9918 PRO",
+   "codes": [],
+   "modelRefs": [
+    "PICO9918"
+   ],
+   "brand": "Troy Schrapel",
+   "chip": "",
+   "topics": [
+    "Vi điều khiển & board"
+   ],
+   "group": "Vi điều khiển & board",
+   "summary": "Bo thay thế chip đồ họa TMS9918A cổ điển, dùng RP2040/RP2350 xuất hình ra VGA.",
+   "summaryNote": "Tự động thêm từ Tindie: module cộng đồng. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Bo thay thế chip đồ họa TMS9918A cổ điển, dùng RP2040/RP2350 xuất hình ra VGA.",
+   "viecDung": "Dùng để hồi sinh, nâng cấp máy tính và máy chơi game đời cũ (MSX, ColecoVision...).",
+   "duAn": [
+    "Sửa máy MSX hỏng chip đồ họa",
+    "Cho máy tính retro xuất hình ra màn hình VGA",
+    "Máy tính 8-bit tự lắp có đồ họa"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "PICO9918 PRO"
+    ],
+    "en": [
+     "PICO9918 PRO"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-19",
+     "evidence": "Bộ quét tìm thấy tại Tindie: module cộng đồng, lượt r20261219071939"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "Tindie: module cộng đồng: PICO9918 PRO",
+     "url": "https://www.tindie.com/products/visrealm/pico9918-pro/",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.tindie.com/products/visrealm/pico9918-pro/",
+     "title": "PICO9918 PRO",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-19"
+    }
+   ],
+   "scan": {
+    "runId": "r20261219071939",
+    "sourceId": "tindie"
+   }
+  },
+  {
    "id": "sc-pimoroni-badgeware-badger-2-7-e-paper-badge-stem-kit-ware004-67e0",
    "kind": "component",
    "status": "published",
@@ -29798,6 +32108,88 @@
    }
   },
   {
+   "id": "sc-pixel-pump-2-open-source-manual-pick-and-place-machine-966f",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Pixel Pump 2 open-source manual pick-and-place machine",
+   "nameEn": "Pixel Pump 2 open-source manual pick-and-place machine",
+   "codes": [],
+   "modelRefs": [
+    "Pump 2"
+   ],
+   "brand": "",
+   "chip": "",
+   "topics": [
+    "Linh kiện mới"
+   ],
+   "group": "Linh kiện mới",
+   "summary": "Máy gắp đặt linh kiện dán (SMD) bằng tay, có bơm hút chân không, mã nguồn mở.",
+   "summaryNote": "Tự động thêm từ CNX Software (RSS). Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Máy gắp đặt linh kiện dán (SMD) bằng tay, có bơm hút chân không, mã nguồn mở.",
+   "viecDung": "Dùng để đặt linh kiện SMD nhỏ lên mạch in khi lắp ráp số lượng ít, nhanh và chính xác hơn dùng nhíp.",
+   "duAn": [
+    "Lắp ráp vài chục bo mạch ESP32 tự thiết kế",
+    "Hàn dán linh kiện 0402/0603 cho mạch cảm biến",
+    "Xưởng nhỏ làm mẫu PCB trước khi đặt hàng loạt"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "Pixel Pump 2 open-source manual pick-and-place machine"
+    ],
+    "en": [
+     "Pixel Pump 2 open-source manual pick-and-place machine"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-19",
+     "evidence": "Bộ quét tìm thấy tại CNX Software (RSS), lượt r20261219071939"
+    },
+    "announcedAt": {
+     "date": "2026-12-18",
+     "sourceUrl": "https://www.cnx-software.com/2026/12/18/pixel-pump-2-speeds-up-small-volume-pcba-production-with-compact-vacuum-pump-smd-magazines-and-desktop-software/",
+     "sourceLabel": "CNX Software (RSS)"
+    }
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "project",
+     "label": "CNX Software (RSS): Pixel Pump 2 open-source manual pick-and-place machine",
+     "url": "https://www.cnx-software.com/2026/12/18/pixel-pump-2-speeds-up-small-volume-pcba-production-with-compact-vacuum-pump-smd-magazines-and-desktop-software/",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.cnx-software.com/2026/12/18/pixel-pump-2-speeds-up-small-volume-pcba-production-with-compact-vacuum-pump-smd-magazines-and-desktop-software/",
+     "title": "Pixel Pump 2 open-source manual pick-and-place machine",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-19"
+    }
+   ],
+   "scan": {
+    "runId": "r20261219071939",
+    "sourceId": "cnx-software"
+   }
+  },
+  {
    "id": "sc-pmw3610-breakout-board-29d5",
    "kind": "component",
    "status": "published",
@@ -29872,6 +32264,238 @@
    ],
    "scan": {
     "runId": "r20261216071739",
+    "sourceId": "tindie"
+   }
+  },
+  {
+   "id": "sc-power-supply-10-60v-to-12-80v-or-power-led-driver-90a0",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "POWER SUPPLY 10-60V to 12-80V or Power LED driver",
+   "nameEn": "POWER SUPPLY 10-60V to 12-80V or Power LED driver",
+   "codes": [],
+   "modelRefs": [
+    "SUPPLY 10-60V"
+   ],
+   "brand": "power_market",
+   "chip": "",
+   "topics": [
+    "Driver LED, RGB & ánh sáng"
+   ],
+   "group": "Driver LED, RGB & ánh sáng",
+   "summary": "Mạch tăng áp 10-60V lên 12-80V, có thể chạy chế độ dòng không đổi để nuôi LED công suất.",
+   "summaryNote": "Tự động thêm từ Tindie: module cộng đồng. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Mạch tăng áp 10-60V lên 12-80V, có thể chạy chế độ dòng không đổi để nuôi LED công suất.",
+   "viecDung": "Dùng để tăng điện áp từ ắc quy hoặc nuôi đèn LED công suất lớn.",
+   "duAn": [
+    "Đèn pha LED công suất cho xe",
+    "Bộ sạc tăng áp cho pack pin điện áp cao",
+    "Nguồn cho đèn câu cá, đèn rọi"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "POWER SUPPLY 10-60V to 12-80V or Power LED driver"
+    ],
+    "en": [
+     "POWER SUPPLY 10-60V to 12-80V or Power LED driver"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-19",
+     "evidence": "Bộ quét tìm thấy tại Tindie: module cộng đồng, lượt r20261219071939"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "Tindie: module cộng đồng: POWER SUPPLY 10-60V to 12-80V or Power LED driver",
+     "url": "https://www.tindie.com/products/power_modules/power-supply-10-60v-to-12-80v-or-power-led-driver/",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.tindie.com/products/power_modules/power-supply-10-60v-to-12-80v-or-power-led-driver/",
+     "title": "POWER SUPPLY 10-60V to 12-80V or Power LED driver",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-19"
+    }
+   ],
+   "scan": {
+    "runId": "r20261219071939",
+    "sourceId": "tindie"
+   }
+  },
+  {
+   "id": "sc-power-supply-module-ac-100-240v-50-60hz-92c1",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Power Supply Module - AC 100-240V 50/60HZ",
+   "nameEn": "Power Supply Module - AC 100-240V 50/60HZ",
+   "codes": [],
+   "modelRefs": [
+    "AC 100-240V"
+   ],
+   "brand": "robotart",
+   "chip": "",
+   "topics": [
+    "Linh kiện mới"
+   ],
+   "group": "Linh kiện mới",
+   "summary": "Module nguồn chuyển điện lưới 100-240V AC xuống điện áp một chiều thấp.",
+   "summaryNote": "Tự động thêm từ Tindie: module cộng đồng. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Module nguồn chuyển điện lưới 100-240V AC xuống điện áp một chiều thấp.",
+   "viecDung": "Dùng để cấp nguồn trực tiếp từ ổ điện cho mạch vi điều khiển trong vỏ thiết bị.",
+   "duAn": [
+    "Ổ cắm thông minh tự làm",
+    "Công tắc Wi-Fi gắn trong tường",
+    "Bộ hẹn giờ bơm nước cắm điện"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "Power Supply Module - AC 100-240V 50/60HZ"
+    ],
+    "en": [
+     "Power Supply Module - AC 100-240V 50/60HZ"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-19",
+     "evidence": "Bộ quét tìm thấy tại Tindie: module cộng đồng, lượt r20261219071939"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "Tindie: module cộng đồng: Power Supply Module - AC 100-240V 50/60HZ",
+     "url": "https://www.tindie.com/products/robotart/power-supply-module-ac-100-240v-5060hz/",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.tindie.com/products/robotart/power-supply-module-ac-100-240v-5060hz/",
+     "title": "Power Supply Module - AC 100-240V 50/60HZ",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-19"
+    }
+   ],
+   "scan": {
+    "runId": "r20261219071939",
+    "sourceId": "tindie"
+   }
+  },
+  {
+   "id": "sc-power-up-eurorack-power-supply-module-2bd5",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Power UP - Eurorack Power Supply Module",
+   "nameEn": "Power UP - Eurorack Power Supply Module",
+   "codes": [],
+   "modelRefs": [],
+   "brand": "Synthrotek",
+   "chip": "",
+   "topics": [
+    "Linh kiện mới"
+   ],
+   "group": "Linh kiện mới",
+   "summary": "Module nguồn cho tủ nhạc cụ điện tử Eurorack, cấp các mức điện áp chuẩn.",
+   "summaryNote": "Tự động thêm từ Tindie: module cộng đồng. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Module nguồn cho tủ nhạc cụ điện tử Eurorack, cấp các mức điện áp chuẩn.",
+   "viecDung": "Dùng để cấp nguồn ổn định cho các module synth trong tủ Eurorack tự lắp.",
+   "duAn": [
+    "Tủ synth Eurorack tự lắp",
+    "Nguồn cho bộ hiệu ứng guitar",
+    "Nguồn đôi cho mạch khuếch đại thuật toán"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "Power UP - Eurorack Power Supply Module"
+    ],
+    "en": [
+     "Power UP - Eurorack Power Supply Module"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-19",
+     "evidence": "Bộ quét tìm thấy tại Tindie: module cộng đồng, lượt r20261219071939"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "Tindie: module cộng đồng: Power UP - Eurorack Power Supply Module",
+     "url": "https://www.tindie.com/products/synthrotek/power-up-eurorack-power-supply-module/",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.tindie.com/products/synthrotek/power-up-eurorack-power-supply-module/",
+     "title": "Power UP - Eurorack Power Supply Module",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-19"
+    }
+   ],
+   "scan": {
+    "runId": "r20261219071939",
     "sourceId": "tindie"
    }
   },
@@ -30195,6 +32819,85 @@
    }
   },
   {
+   "id": "sc-ra-01sc-a4f7",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Ra-01SC",
+   "nameEn": "Ra-01SC",
+   "codes": [
+    "Ra-01SC",
+    "C2830749"
+   ],
+   "modelRefs": [],
+   "brand": "",
+   "chip": "",
+   "topics": [
+    "RF, LoRa, Zigbee & anten"
+   ],
+   "group": "RF, LoRa, Zigbee & anten",
+   "summary": "Module LoRa Ai-Thinker chip LLCC68, băng 410-525 MHz, giao tiếp SPI.",
+   "summaryNote": "Tự động thêm từ LCSC: tìm theo từ khóa. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Module LoRa Ai-Thinker chip LLCC68, băng 410-525 MHz, giao tiếp SPI.",
+   "viecDung": "Dùng để truyền dữ liệu không dây xa vài km cho thiết bị chạy pin.",
+   "duAn": [
+    "Báo mực nước ao, ruộng từ xa",
+    "Chuông cửa không dây đi xa",
+    "Trạm đo thời tiết ngoài đồng"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "Ra-01SC"
+    ],
+    "en": [
+     "Ra-01SC"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-19",
+     "evidence": "Bộ quét tìm thấy tại LCSC: tìm theo từ khóa, lượt r20261219071939"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "LCSC: tìm theo từ khóa: Ra-01SC",
+     "url": "https://www.lcsc.com/product-detail/C2830749.html",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.lcsc.com/product-detail/C2830749.html",
+     "title": "Ra-01SC",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-19"
+    }
+   ],
+   "scan": {
+    "runId": "r20261219071939",
+    "sourceId": "lcsc-tu-khoa"
+   }
+  },
+  {
    "id": "sc-ra-08h-915-ab0e",
    "kind": "component",
    "status": "published",
@@ -30271,6 +32974,88 @@
    ],
    "scan": {
     "runId": "r20261216071739",
+    "sourceId": "lcsc-tu-khoa"
+   }
+  },
+  {
+   "id": "sc-ra-09h-in865-0661",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Ra-09H(IN865)",
+   "nameEn": "Ra-09H(IN865)",
+   "codes": [
+    "Ra-09H(IN865)",
+    "C22365173"
+   ],
+   "modelRefs": [
+    "Ra-09H",
+    "IN865"
+   ],
+   "brand": "",
+   "chip": "",
+   "topics": [
+    "RF, LoRa, Zigbee & anten"
+   ],
+   "group": "RF, LoRa, Zigbee & anten",
+   "summary": "Module LoRaWAN Ai-Thinker băng 865 MHz, có vi điều khiển tích hợp.",
+   "summaryNote": "Tự động thêm từ LCSC: tìm theo từ khóa. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Module LoRaWAN Ai-Thinker băng 865 MHz, có vi điều khiển tích hợp.",
+   "viecDung": "Dùng làm nút LoRaWAN gửi dữ liệu cảm biến về gateway.",
+   "duAn": [
+    "Công tơ nước đọc từ xa",
+    "Cảm biến độ ẩm đất cho vườn",
+    "Theo dõi nhiệt độ kho lạnh"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "Ra-09H(IN865)"
+    ],
+    "en": [
+     "Ra-09H(IN865)"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-19",
+     "evidence": "Bộ quét tìm thấy tại LCSC: tìm theo từ khóa, lượt r20261219071939"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "LCSC: tìm theo từ khóa: Ra-09H(IN865)",
+     "url": "https://www.lcsc.com/product-detail/lora-modules_ai-thinker-ra-09h-in865_C22365173.html",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.lcsc.com/product-detail/lora-modules_ai-thinker-ra-09h-in865_C22365173.html",
+     "title": "Ra-09H(IN865)",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-19"
+    }
+   ],
+   "scan": {
+    "runId": "r20261219071939",
     "sourceId": "lcsc-tu-khoa"
    }
   },
@@ -30516,6 +33301,87 @@
    "scan": {
     "runId": "r20261211150557",
     "sourceId": "cnx-software"
+   }
+  },
+  {
+   "id": "sc-rak3172-t-9-sm-ni-b101",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "RAK3172-T-9-SM-NI",
+   "nameEn": "RAK3172-T-9-SM-NI",
+   "codes": [
+    "RAK3172-T-9-SM-NI",
+    "C19723907"
+   ],
+   "modelRefs": [
+    "RAK3172-T-9-SM"
+   ],
+   "brand": "",
+   "chip": "",
+   "topics": [
+    "Linh kiện mới"
+   ],
+   "group": "Linh kiện mới",
+   "summary": "Module LoRaWAN RAKwireless RAK3172 (chip STM32WLE5), có vi điều khiển tích hợp, chạy lệnh AT.",
+   "summaryNote": "Tự động thêm từ LCSC: tìm theo từ khóa. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Module LoRaWAN RAKwireless RAK3172 (chip STM32WLE5), có vi điều khiển tích hợp, chạy lệnh AT.",
+   "viecDung": "Dùng làm nút cảm biến LoRaWAN tiết kiệm pin, có thể lập trình trực tiếp.",
+   "duAn": [
+    "Cảm biến cửa kho gửi về LoRaWAN",
+    "Theo dõi vị trí tài sản trong khu công nghiệp",
+    "Đồng hồ đo điện đọc từ xa"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "RAK3172-T-9-SM-NI"
+    ],
+    "en": [
+     "RAK3172-T-9-SM-NI"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-19",
+     "evidence": "Bộ quét tìm thấy tại LCSC: tìm theo từ khóa, lượt r20261219071939"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "LCSC: tìm theo từ khóa: RAK3172-T-9-SM-NI",
+     "url": "https://www.lcsc.com/product-detail/LoRa-Modules_RAKwireless-RAK3172-T-9-SM-NI_C19723907.html",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.lcsc.com/product-detail/LoRa-Modules_RAKwireless-RAK3172-T-9-SM-NI_C19723907.html",
+     "title": "RAK3172-T-9-SM-NI",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-19"
+    }
+   ],
+   "scan": {
+    "runId": "r20261219071939",
+    "sourceId": "lcsc-tu-khoa"
    }
   },
   {
@@ -30908,6 +33774,90 @@
    }
   },
   {
+   "id": "sc-rebot-arm-b601-open-source-robotic-arm-4253",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "reBot Arm B601 open-source robotic arm",
+   "nameEn": "reBot Arm B601 open-source robotic arm",
+   "codes": [
+    "reBot Arm B601"
+   ],
+   "modelRefs": [
+    "B601"
+   ],
+   "brand": "Seeed Studio",
+   "chip": "",
+   "topics": [
+    "Robot & tay máy DIY"
+   ],
+   "group": "Robot & tay máy DIY",
+   "summary": "Cánh tay robot mã nguồn mở của Seeed Studio, dùng cho học và nghiên cứu AI điều khiển robot.",
+   "summaryNote": "Tự động thêm từ Seeed Studio: sản phẩm mới. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Cánh tay robot mã nguồn mở của Seeed Studio, dùng cho học và nghiên cứu AI điều khiển robot.",
+   "viecDung": "Dùng để học điều khiển cánh tay robot, thu dữ liệu và huấn luyện AI gắp vật.",
+   "duAn": [
+    "Cánh tay gắp vật theo màu bằng camera",
+    "Robot pha cà phê, rót nước tự động",
+    "Huấn luyện AI bắt chước thao tác người"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "reBot Arm B601 open-source robotic arm"
+    ],
+    "en": [
+     "reBot Arm B601 open-source robotic arm"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-19",
+     "evidence": "Bộ quét tìm thấy tại Seeed Studio: sản phẩm mới, lượt r20261219071939"
+    },
+    "announcedAt": {
+     "date": "2026-04-20",
+     "sourceUrl": "https://www.seeedstudio.com/blog/2026/04/20/seeed-studio-launches-rebot-arm-b601-a-fully-open-source-robotic-arm-built-for-physical-ai/",
+     "sourceLabel": "Seeed Studio: sản phẩm mới"
+    }
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "maker",
+     "label": "Seeed Studio: sản phẩm mới: reBot Arm B601 open-source robotic arm",
+     "url": "https://www.seeedstudio.com/blog/2026/04/20/seeed-studio-launches-rebot-arm-b601-a-fully-open-source-robotic-arm-built-for-physical-ai/",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.seeedstudio.com/blog/2026/04/20/seeed-studio-launches-rebot-arm-b601-a-fully-open-source-robotic-arm-built-for-physical-ai/",
+     "title": "reBot Arm B601 open-source robotic arm",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-19"
+    }
+   ],
+   "scan": {
+    "runId": "r20261219071939",
+    "sourceId": "seeed-new"
+   }
+  },
+  {
    "id": "sc-regoggles-open-smart-goggles-94ec",
    "kind": "component",
    "status": "published",
@@ -31216,6 +34166,91 @@
    "scan": {
     "runId": "r20261216071739",
     "sourceId": "sparkfun-new"
+   }
+  },
+  {
+   "id": "sc-reterminal-d1001-8-touch-display-esp32-p4-b148",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "reTerminal D1001 8″ touch display (ESP32-P4)",
+   "nameEn": "reTerminal D1001 8″ touch display (ESP32-P4)",
+   "codes": [
+    "reTerminal D1001"
+   ],
+   "modelRefs": [
+    "D1001",
+    "ESP32-P4"
+   ],
+   "brand": "Seeed Studio",
+   "chip": "",
+   "topics": [
+    "Vi điều khiển & board"
+   ],
+   "group": "Vi điều khiển & board",
+   "summary": "Màn hình cảm ứng 8 inch hoàn chỉnh chạy chip ESP32-P4, làm bảng điều khiển (HMI).",
+   "summaryNote": "Tự động thêm từ Seeed Studio: sản phẩm mới. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Màn hình cảm ứng 8 inch hoàn chỉnh chạy chip ESP32-P4, làm bảng điều khiển (HMI).",
+   "viecDung": "Dùng làm màn hình điều khiển nhà thông minh, máy móc mà không cần máy tính Linux.",
+   "duAn": [
+    "Bảng điều khiển đèn, quạt cho cả nhà",
+    "Màn hình giám sát máy ấp trứng, nhà kính",
+    "Bảng HMI cho máy đóng gói nhỏ"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "reTerminal D1001 8″ touch display (ESP32-P4)"
+    ],
+    "en": [
+     "reTerminal D1001 8″ touch display (ESP32-P4)"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-19",
+     "evidence": "Bộ quét tìm thấy tại Seeed Studio: sản phẩm mới, lượt r20261219071939"
+    },
+    "announcedAt": {
+     "date": "2026-03-19",
+     "sourceUrl": "https://www.seeedstudio.com/blog/2026/03/19/no-more-compromise-reterminal-d1001-8-inch-touch-display-redefines-hmi-with-esp32-p4/",
+     "sourceLabel": "Seeed Studio: sản phẩm mới"
+    }
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "maker",
+     "label": "Seeed Studio: sản phẩm mới: reTerminal D1001 8″ touch display (ESP32-P4)",
+     "url": "https://www.seeedstudio.com/blog/2026/03/19/no-more-compromise-reterminal-d1001-8-inch-touch-display-redefines-hmi-with-esp32-p4/",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.seeedstudio.com/blog/2026/03/19/no-more-compromise-reterminal-d1001-8-inch-touch-display-redefines-hmi-with-esp32-p4/",
+     "title": "reTerminal D1001 8″ touch display (ESP32-P4)",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-19"
+    }
+   ],
+   "scan": {
+    "runId": "r20261219071939",
+    "sourceId": "seeed-new"
    }
   },
   {
@@ -32015,6 +35050,86 @@
    }
   },
   {
+   "id": "sc-sc148-power-module-kit-for-rc2014-rcbus-40pin-41d0",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "SC148 Power Module Kit for RC2014/RCBus-40pin",
+   "nameEn": "SC148 Power Module Kit for RC2014/RCBus-40pin",
+   "codes": [],
+   "modelRefs": [
+    "SC148",
+    "RC2014",
+    "RCBus-40pin"
+   ],
+   "brand": "Stephen C Cousins",
+   "chip": "",
+   "topics": [
+    "Kit DIY & mã nguồn mở"
+   ],
+   "group": "Kit DIY & mã nguồn mở",
+   "summary": "Bộ kit module nguồn cho máy tính tự lắp RC2014/RCBus (khe 40 chân).",
+   "summaryNote": "Tự động thêm từ Tindie: module cộng đồng. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Bộ kit module nguồn cho máy tính tự lắp RC2014/RCBus (khe 40 chân).",
+   "viecDung": "Dùng để cấp nguồn 5V cho máy tính Z80 tự lắp kiểu RC2014.",
+   "duAn": [
+    "Máy tính Z80 RC2014 tự lắp",
+    "Hệ thống học máy tính 8-bit",
+    "Bàn thử nghiệm card mở rộng RCBus"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "SC148 Power Module Kit for RC2014/RCBus-40pin"
+    ],
+    "en": [
+     "SC148 Power Module Kit for RC2014/RCBus-40pin"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-19",
+     "evidence": "Bộ quét tìm thấy tại Tindie: module cộng đồng, lượt r20261219071939"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "Tindie: module cộng đồng: SC148 Power Module Kit for RC2014/RCBus-40pin",
+     "url": "https://www.tindie.com/products/tindiescx/sc148-power-module-kit-for-rc2014rcbus-40pin/",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.tindie.com/products/tindiescx/sc148-power-module-kit-for-rc2014rcbus-40pin/",
+     "title": "SC148 Power Module Kit for RC2014/RCBus-40pin",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-19"
+    }
+   ],
+   "scan": {
+    "runId": "r20261219071939",
+    "sourceId": "tindie"
+   }
+  },
+  {
    "id": "sc-sc92f7446bp44r-457d",
    "kind": "component",
    "status": "published",
@@ -32481,6 +35596,84 @@
    ],
    "scan": {
     "runId": "r20261216071739",
+    "sourceId": "seeed-new"
+   }
+  },
+  {
+   "id": "sc-seeed-studio-xiao-rp2040-plus-412e",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Seeed Studio XIAO RP2040 Plus",
+   "nameEn": "Seeed Studio XIAO RP2040 Plus",
+   "codes": [],
+   "modelRefs": [
+    "RP2040"
+   ],
+   "brand": "Seeed Studio",
+   "chip": "",
+   "topics": [
+    "Vi điều khiển & board"
+   ],
+   "group": "Vi điều khiển & board",
+   "summary": "Bo vi điều khiển XIAO cỡ con tem, chip RP2040, nhiều chân hơn bản thường.",
+   "summaryNote": "Tự động thêm từ Seeed Studio: sản phẩm mới. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Bo vi điều khiển XIAO cỡ con tem, chip RP2040, nhiều chân hơn bản thường.",
+   "viecDung": "Dùng cho thiết bị nhỏ gọn cần USB, đọc cảm biến, điều khiển LED, bàn phím.",
+   "duAn": [
+    "Bàn phím macro mini",
+    "Đèn LED RGB đổi màu theo nhạc",
+    "Thiết bị đo nhiệt độ đeo tay"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "Seeed Studio XIAO RP2040 Plus"
+    ],
+    "en": [
+     "Seeed Studio XIAO RP2040 Plus"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-19",
+     "evidence": "Bộ quét tìm thấy tại Seeed Studio: sản phẩm mới, lượt r20261219071939"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "maker",
+     "label": "Seeed Studio: sản phẩm mới: Seeed Studio XIAO RP2040 Plus",
+     "url": "https://www.seeedstudio.com/Seeed-Studio-XIAO-RP2040-Plus-p-6932.html",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.seeedstudio.com/Seeed-Studio-XIAO-RP2040-Plus-p-6932.html",
+     "title": "Seeed Studio XIAO RP2040 Plus",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-19"
+    }
+   ],
+   "scan": {
+    "runId": "r20261219071939",
     "sourceId": "seeed-new"
    }
   },
@@ -32956,6 +36149,88 @@
    }
   },
   {
+   "id": "sc-sipeed-maixstation-ai-box-axera-ax8860p-08c2",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Sipeed MaixStation AI box (Axera AX8860P)",
+   "nameEn": "Sipeed MaixStation AI box (Axera AX8860P)",
+   "codes": [
+    "AX8860P"
+   ],
+   "modelRefs": [],
+   "brand": "Sipeed",
+   "chip": "",
+   "topics": [
+    "AI & thị giác máy"
+   ],
+   "group": "AI & thị giác máy",
+   "summary": "Hộp máy tính AI nhỏ gọn chip Axera AX8860P, RAM lớn tới 128GB, chạy mô hình ngôn ngữ (LLM) tại chỗ.",
+   "summaryNote": "Tự động thêm từ Electronics-Lab (RSS). Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Hộp máy tính AI nhỏ gọn chip Axera AX8860P, RAM lớn tới 128GB, chạy mô hình ngôn ngữ (LLM) tại chỗ.",
+   "viecDung": "Dùng để chạy trợ lý AI, nhận dạng hình ảnh ngay tại nhà, không cần gửi dữ liệu lên mạng.",
+   "duAn": [
+    "Trợ lý AI nói chuyện tiếng Việt chạy offline",
+    "Hệ thống nhận diện người qua camera an ninh",
+    "Máy chủ AI cho cả gia đình dùng chung"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "Sipeed MaixStation AI box (Axera AX8860P)"
+    ],
+    "en": [
+     "Sipeed MaixStation AI box (Axera AX8860P)"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-19",
+     "evidence": "Bộ quét tìm thấy tại Electronics-Lab (RSS), lượt r20261219071939"
+    },
+    "announcedAt": {
+     "date": "2026-12-18",
+     "sourceUrl": "https://www.electronics-lab.com/news/sipeed-maixstation-packs-256-tops-axera-soc-into-a-pocket-sized-ai-box/",
+     "sourceLabel": "Electronics-Lab (RSS)"
+    }
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "project",
+     "label": "Electronics-Lab (RSS): Sipeed MaixStation AI box (Axera AX8860P)",
+     "url": "https://www.electronics-lab.com/news/sipeed-maixstation-packs-256-tops-axera-soc-into-a-pocket-sized-ai-box/",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.electronics-lab.com/news/sipeed-maixstation-packs-256-tops-axera-soc-into-a-pocket-sized-ai-box/",
+     "title": "Sipeed MaixStation AI box (Axera AX8860P)",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-19"
+    }
+   ],
+   "scan": {
+    "runId": "r20261219071939",
+    "sourceId": "electronics-lab"
+   }
+  },
+  {
    "id": "sc-sipeed-spi2hdmi-module-1a38",
    "kind": "component",
    "status": "published",
@@ -33035,6 +36310,90 @@
    "scan": {
     "runId": "r20261211150557",
     "sourceId": "cnx-software"
+   }
+  },
+  {
+   "id": "sc-sipeed-tang-nano-20k-fpga-board-639e",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Sipeed Tang Nano 20K FPGA board",
+   "nameEn": "Sipeed Tang Nano 20K FPGA board",
+   "codes": [
+    "Tang Nano 20K"
+   ],
+   "modelRefs": [
+    "Nano 20K"
+   ],
+   "brand": "Sipeed",
+   "chip": "",
+   "topics": [
+    "AI & thị giác máy"
+   ],
+   "group": "AI & thị giác máy",
+   "summary": "Bo FPGA giá rẻ Gowin 20K phần tử logic, có HDMI và USB nạp sẵn.",
+   "summaryNote": "Tự động thêm từ Hackaday: linh kiện trong bài. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Bo FPGA giá rẻ Gowin 20K phần tử logic, có HDMI và USB nạp sẵn.",
+   "viecDung": "Dùng để học thiết kế mạch số, mô phỏng máy tính cổ, xử lý tín hiệu video tốc độ cao.",
+   "duAn": [
+    "Máy chơi game cổ (NES, máy tính 8-bit) trên FPGA",
+    "Bộ tạo tín hiệu HDMI hiển thị chữ, hình",
+    "Card đồ họa phụ cho máy tính retro"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "Sipeed Tang Nano 20K FPGA board"
+    ],
+    "en": [
+     "Sipeed Tang Nano 20K FPGA board"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-19",
+     "evidence": "Bộ quét tìm thấy tại Hackaday: linh kiện trong bài, lượt r20261219071939"
+    },
+    "announcedAt": {
+     "date": "2026-12-17",
+     "sourceUrl": "https://hackaday.com/2026/12/17/heroes-of-might-and-magic-ii-ported-to-the-zx-evolution/",
+     "sourceLabel": "Hackaday: linh kiện trong bài"
+    }
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "project",
+     "label": "Hackaday: linh kiện trong bài: Sipeed Tang Nano 20K FPGA board",
+     "url": "https://hackaday.com/2026/12/17/heroes-of-might-and-magic-ii-ported-to-the-zx-evolution/",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://hackaday.com/2026/12/17/heroes-of-might-and-magic-ii-ported-to-the-zx-evolution/",
+     "title": "Sipeed Tang Nano 20K FPGA board",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-19"
+    }
+   ],
+   "scan": {
+    "runId": "r20261219071939",
+    "sourceId": "hackaday-linh-kien"
    }
   },
   {
@@ -33589,6 +36948,90 @@
    "scan": {
     "runId": "r20261211150557",
     "sourceId": "dfrobot-new"
+   }
+  },
+  {
+   "id": "sc-sonocotta-hifi-esp32-input-audio-capture-board-3283",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Sonocotta HiFi-ESP32-Input audio capture board",
+   "nameEn": "Sonocotta HiFi-ESP32-Input audio capture board",
+   "codes": [
+    "HiFi-ESP32-Input"
+   ],
+   "modelRefs": [
+    "ESP32-Input"
+   ],
+   "brand": "Sonocotta",
+   "chip": "",
+   "topics": [
+    "Vi điều khiển & board"
+   ],
+   "group": "Vi điều khiển & board",
+   "summary": "Bo thu âm thanh analog chất lượng cao (ADC PCM1863) kèm ESP32-S3, phát lại qua mạng.",
+   "summaryNote": "Tự động thêm từ CNX Software (RSS). Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Bo thu âm thanh analog chất lượng cao (ADC PCM1863) kèm ESP32-S3, phát lại qua mạng.",
+   "viecDung": "Dùng để đưa âm thanh từ đầu đĩa, mixer, đài cũ vào mạng gia đình, nghe ở loa khác qua Home Assistant.",
+   "duAn": [
+    "Đưa đầu đĩa than vào hệ thống loa đa phòng",
+    "Thu âm micro hội trường phát qua Wi-Fi",
+    "Biến dàn âm thanh cũ thành nguồn phát mạng"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "Sonocotta HiFi-ESP32-Input audio capture board"
+    ],
+    "en": [
+     "Sonocotta HiFi-ESP32-Input audio capture board"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-19",
+     "evidence": "Bộ quét tìm thấy tại CNX Software (RSS), lượt r20261219071939"
+    },
+    "announcedAt": {
+     "date": "2026-12-15",
+     "sourceUrl": "https://www.cnx-software.com/2026/12/15/sonocotta-hifi-esp32-input-board-analog-audio-input-home-assistant-sendspin/",
+     "sourceLabel": "CNX Software (RSS)"
+    }
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "project",
+     "label": "CNX Software (RSS): Sonocotta HiFi-ESP32-Input audio capture board",
+     "url": "https://www.cnx-software.com/2026/12/15/sonocotta-hifi-esp32-input-board-analog-audio-input-home-assistant-sendspin/",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.cnx-software.com/2026/12/15/sonocotta-hifi-esp32-input-board-analog-audio-input-home-assistant-sendspin/",
+     "title": "Sonocotta HiFi-ESP32-Input audio capture board",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-19"
+    }
+   ],
+   "scan": {
+    "runId": "r20261219071939",
+    "sourceId": "cnx-software"
    }
   },
   {
@@ -35397,6 +38840,324 @@
    }
   },
   {
+   "id": "sc-tam-dong-1-lop-5x7cm-4bb9",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Tầm Đồng 1 Lớp 5x7cm",
+   "nameEn": "Tầm Đồng 1 Lớp 5x7cm",
+   "codes": [
+    "3201-002"
+   ],
+   "modelRefs": [],
+   "brand": "",
+   "chip": "",
+   "topics": [
+    "Linh kiện mới"
+   ],
+   "group": "Linh kiện mới",
+   "summary": "Tấm phíp đồng 1 lớp cỡ 5x7cm để tự làm mạch in.",
+   "summaryNote": "Tự động thêm từ Điện tử Tương Lai. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Tấm phíp đồng 1 lớp cỡ 5x7cm để tự làm mạch in.",
+   "viecDung": "Dùng để tự làm mạch in tại nhà bằng phương pháp ủi nhiệt, ăn mòn hoặc phay CNC.",
+   "duAn": [
+    "Mạch nguồn nhỏ tự vẽ",
+    "Mạch đèn LED nháy",
+    "Mạch khuếch đại âm thanh mini"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "11000 /TẤM",
+   "keywords": {
+    "vi": [
+     "Tầm Đồng 1 Lớp 5x7cm"
+    ],
+    "en": [
+     "Tầm Đồng 1 Lớp 5x7cm"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-19",
+     "evidence": "Bộ quét tìm thấy tại Điện tử Tương Lai, lượt r20261219071939"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "Điện tử Tương Lai: Tầm Đồng 1 Lớp 5x7cm",
+     "url": "https://dientutuonglai.com/tam-dong-1-lop-5x7cm.html",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://dientutuonglai.com/tam-dong-1-lop-5x7cm.html",
+     "title": "Tầm Đồng 1 Lớp 5x7cm",
+     "fields": [
+      "tên",
+      "giá"
+     ],
+     "checkedAt": "2026-12-19"
+    }
+   ],
+   "scan": {
+    "runId": "r20261219071939",
+    "sourceId": "dientutuonglai"
+   }
+  },
+  {
+   "id": "sc-tam-dong-2-lop-10x15cm-f85d",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Tầm Đồng 2 Lớp 10x15cm",
+   "nameEn": "Tầm Đồng 2 Lớp 10x15cm",
+   "codes": [
+    "3201-004"
+   ],
+   "modelRefs": [],
+   "brand": "",
+   "chip": "",
+   "topics": [
+    "Linh kiện mới"
+   ],
+   "group": "Linh kiện mới",
+   "summary": "Tấm phíp đồng 2 lớp cỡ 10x15cm để tự làm mạch in hai mặt cỡ lớn.",
+   "summaryNote": "Tự động thêm từ Điện tử Tương Lai. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Tấm phíp đồng 2 lớp cỡ 10x15cm để tự làm mạch in hai mặt cỡ lớn.",
+   "viecDung": "Dùng để làm mạch in hai mặt cho bo lớn, hoặc cắt nhỏ thành nhiều mạch.",
+   "duAn": [
+    "Bo mạch điều khiển robot",
+    "Mạch ampli công suất",
+    "Mạch đèn LED ma trận"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "23000 /TẤM",
+   "keywords": {
+    "vi": [
+     "Tầm Đồng 2 Lớp 10x15cm"
+    ],
+    "en": [
+     "Tầm Đồng 2 Lớp 10x15cm"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-19",
+     "evidence": "Bộ quét tìm thấy tại Điện tử Tương Lai, lượt r20261219071939"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "Điện tử Tương Lai: Tầm Đồng 2 Lớp 10x15cm",
+     "url": "https://dientutuonglai.com/tam-dong-2-lop-10x15cm.html",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://dientutuonglai.com/tam-dong-2-lop-10x15cm.html",
+     "title": "Tầm Đồng 2 Lớp 10x15cm",
+     "fields": [
+      "tên",
+      "giá"
+     ],
+     "checkedAt": "2026-12-19"
+    }
+   ],
+   "scan": {
+    "runId": "r20261219071939",
+    "sourceId": "dientutuonglai"
+   }
+  },
+  {
+   "id": "sc-tam-dong-2-lop-5x7cm-b380",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Tấm Đồng 2 Lớp 5x7cm",
+   "nameEn": "Tấm Đồng 2 Lớp 5x7cm",
+   "codes": [
+    "3201-003"
+   ],
+   "modelRefs": [],
+   "brand": "",
+   "chip": "",
+   "topics": [
+    "Linh kiện mới"
+   ],
+   "group": "Linh kiện mới",
+   "summary": "Tấm phíp đồng 2 lớp cỡ 5x7cm để tự làm mạch in hai mặt.",
+   "summaryNote": "Tự động thêm từ Điện tử Tương Lai. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Tấm phíp đồng 2 lớp cỡ 5x7cm để tự làm mạch in hai mặt.",
+   "viecDung": "Dùng để tự làm mạch in hai mặt cho mạch phức tạp hơn.",
+   "duAn": [
+    "Mạch vi điều khiển hai mặt",
+    "Mạch cảm biến nhỏ gọn",
+    "Mạch anten PCB thử nghiệm"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "15000 /TẤM",
+   "keywords": {
+    "vi": [
+     "Tấm Đồng 2 Lớp 5x7cm"
+    ],
+    "en": [
+     "Tấm Đồng 2 Lớp 5x7cm"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-19",
+     "evidence": "Bộ quét tìm thấy tại Điện tử Tương Lai, lượt r20261219071939"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "Điện tử Tương Lai: Tấm Đồng 2 Lớp 5x7cm",
+     "url": "https://dientutuonglai.com/tam-dong-2-lop-5x7cm.html",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://dientutuonglai.com/tam-dong-2-lop-5x7cm.html",
+     "title": "Tấm Đồng 2 Lớp 5x7cm",
+     "fields": [
+      "tên",
+      "giá"
+     ],
+     "checkedAt": "2026-12-19"
+    }
+   ],
+   "scan": {
+    "runId": "r20261219071939",
+    "sourceId": "dientutuonglai"
+   }
+  },
+  {
+   "id": "sc-teensy-4-0-4-1-development-board-8945",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Teensy 4.0 / 4.1 development board",
+   "nameEn": "Teensy 4.0 / 4.1 development board",
+   "codes": [
+    "Teensy 4.0",
+    "Teensy 4.1"
+   ],
+   "modelRefs": [
+    "Teensy 4"
+   ],
+   "brand": "PJRC",
+   "chip": "",
+   "topics": [
+    "Vi điều khiển & board"
+   ],
+   "group": "Vi điều khiển & board",
+   "summary": "Bo vi điều khiển Teensy chip i.MX RT1062 600 MHz, rất mạnh về âm thanh và USB.",
+   "summaryNote": "Tự động thêm từ Hackster.io News. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Bo vi điều khiển Teensy chip i.MX RT1062 600 MHz, rất mạnh về âm thanh và USB.",
+   "viecDung": "Dùng cho dự án cần xử lý nhanh: synth âm nhạc, bộ điều khiển MIDI, đọc nhiều cảm biến nhanh.",
+   "duAn": [
+    "Đàn synthesizer tự làm",
+    "Bàn điều khiển MIDI cho phần mềm nhạc",
+    "Bộ ghi dữ liệu tốc độ cao ra thẻ nhớ"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "Teensy 4.0 / 4.1 development board"
+    ],
+    "en": [
+     "Teensy 4.0 / 4.1 development board"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-19",
+     "evidence": "Bộ quét tìm thấy tại Hackster.io News, lượt r20261219071939"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "project",
+     "label": "Hackster.io News: Teensy 4.0 / 4.1 development board",
+     "url": "https://www.hackster.io/news/why-you-should-use-a-teensy-4-0-or-4-1-f1748dd95e3a",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.hackster.io/news/why-you-should-use-a-teensy-4-0-or-4-1-f1748dd95e3a",
+     "title": "Teensy 4.0 / 4.1 development board",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-19"
+    }
+   ],
+   "scan": {
+    "runId": "r20261219071939",
+    "sourceId": "hackster-news"
+   }
+  },
+  {
    "id": "sc-teensy-4-0-9ebd",
    "kind": "component",
    "status": "published",
@@ -36029,6 +39790,85 @@
    }
   },
   {
+   "id": "sc-tmc2226-sa-t-32dc",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "TMC2226-SA-T",
+   "nameEn": "TMC2226-SA-T",
+   "codes": [
+    "TMC2226-SA-T",
+    "C705366"
+   ],
+   "modelRefs": [],
+   "brand": "",
+   "chip": "",
+   "topics": [
+    "Driver động cơ bước"
+   ],
+   "group": "Driver động cơ bước",
+   "summary": "IC driver động cơ bước Trinamic chạy êm, có giao tiếp UART và phát hiện kẹt không cần công tắc.",
+   "summaryNote": "Tự động thêm từ LCSC: tìm theo từ khóa. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "IC driver động cơ bước Trinamic chạy êm, có giao tiếp UART và phát hiện kẹt không cần công tắc.",
+   "viecDung": "Dùng điều khiển động cơ bước êm, chính xác cho máy in 3D, CNC, camera slider.",
+   "duAn": [
+    "Máy in 3D chạy êm",
+    "Máy CNC mini",
+    "Thanh trượt quay phim tự động"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "TMC2226-SA-T"
+    ],
+    "en": [
+     "TMC2226-SA-T"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-19",
+     "evidence": "Bộ quét tìm thấy tại LCSC: tìm theo từ khóa, lượt r20261219071939"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "LCSC: tìm theo từ khóa: TMC2226-SA-T",
+     "url": "https://www.lcsc.com/product-detail/Motor-Driver-ICs_TRINAMIC-Motion-Control-GmbH-TMC2226-SA-T_C705366.html",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.lcsc.com/product-detail/Motor-Driver-ICs_TRINAMIC-Motion-Control-GmbH-TMC2226-SA-T_C705366.html",
+     "title": "TMC2226-SA-T",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-19"
+    }
+   ],
+   "scan": {
+    "runId": "r20261219071939",
+    "sourceId": "lcsc-tu-khoa"
+   }
+  },
+  {
    "id": "sc-tmi8261-4cae",
    "kind": "component",
    "status": "published",
@@ -36105,6 +39945,85 @@
    ],
    "scan": {
     "runId": "r20261216071739",
+    "sourceId": "lcsc-tu-khoa"
+   }
+  },
+  {
+   "id": "sc-tms320f28377spzpt-9a91",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "TMS320F28377SPZPT",
+   "nameEn": "TMS320F28377SPZPT",
+   "codes": [
+    "TMS320F28377SPZPT",
+    "C1346020"
+   ],
+   "modelRefs": [],
+   "brand": "",
+   "chip": "",
+   "topics": [
+    "Linh kiện mới"
+   ],
+   "group": "Linh kiện mới",
+   "summary": "Vi điều khiển DSP C2000 của TI, chuyên điều khiển thời gian thực (động cơ, nguồn số).",
+   "summaryNote": "Tự động thêm từ LCSC: tìm theo từ khóa. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Vi điều khiển DSP C2000 của TI, chuyên điều khiển thời gian thực (động cơ, nguồn số).",
+   "viecDung": "Dùng cho biến tần, bộ điều khiển động cơ servo, nguồn chuyển mạch điều khiển số.",
+   "duAn": [
+    "Biến tần điều khiển động cơ 3 pha",
+    "Bộ sạc pin điều khiển số",
+    "Driver servo cho máy CNC"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "TMS320F28377SPZPT"
+    ],
+    "en": [
+     "TMS320F28377SPZPT"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-19",
+     "evidence": "Bộ quét tìm thấy tại LCSC: tìm theo từ khóa, lượt r20261219071939"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "LCSC: tìm theo từ khóa: TMS320F28377SPZPT",
+     "url": "https://www.lcsc.com/product-detail/microcontrollers-mcu-mpu-soc_ti-tms320f28377spzpt_C1346020.html",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.lcsc.com/product-detail/microcontrollers-mcu-mpu-soc_ti-tms320f28377spzpt_C1346020.html",
+     "title": "TMS320F28377SPZPT",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-19"
+    }
+   ],
+   "scan": {
+    "runId": "r20261219071939",
     "sourceId": "lcsc-tu-khoa"
    }
   },
@@ -37447,6 +41366,85 @@
    }
   },
   {
+   "id": "sc-urb2412ymd-20wr3-98b2",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "URB2412YMD-20WR3",
+   "nameEn": "URB2412YMD-20WR3",
+   "codes": [
+    "URB2412YMD-20WR3",
+    "C5183126"
+   ],
+   "modelRefs": [],
+   "brand": "",
+   "chip": "",
+   "topics": [
+    "Linh kiện mới"
+   ],
+   "group": "Linh kiện mới",
+   "summary": "Module nguồn DC-DC cách ly 20W, vào 9-36V ra 12V (Mornsun).",
+   "summaryNote": "Tự động thêm từ LCSC: tìm theo từ khóa. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Module nguồn DC-DC cách ly 20W, vào 9-36V ra 12V (Mornsun).",
+   "viecDung": "Dùng để lấy nguồn 12V ổn định, cách ly từ ắc quy hoặc nguồn công nghiệp 24V.",
+   "duAn": [
+    "Nguồn 12V cho camera trên xe tải",
+    "Cấp nguồn cách ly cho mạch đo trong tủ điện",
+    "Nguồn cho thiết bị chạy ắc quy năng lượng mặt trời"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "URB2412YMD-20WR3"
+    ],
+    "en": [
+     "URB2412YMD-20WR3"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-19",
+     "evidence": "Bộ quét tìm thấy tại LCSC: tìm theo từ khóa, lượt r20261219071939"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "LCSC: tìm theo từ khóa: URB2412YMD-20WR3",
+     "url": "https://www.lcsc.com/product-detail/C5183126.html",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.lcsc.com/product-detail/C5183126.html",
+     "title": "URB2412YMD-20WR3",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-19"
+    }
+   ],
+   "scan": {
+    "runId": "r20261219071939",
+    "sourceId": "lcsc-tu-khoa"
+   }
+  },
+  {
    "id": "sc-usb-2-0-isolated-3-ch-hub-19af",
    "kind": "component",
    "status": "published",
@@ -37600,6 +41598,82 @@
    "scan": {
     "runId": "r20261211150557",
     "sourceId": "adafruit-new"
+   }
+  },
+  {
+   "id": "sc-usbsid-pico-v1-3-kit-7cac",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "USBSID-Pico v1.3 (kit)",
+   "nameEn": "USBSID-Pico v1.3 (kit)",
+   "codes": [],
+   "modelRefs": [],
+   "brand": "Retro LouD",
+   "chip": "",
+   "topics": [
+    "Vi điều khiển & board"
+   ],
+   "group": "Vi điều khiển & board",
+   "summary": "Bộ kit dùng Raspberry Pi Pico để cắm chip âm thanh SID (Commodore 64) qua USB.",
+   "summaryNote": "Tự động thêm từ Tindie: module cộng đồng. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Bộ kit dùng Raspberry Pi Pico để cắm chip âm thanh SID (Commodore 64) qua USB.",
+   "viecDung": "Dùng để nghe, chơi nhạc chiptune bằng chip SID thật trên máy tính hiện đại.",
+   "duAn": [
+    "Máy chơi nhạc C64 trên máy tính",
+    "Nhạc cụ synth dùng chip SID",
+    "Sửa, thử chip SID cũ"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "USBSID-Pico v1.3 (kit)"
+    ],
+    "en": [
+     "USBSID-Pico v1.3 (kit)"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-19",
+     "evidence": "Bộ quét tìm thấy tại Tindie: module cộng đồng, lượt r20261219071939"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "Tindie: module cộng đồng: USBSID-Pico v1.3 (kit)",
+     "url": "https://www.tindie.com/products/loud/usbsid-pico-v13-kit/",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.tindie.com/products/loud/usbsid-pico-v13-kit/",
+     "title": "USBSID-Pico v1.3 (kit)",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-19"
+    }
+   ],
+   "scan": {
+    "runId": "r20261219071939",
+    "sourceId": "tindie"
    }
   },
   {
