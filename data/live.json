@@ -1,5 +1,5 @@
 {
- "exportedAt": "2026-12-23T07:28:09.526Z",
+ "exportedAt": "2026-12-26T07:26:07.556Z",
  "items": [
   {
    "brand": "Arduino",
@@ -2693,6 +2693,86 @@
    "scan": {
     "runId": "r20261212071753",
     "sourceId": "adafruit-new"
+   }
+  },
+  {
+   "id": "sc-38pins-type-c-esp32-esp-wroom-32-cp2102-development-board-eaeb",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Bo ESP32 38 chân cổng Type-C chip CP2102",
+   "nameEn": "38Pins Type-C ESP32 ESP-WROOM-32 CP2102 Development Board",
+   "codes": [],
+   "modelRefs": [
+    "ESP32",
+    "WROOM-32",
+    "CP2102"
+   ],
+   "brand": "",
+   "chip": "",
+   "topics": [
+    "Vi điều khiển & board"
+   ],
+   "group": "Vi điều khiển & board",
+   "summary": "Bo ESP-WROOM-32 lõi kép, 38 chân, có Wi-Fi và Bluetooth, nạp qua cổng Type-C bằng chip CP2102.",
+   "summaryNote": "Tự động thêm từ AliExpress: tìm theo từ khóa. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Bo ESP-WROOM-32 lõi kép, 38 chân, có Wi-Fi và Bluetooth, nạp qua cổng Type-C bằng chip CP2102.",
+   "viecDung": "Dùng làm mạch chính cho dự án nhà thông minh và cảm biến.",
+   "duAn": [
+    "Điều khiển đèn qua điện thoại",
+    "Trạm nhiệt độ gửi dữ liệu Wi-Fi",
+    "Tưới cây tự động"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "Bo ESP32 38 chân cổng Type-C chip CP2102"
+    ],
+    "en": [
+     "38Pins Type-C ESP32 ESP-WROOM-32 CP2102 Development Board"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-26",
+     "evidence": "Bộ quét tìm thấy tại AliExpress: tìm theo từ khóa, lượt r20261226071937"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "AliExpress: tìm theo từ khóa: 38Pins Type-C ESP32 ESP-WROOM-32 CP2102 Development Board",
+     "url": "https://www.aliexpress.com/item/1005004697683601.html",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.aliexpress.com/item/1005004697683601.html",
+     "title": "38Pins Type-C ESP32 ESP-WROOM-32 CP2102 Development Board",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-26"
+    }
+   ],
+   "scan": {
+    "runId": "r20261226071937",
+    "sourceId": "aliexpress-tu-khoa"
    }
   },
   {
@@ -5637,6 +5717,92 @@
    }
   },
   {
+   "id": "sc-alinx-pi-amd-zynq-7000-fpga-board-22f3",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Bo FPGA ALINX Pi chip Zynq-7000",
+   "nameEn": "ALINX Pi AMD Zynq-7000 FPGA board",
+   "codes": [
+    "PI-ZN010-F1-1",
+    "PI-ZN020-F1-1"
+   ],
+   "modelRefs": [
+    "Zynq-7000"
+   ],
+   "brand": "ALINX",
+   "chip": "",
+   "topics": [
+    "Vi điều khiển & board"
+   ],
+   "group": "Vi điều khiển & board",
+   "summary": "Bo học FPGA gồm hai lõi Cortex-A9 và phần logic lập trình được, có HDMI, camera MIPI, Gigabit Ethernet, Wi-Fi 6, đầu 40 chân và mạch nạp USB-JTAG sẵn.",
+   "summaryNote": "Tự động thêm từ Electronics-Lab (RSS). Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Bo học FPGA gồm hai lõi Cortex-A9 và phần logic lập trình được, có HDMI, camera MIPI, Gigabit Ethernet, Wi-Fi 6, đầu 40 chân và mạch nạp USB-JTAG sẵn.",
+   "viecDung": "Dùng để học FPGA, xử lý hình ảnh và tín hiệu tốc độ cao.",
+   "duAn": [
+    "Bộ xử lý video HDMI",
+    "Máy phân tích logic tự làm",
+    "Mô phỏng máy chơi game cổ"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "$89 (Zynq-7010), $99 (Zynq-7020)",
+   "keywords": {
+    "vi": [
+     "Bo FPGA ALINX Pi chip Zynq-7000"
+    ],
+    "en": [
+     "ALINX Pi AMD Zynq-7000 FPGA board"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-26",
+     "evidence": "Bộ quét tìm thấy tại Electronics-Lab (RSS), lượt r20261226071937"
+    },
+    "announcedAt": {
+     "date": "2026-12-25",
+     "sourceUrl": "https://www.electronics-lab.com/news/alinx-pi-is-a-compact-amd-zynq-7000-fpga-board-with-gbe-wi-fi-6-and-ble-5-2/",
+     "sourceLabel": "Electronics-Lab (RSS)"
+    }
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "project",
+     "label": "Electronics-Lab (RSS): ALINX Pi AMD Zynq-7000 FPGA board",
+     "url": "https://www.electronics-lab.com/news/alinx-pi-is-a-compact-amd-zynq-7000-fpga-board-with-gbe-wi-fi-6-and-ble-5-2/",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.electronics-lab.com/news/alinx-pi-is-a-compact-amd-zynq-7000-fpga-board-with-gbe-wi-fi-6-and-ble-5-2/",
+     "title": "ALINX Pi AMD Zynq-7000 FPGA board",
+     "fields": [
+      "tên",
+      "giá"
+     ],
+     "checkedAt": "2026-12-26"
+    }
+   ],
+   "scan": {
+    "runId": "r20261226071937",
+    "sourceId": "electronics-lab"
+   }
+  },
+  {
    "id": "sc-all-st-motion-sensor-breakout-board-e175",
    "kind": "component",
    "status": "published",
@@ -5956,6 +6122,88 @@
    "scan": {
     "runId": "r20261212071753",
     "sourceId": "cnx-software"
+   }
+  },
+  {
+   "id": "sc-aos-aoz73456qv-4-channel-power-rail-monitor-ic-b860",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "IC giám sát nguồn 4 kênh AOZ73456QV",
+   "nameEn": "AOS AOZ73456QV 4-channel power rail monitor IC",
+   "codes": [
+    "AOZ73456QV"
+   ],
+   "modelRefs": [],
+   "brand": "Alpha and Omega Semiconductor",
+   "chip": "",
+   "topics": [
+    "Mạch bảo vệ & giám sát điện"
+   ],
+   "group": "Mạch bảo vệ & giám sát điện",
+   "summary": "IC theo dõi điện áp và dòng của tối đa 4 đường nguồn, xuất qua một ngõ vi sai đưa vào ADC, vỏ QFN 4x4mm.",
+   "summaryNote": "Tự động thêm từ Electronics-Lab (RSS). Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "IC theo dõi điện áp và dòng của tối đa 4 đường nguồn, xuất qua một ngõ vi sai đưa vào ADC, vỏ QFN 4x4mm.",
+   "viecDung": "Dùng để đo công suất từng đường nguồn trong máy chủ AI và card đồ họa.",
+   "duAn": [
+    "Mạch đo công suất card đồ họa",
+    "Bộ giám sát nguồn nhiều đường",
+    "Bộ ghi điện năng máy chủ"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "IC giám sát nguồn 4 kênh AOZ73456QV"
+    ],
+    "en": [
+     "AOS AOZ73456QV 4-channel power rail monitor IC"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-26",
+     "evidence": "Bộ quét tìm thấy tại Electronics-Lab (RSS), lượt r20261226071937"
+    },
+    "announcedAt": {
+     "date": "2026-12-24",
+     "sourceUrl": "https://www.electronics-lab.com/news/aos-aoz73456qv-4-channel-power-rail-monitor-ic-targets-ai-servers-and-gpus/",
+     "sourceLabel": "Electronics-Lab (RSS)"
+    }
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "project",
+     "label": "Electronics-Lab (RSS): AOS AOZ73456QV 4-channel power rail monitor IC",
+     "url": "https://www.electronics-lab.com/news/aos-aoz73456qv-4-channel-power-rail-monitor-ic-targets-ai-servers-and-gpus/",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.electronics-lab.com/news/aos-aoz73456qv-4-channel-power-rail-monitor-ic-targets-ai-servers-and-gpus/",
+     "title": "AOS AOZ73456QV 4-channel power rail monitor IC",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-26"
+    }
+   ],
+   "scan": {
+    "runId": "r20261226071937",
+    "sourceId": "electronics-lab"
    }
   },
   {
@@ -7857,6 +8105,88 @@
    }
   },
   {
+   "id": "sc-beagley-ai-single-board-computer-ti-am67a-c9bb",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Máy tính nhúng BeagleY-AI chip TI AM67A",
+   "nameEn": "BeagleY-AI single board computer (TI AM67A)",
+   "codes": [],
+   "modelRefs": [
+    "AM67A"
+   ],
+   "brand": "BeagleBoard",
+   "chip": "",
+   "topics": [
+    "AI & thị giác máy"
+   ],
+   "group": "AI & thị giác máy",
+   "summary": "Máy tính một bo chip TI AM67A có bộ tăng tốc AI 4 TOPS; bài viết giới thiệu driver NPU mã nguồn mở Thames cho bo này.",
+   "summaryNote": "Tự động thêm từ CNX Software (RSS). Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Máy tính một bo chip TI AM67A có bộ tăng tốc AI 4 TOPS; bài viết giới thiệu driver NPU mã nguồn mở Thames cho bo này.",
+   "viecDung": "Dùng để chạy Linux và nhận diện hình ảnh ngay trên bo.",
+   "duAn": [
+    "Camera đếm người",
+    "Robot nhận diện vật cản",
+    "Máy phân loại sản phẩm nhỏ"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "Máy tính nhúng BeagleY-AI chip TI AM67A"
+    ],
+    "en": [
+     "BeagleY-AI single board computer (TI AM67A)"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-26",
+     "evidence": "Bộ quét tìm thấy tại CNX Software (RSS), lượt r20261226071937"
+    },
+    "announcedAt": {
+     "date": "2026-12-24",
+     "sourceUrl": "https://www.cnx-software.com/2026/12/24/beagley-ai-ti-am67a-sbc-gains-thames-open-source-npu-driver/",
+     "sourceLabel": "CNX Software (RSS)"
+    }
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "project",
+     "label": "CNX Software (RSS): BeagleY-AI single board computer (TI AM67A)",
+     "url": "https://www.cnx-software.com/2026/12/24/beagley-ai-ti-am67a-sbc-gains-thames-open-source-npu-driver/",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.cnx-software.com/2026/12/24/beagley-ai-ti-am67a-sbc-gains-thames-open-source-npu-driver/",
+     "title": "BeagleY-AI single board computer (TI AM67A)",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-26"
+    }
+   ],
+   "scan": {
+    "runId": "r20261226071937",
+    "sourceId": "cnx-software"
+   }
+  },
+  {
    "id": "sc-bich-dien-tro-tong-hop-1-4w-1r-den-10m-156-loai-20pcs-loai-7a57",
    "kind": "component",
    "status": "published",
@@ -8563,6 +8893,84 @@
    }
   },
   {
+   "id": "sc-bmp390-3b9d",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Cảm biến áp suất khí quyển BMP390",
+   "nameEn": "BMP390",
+   "codes": [
+    "BMP390"
+   ],
+   "modelRefs": [],
+   "brand": "Bosch Sensortec",
+   "chip": "",
+   "topics": [
+    "Cảm biến & đo lường"
+   ],
+   "group": "Cảm biến & đo lường",
+   "summary": "Cảm biến áp suất không khí và nhiệt độ, giao tiếp I2C hoặc SPI.",
+   "summaryNote": "Tự động thêm từ LCSC: tìm theo từ khóa. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Cảm biến áp suất không khí và nhiệt độ, giao tiếp I2C hoặc SPI.",
+   "viecDung": "Dùng để đo thời tiết và tính độ cao.",
+   "duAn": [
+    "Đo độ cao cho drone",
+    "Trạm thời tiết",
+    "Đồng hồ leo núi"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "Cảm biến áp suất khí quyển BMP390"
+    ],
+    "en": [
+     "BMP390"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-26",
+     "evidence": "Bộ quét tìm thấy tại LCSC: tìm theo từ khóa, lượt r20261226071937"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "LCSC: tìm theo từ khóa: BMP390",
+     "url": "https://www.lcsc.com/product-detail/C5124834.html",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.lcsc.com/product-detail/C5124834.html",
+     "title": "BMP390",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-26"
+    }
+   ],
+   "scan": {
+    "runId": "r20261226071937",
+    "sourceId": "lcsc-tu-khoa"
+   }
+  },
+  {
    "id": "sc-bo-chuyen-doi-dac-type-c-to-3-5-tich-hop-cong-sac-e69d",
    "kind": "component",
    "status": "published",
@@ -8954,6 +9362,83 @@
    ],
    "scan": {
     "runId": "r20261216071739",
+    "sourceId": "icdayroi"
+   }
+  },
+  {
+   "id": "sc-bo-khoan-tay-mini-loai-tot-58f0",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Bộ khoan tay mini loại tốt",
+   "nameEn": "Bộ khoan tay mini loại tốt",
+   "codes": [],
+   "modelRefs": [],
+   "brand": "",
+   "chip": "",
+   "topics": [
+    "DIY chế tạo máy"
+   ],
+   "group": "DIY chế tạo máy",
+   "summary": "Khoan cầm tay cỡ nhỏ.",
+   "summaryNote": "Tự động thêm từ Icdayroi. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Khoan cầm tay cỡ nhỏ.",
+   "viecDung": "Dùng để khoan lỗ mạch in và mài, cắt chi tiết nhỏ.",
+   "duAn": [
+    "Khoan lỗ PCB tự làm",
+    "Khoét lỗ hộp nhựa",
+    "Mài mép chi tiết in 3D"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "219.000₫",
+   "keywords": {
+    "vi": [
+     "Bộ khoan tay mini loại tốt"
+    ],
+    "en": [
+     "Bộ khoan tay mini loại tốt"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-26",
+     "evidence": "Bộ quét tìm thấy tại Icdayroi, lượt r20261226071937"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "Icdayroi: Bộ khoan tay mini loại tốt",
+     "url": "https://icdayroi.com/bo-khoan-tay-mini",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://icdayroi.com/bo-khoan-tay-mini",
+     "title": "Bộ khoan tay mini loại tốt",
+     "fields": [
+      "tên",
+      "giá"
+     ],
+     "checkedAt": "2026-12-26"
+    }
+   ],
+   "scan": {
+    "runId": "r20261226071937",
     "sourceId": "icdayroi"
    }
   },
@@ -9516,6 +10001,86 @@
    "scan": {
     "runId": "r20261216071739",
     "sourceId": "icdayroi"
+   }
+  },
+  {
+   "id": "sc-c-portify-usb-b-to-usb-c-replacement-pcb-5396",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Mạch C-Portify thay cổng USB-B bằng USB-C",
+   "nameEn": "C-Portify USB-B to USB-C replacement PCB",
+   "codes": [],
+   "modelRefs": [],
+   "brand": "1c3d1v3r",
+   "chip": "",
+   "topics": [
+    "Mạch chức năng & PCB"
+   ],
+   "group": "Mạch chức năng & PCB",
+   "summary": "Cặp mạch in nhỏ có cổng USB-C, chân khớp lỗ cổng USB 2.0 Type-B cũ nên thay thẳng vào được. Có thiết kế trên GitHub, bài viết không nói có bán sẵn.",
+   "summaryNote": "Tự động thêm từ Hackaday: linh kiện trong bài. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Cặp mạch in nhỏ có cổng USB-C, chân khớp lỗ cổng USB 2.0 Type-B cũ nên thay thẳng vào được. Có thiết kế trên GitHub, bài viết không nói có bán sẵn.",
+   "viecDung": "Dùng để đổi cổng USB-B đời cũ trên thiết bị sang USB-C.",
+   "duAn": [
+    "Đổi cổng Arduino Uno sang USB-C",
+    "Nâng cấp cổng máy in cũ",
+    "Sửa thiết bị hỏng cổng USB-B"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "Mạch C-Portify thay cổng USB-B bằng USB-C"
+    ],
+    "en": [
+     "C-Portify USB-B to USB-C replacement PCB"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-26",
+     "evidence": "Bộ quét tìm thấy tại Hackaday: linh kiện trong bài, lượt r20261226071937"
+    },
+    "announcedAt": {
+     "date": "2026-12-24",
+     "sourceUrl": "https://hackaday.com/2026/12/24/c-portify-usb-b-replacement-that-fits/",
+     "sourceLabel": "Hackaday: linh kiện trong bài"
+    }
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "project",
+     "label": "Hackaday: linh kiện trong bài: C-Portify USB-B to USB-C replacement PCB",
+     "url": "https://hackaday.com/2026/12/24/c-portify-usb-b-replacement-that-fits/",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://hackaday.com/2026/12/24/c-portify-usb-b-replacement-that-fits/",
+     "title": "C-Portify USB-B to USB-C replacement PCB",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-26"
+    }
+   ],
+   "scan": {
+    "runId": "r20261226071937",
+    "sourceId": "hackaday-linh-kien"
    }
   },
   {
@@ -14380,6 +14945,86 @@
    }
   },
   {
+   "id": "sc-creality-falcon-t1c-dual-laser-engraver-2603",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Máy khắc laser Creality Falcon T1C hai đầu laser",
+   "nameEn": "Creality Falcon T1C dual laser engraver",
+   "codes": [],
+   "modelRefs": [],
+   "brand": "Creality",
+   "chip": "",
+   "topics": [
+    "CNC & tự động hóa"
+   ],
+   "group": "CNC & tự động hóa",
+   "summary": "Máy khắc laser galvo có vỏ kín, gồm laser diode xanh 15W cho vật liệu phi kim và laser hồng ngoại 5,5W cho kim loại, có tự lấy nét và camera.",
+   "summaryNote": "Tự động thêm từ CNX Software (RSS). Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Máy khắc laser galvo có vỏ kín, gồm laser diode xanh 15W cho vật liệu phi kim và laser hồng ngoại 5,5W cho kim loại, có tự lấy nét và camera.",
+   "viecDung": "Dùng để khắc chữ, hình lên gỗ, da, nhựa phù hợp và kim loại.",
+   "duAn": [
+    "Khắc bảng tên kim loại",
+    "Khắc mặt tủ, vỏ thiết bị",
+    "Làm quà lưu niệm khắc tên"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "Máy khắc laser Creality Falcon T1C hai đầu laser"
+    ],
+    "en": [
+     "Creality Falcon T1C dual laser engraver"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-26",
+     "evidence": "Bộ quét tìm thấy tại CNX Software (RSS), lượt r20261226071937"
+    },
+    "announcedAt": {
+     "date": "2026-12-24",
+     "sourceUrl": "https://www.cnx-software.com/2026/12/24/creality-falcon-t1c-review-a-dual-laser-15w-diode-5-5w-ir-engraver-with-a-high-speed-galvo-system/",
+     "sourceLabel": "CNX Software (RSS)"
+    }
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "project",
+     "label": "CNX Software (RSS): Creality Falcon T1C dual laser engraver",
+     "url": "https://www.cnx-software.com/2026/12/24/creality-falcon-t1c-review-a-dual-laser-15w-diode-5-5w-ir-engraver-with-a-high-speed-galvo-system/",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.cnx-software.com/2026/12/24/creality-falcon-t1c-review-a-dual-laser-15w-diode-5-5w-ir-engraver-with-a-high-speed-galvo-system/",
+     "title": "Creality Falcon T1C dual laser engraver",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-26"
+    }
+   ],
+   "scan": {
+    "runId": "r20261226071937",
+    "sourceId": "cnx-software"
+   }
+  },
+  {
    "id": "sc-creality-sermoon-p1-3d-scanner-1120",
    "kind": "component",
    "status": "published",
@@ -17390,6 +18035,87 @@
    }
   },
   {
+   "id": "sc-esp-mosaico-esp32-s31-interaction-development-kit-8917",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Bộ phát triển ESP-Mosaico chip ESP32-S31",
+   "nameEn": "ESP-Mosaico - ESP32-S31 Interaction Development Kit",
+   "codes": [
+    "6576"
+   ],
+   "modelRefs": [
+    "ESP32-S31"
+   ],
+   "brand": "Espressif",
+   "chip": "",
+   "topics": [
+    "Vi điều khiển & board"
+   ],
+   "group": "Vi điều khiển & board",
+   "summary": "Bộ phát triển chip ESP32-S31 có màn cảm ứng 480x480, camera, micro, cảm biến chuyển động, ánh sáng, từ trường, pin 650mAh và Wi-Fi 6.",
+   "summaryNote": "Tự động thêm từ Adafruit: sản phẩm mới. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Bộ phát triển chip ESP32-S31 có màn cảm ứng 480x480, camera, micro, cảm biến chuyển động, ánh sáng, từ trường, pin 650mAh và Wi-Fi 6.",
+   "viecDung": "Dùng để thử nhanh thiết bị tương tác bằng chạm, giọng nói và hình ảnh.",
+   "duAn": [
+    "Trợ lý giọng nói có màn hình",
+    "Bảng điều khiển nhà thông minh",
+    "Đồ chơi tương tác có camera"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "$89.95",
+   "keywords": {
+    "vi": [
+     "Bộ phát triển ESP-Mosaico chip ESP32-S31"
+    ],
+    "en": [
+     "ESP-Mosaico - ESP32-S31 Interaction Development Kit"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-26",
+     "evidence": "Bộ quét tìm thấy tại Adafruit: sản phẩm mới, lượt r20261226071937"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "maker",
+     "label": "Adafruit: sản phẩm mới: ESP-Mosaico - ESP32-S31 Interaction Development Kit",
+     "url": "https://www.adafruit.com/product/6576",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.adafruit.com/product/6576",
+     "title": "ESP-Mosaico - ESP32-S31 Interaction Development Kit",
+     "fields": [
+      "tên",
+      "giá"
+     ],
+     "checkedAt": "2026-12-26"
+    }
+   ],
+   "scan": {
+    "runId": "r20261226071937",
+    "sourceId": "adafruit-new"
+   }
+  },
+  {
    "id": "sc-esp32-board-for-sensor-based-projects-cg-mini-from-climategu-93b5",
    "kind": "component",
    "status": "published",
@@ -19690,6 +20416,84 @@
    }
   },
   {
+   "id": "sc-esp32-sl-ai-thinker-wifi-bluetooth-module-5976",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Module Wi-Fi Bluetooth ESP32-SL Ai-Thinker",
+   "nameEn": "ESP32-SL Ai-Thinker WiFi Bluetooth Module",
+   "codes": [],
+   "modelRefs": [
+    "ESP32-SL"
+   ],
+   "brand": "Ai-Thinker",
+   "chip": "",
+   "topics": [
+    "Vi điều khiển & board"
+   ],
+   "group": "Vi điều khiển & board",
+   "summary": "Module ESP32 dạng dán của Ai-Thinker, có Wi-Fi và Bluetooth.",
+   "summaryNote": "Tự động thêm từ ThegioiIC. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Module ESP32 dạng dán của Ai-Thinker, có Wi-Fi và Bluetooth.",
+   "viecDung": "Dùng để gắn vào mạch tự thiết kế cần kết nối không dây.",
+   "duAn": [
+    "Ổ cắm thông minh",
+    "Mạch cảm biến Wi-Fi",
+    "Bộ điều khiển relay từ xa"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "Module Wi-Fi Bluetooth ESP32-SL Ai-Thinker"
+    ],
+    "en": [
+     "ESP32-SL Ai-Thinker WiFi Bluetooth Module"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-26",
+     "evidence": "Bộ quét tìm thấy tại ThegioiIC, lượt r20261226071937"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "ThegioiIC: ESP32-SL Ai-Thinker WiFi Bluetooth Module",
+     "url": "https://www.thegioiic.com/esp32-sl-ai-thinker-wifi-bluetooth-module",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.thegioiic.com/esp32-sl-ai-thinker-wifi-bluetooth-module",
+     "title": "ESP32-SL Ai-Thinker WiFi Bluetooth Module",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-26"
+    }
+   ],
+   "scan": {
+    "runId": "r20261226071937",
+    "sourceId": "thegioiic"
+   }
+  },
+  {
    "id": "sc-esp32-trinity-639d",
    "kind": "component",
    "status": "published",
@@ -21045,6 +21849,84 @@
    }
   },
   {
+   "id": "sc-gd32f330c8t6-cde1",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Vi điều khiển GD32F330C8T6",
+   "nameEn": "GD32F330C8T6",
+   "codes": [
+    "GD32F330C8T6"
+   ],
+   "modelRefs": [],
+   "brand": "GigaDevice",
+   "chip": "",
+   "topics": [
+    "Vi điều khiển & board"
+   ],
+   "group": "Vi điều khiển & board",
+   "summary": "Vi điều khiển 32 bit lõi Cortex-M4, vỏ LQFP48.",
+   "summaryNote": "Tự động thêm từ LCSC: tìm theo từ khóa. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Vi điều khiển 32 bit lõi Cortex-M4, vỏ LQFP48.",
+   "viecDung": "Dùng làm chip chính cho mạch điều khiển tự thiết kế.",
+   "duAn": [
+    "Bộ điều khiển động cơ nhỏ",
+    "Mạch đo nhiều cảm biến",
+    "Bộ điều khiển máy hàn"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "Vi điều khiển GD32F330C8T6"
+    ],
+    "en": [
+     "GD32F330C8T6"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-26",
+     "evidence": "Bộ quét tìm thấy tại LCSC: tìm theo từ khóa, lượt r20261226071937"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "LCSC: tìm theo từ khóa: GD32F330C8T6",
+     "url": "https://www.lcsc.com/product-detail/Microcontroller-Units-MCUs-MPUs-SOCs_GigaDevice-Semicon-Beijing-GD32F330C8T6_C129291.html",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.lcsc.com/product-detail/Microcontroller-Units-MCUs-MPUs-SOCs_GigaDevice-Semicon-Beijing-GD32F330C8T6_C129291.html",
+     "title": "GD32F330C8T6",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-26"
+    }
+   ],
+   "scan": {
+    "runId": "r20261226071937",
+    "sourceId": "lcsc-tu-khoa"
+   }
+  },
+  {
    "id": "sc-gd32f330cbt6-a2cf",
    "kind": "component",
    "status": "published",
@@ -21200,6 +22082,90 @@
    "scan": {
     "runId": "r20261219071939",
     "sourceId": "lcsc-tu-khoa"
+   }
+  },
+  {
+   "id": "sc-geehy-g32f464-g32f463-g32f462-cortex-m4f-mcu-916a",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Vi điều khiển Geehy G32F46x Cortex-M4F 192MHz",
+   "nameEn": "Geehy G32F464 / G32F463 / G32F462 Cortex-M4F MCU",
+   "codes": [
+    "G32F464",
+    "G32F463",
+    "G32F462"
+   ],
+   "modelRefs": [],
+   "brand": "Geehy",
+   "chip": "",
+   "topics": [
+    "Vi điều khiển & board"
+   ],
+   "group": "Vi điều khiển & board",
+   "summary": "Dòng vi điều khiển Cortex-M4F tới 192MHz, RAM 128KB, ba bộ ADC 12 bit, USB tốc độ cao; CAN FD có trên G32F464 và G32F462. Hãng đang nhận yêu cầu mẫu.",
+   "summaryNote": "Tự động thêm từ Electronics-Lab (RSS). Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Dòng vi điều khiển Cortex-M4F tới 192MHz, RAM 128KB, ba bộ ADC 12 bit, USB tốc độ cao; CAN FD có trên G32F464 và G32F462. Hãng đang nhận yêu cầu mẫu.",
+   "viecDung": "Dùng cho điều khiển công nghiệp cần đo nhanh và giao tiếp CAN, USB.",
+   "duAn": [
+    "Bộ điều khiển động cơ",
+    "Bộ thu thập dữ liệu nhiều kênh",
+    "Cổng chuyển CAN sang USB"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "Vi điều khiển Geehy G32F46x Cortex-M4F 192MHz"
+    ],
+    "en": [
+     "Geehy G32F464 / G32F463 / G32F462 Cortex-M4F MCU"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-26",
+     "evidence": "Bộ quét tìm thấy tại Electronics-Lab (RSS), lượt r20261226071937"
+    },
+    "announcedAt": {
+     "date": "2026-12-23",
+     "sourceUrl": "https://www.electronics-lab.com/news/geehy-launches-cortex-m4f-mcu-series-for-industrial-control/",
+     "sourceLabel": "Electronics-Lab (RSS)"
+    }
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "project",
+     "label": "Electronics-Lab (RSS): Geehy G32F464 / G32F463 / G32F462 Cortex-M4F MCU",
+     "url": "https://www.electronics-lab.com/news/geehy-launches-cortex-m4f-mcu-series-for-industrial-control/",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.electronics-lab.com/news/geehy-launches-cortex-m4f-mcu-series-for-industrial-control/",
+     "title": "Geehy G32F464 / G32F463 / G32F462 Cortex-M4F MCU",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-26"
+    }
+   ],
+   "scan": {
+    "runId": "r20261226071937",
+    "sourceId": "electronics-lab"
    }
   },
   {
@@ -21593,6 +22559,82 @@
    "scan": {
     "runId": "r20261212071753",
     "sourceId": "waveshare-new"
+   }
+  },
+  {
+   "id": "sc-gps-l70-module-4c3b",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Module định vị GPS L70",
+   "nameEn": "GPS L70 Module",
+   "codes": [],
+   "modelRefs": [],
+   "brand": "Quectel",
+   "chip": "",
+   "topics": [
+    "IoT & truyền thông"
+   ],
+   "group": "IoT & truyền thông",
+   "summary": "Module định vị GPS cỡ 10.1x9.7x2.5mm, giao tiếp UART, 18 chân dán.",
+   "summaryNote": "Tự động thêm từ ThegioiIC. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Module định vị GPS cỡ 10.1x9.7x2.5mm, giao tiếp UART, 18 chân dán.",
+   "viecDung": "Dùng để lấy vị trí, tốc độ và giờ chuẩn từ vệ tinh.",
+   "duAn": [
+    "Thiết bị định vị xe",
+    "Đồng hồ giờ GPS",
+    "Bộ ghi hành trình"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "Module định vị GPS L70"
+    ],
+    "en": [
+     "GPS L70 Module"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-26",
+     "evidence": "Bộ quét tìm thấy tại ThegioiIC, lượt r20261226071937"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "ThegioiIC: GPS L70 Module",
+     "url": "https://www.thegioiic.com/gps-l70-module",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.thegioiic.com/gps-l70-module",
+     "title": "GPS L70 Module",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-26"
+    }
+   ],
+   "scan": {
+    "runId": "r20261226071937",
+    "sourceId": "thegioiic"
    }
   },
   {
@@ -22771,6 +23813,82 @@
    }
   },
   {
+   "id": "sc-grove-gas-sensor-mq9-616f",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Cảm biến khí Grove MQ9",
+   "nameEn": "Grove - Gas Sensor (MQ9)",
+   "codes": [],
+   "modelRefs": [],
+   "brand": "Seeed Studio",
+   "chip": "",
+   "topics": [
+    "Cảm biến & đo lường"
+   ],
+   "group": "Cảm biến & đo lường",
+   "summary": "Cảm biến khí MQ9, nhạy với khí CO và khí cháy, ngõ ra analog, đầu cắm Grove.",
+   "summaryNote": "Tự động thêm từ Seeed Studio: sản phẩm mới. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Cảm biến khí MQ9, nhạy với khí CO và khí cháy, ngõ ra analog, đầu cắm Grove.",
+   "viecDung": "Dùng để phát hiện rò khí gas hoặc khí CO ở mức thử nghiệm, không thay thiết bị báo an toàn đạt chuẩn.",
+   "duAn": [
+    "Mô hình báo rò khí gas",
+    "Quạt hút tự bật khi có khí",
+    "Trạm theo dõi không khí"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "Cảm biến khí Grove MQ9"
+    ],
+    "en": [
+     "Grove - Gas Sensor (MQ9)"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-26",
+     "evidence": "Bộ quét tìm thấy tại Seeed Studio: sản phẩm mới, lượt r20261226071937"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "maker",
+     "label": "Seeed Studio: sản phẩm mới: Grove - Gas Sensor (MQ9)",
+     "url": "https://seeedstudio.com/Grove-Gas-Sensor-MQ-p-1419.html",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://seeedstudio.com/Grove-Gas-Sensor-MQ-p-1419.html",
+     "title": "Grove - Gas Sensor (MQ9)",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-26"
+    }
+   ],
+   "scan": {
+    "runId": "r20261226071937",
+    "sourceId": "seeed-new"
+   }
+  },
+  {
    "id": "sc-grove-gsr-skin-conductance-sensor-8e3e",
    "kind": "component",
    "status": "published",
@@ -22999,6 +24117,160 @@
    "scan": {
     "runId": "r20261212071753",
     "sourceId": "hshop"
+   }
+  },
+  {
+   "id": "sc-grove-starter-kit-v3-d351",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Bộ kit khởi đầu Grove v3",
+   "nameEn": "Grove - Starter Kit v3",
+   "codes": [],
+   "modelRefs": [],
+   "brand": "Seeed Studio",
+   "chip": "",
+   "topics": [
+    "Kit DIY & mã nguồn mở"
+   ],
+   "group": "Kit DIY & mã nguồn mở",
+   "summary": "Bộ module Grove cho người mới học, cắm dây không cần hàn.",
+   "summaryNote": "Tự động thêm từ Seeed Studio: sản phẩm mới. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Bộ module Grove cho người mới học, cắm dây không cần hàn.",
+   "viecDung": "Dùng để học Arduino với nút bấm, cảm biến và đèn.",
+   "duAn": [
+    "Đèn tự bật khi trời tối",
+    "Chuông báo khi có tiếng động",
+    "Nhiệt kế hiện màn hình"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "Bộ kit khởi đầu Grove v3"
+    ],
+    "en": [
+     "Grove - Starter Kit v3"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-26",
+     "evidence": "Bộ quét tìm thấy tại Seeed Studio: sản phẩm mới, lượt r20261226071937"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "maker",
+     "label": "Seeed Studio: sản phẩm mới: Grove - Starter Kit v3",
+     "url": "https://wiki.seeedstudio.com/Grove_Starter_Kit_v3/",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://wiki.seeedstudio.com/Grove_Starter_Kit_v3/",
+     "title": "Grove - Starter Kit v3",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-26"
+    }
+   ],
+   "scan": {
+    "runId": "r20261226071937",
+    "sourceId": "seeed-new"
+   }
+  },
+  {
+   "id": "sc-grove-temp-and-humi-sensor-sht31-66b7",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Cảm biến nhiệt độ, độ ẩm Grove SHT31",
+   "nameEn": "Grove - Temp and Humi Sensor (SHT31)",
+   "codes": [],
+   "modelRefs": [
+    "SHT31"
+   ],
+   "brand": "Seeed Studio",
+   "chip": "",
+   "topics": [
+    "Cảm biến & đo lường"
+   ],
+   "group": "Cảm biến & đo lường",
+   "summary": "Cảm biến nhiệt độ và độ ẩm chip SHT31, giao tiếp I2C, đầu cắm Grove.",
+   "summaryNote": "Tự động thêm từ Seeed Studio: sản phẩm mới. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Cảm biến nhiệt độ và độ ẩm chip SHT31, giao tiếp I2C, đầu cắm Grove.",
+   "viecDung": "Dùng để đo nhiệt độ, độ ẩm không khí chính xác.",
+   "duAn": [
+    "Trạm đo phòng ngủ",
+    "Điều khiển máy phun sương",
+    "Theo dõi tủ chống ẩm"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "Cảm biến nhiệt độ, độ ẩm Grove SHT31"
+    ],
+    "en": [
+     "Grove - Temp and Humi Sensor (SHT31)"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-26",
+     "evidence": "Bộ quét tìm thấy tại Seeed Studio: sản phẩm mới, lượt r20261226071937"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "maker",
+     "label": "Seeed Studio: sản phẩm mới: Grove - Temp and Humi Sensor (SHT31)",
+     "url": "https://wiki.seeedstudio.com/Grove-TempAndHumi_Sensor-SHT31/",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://wiki.seeedstudio.com/Grove-TempAndHumi_Sensor-SHT31/",
+     "title": "Grove - Temp and Humi Sensor (SHT31)",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-26"
+    }
+   ],
+   "scan": {
+    "runId": "r20261226071937",
+    "sourceId": "seeed-new"
    }
   },
   {
@@ -25228,6 +26500,162 @@
    }
   },
   {
+   "id": "sc-ib0505ls-1wr3-52d6",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Module nguồn cách ly 5V IB0505LS-1WR3",
+   "nameEn": "IB0505LS-1WR3",
+   "codes": [
+    "IB0505LS-1WR3"
+   ],
+   "modelRefs": [],
+   "brand": "",
+   "chip": "",
+   "topics": [
+    "Nguồn AC–DC & cách ly"
+   ],
+   "group": "Nguồn AC–DC & cách ly",
+   "summary": "Module nguồn cách ly nhỏ 1W, vào 5V ra 5V.",
+   "summaryNote": "Tự động thêm từ LCSC: tìm theo từ khóa. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Module nguồn cách ly nhỏ 1W, vào 5V ra 5V.",
+   "viecDung": "Dùng để tách nguồn giữa hai phần mạch, giảm nhiễu.",
+   "duAn": [
+    "Cách ly mạch RS485",
+    "Cấp nguồn cho cảm biến công nghiệp",
+    "Tách nguồn mạch đo và mạch công suất"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "Module nguồn cách ly 5V IB0505LS-1WR3"
+    ],
+    "en": [
+     "IB0505LS-1WR3"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-26",
+     "evidence": "Bộ quét tìm thấy tại LCSC: tìm theo từ khóa, lượt r20261226071937"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "LCSC: tìm theo từ khóa: IB0505LS-1WR3",
+     "url": "https://www.lcsc.com/product-detail/C5369607.html",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.lcsc.com/product-detail/C5369607.html",
+     "title": "IB0505LS-1WR3",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-26"
+    }
+   ],
+   "scan": {
+    "runId": "r20261226071937",
+    "sourceId": "lcsc-tu-khoa"
+   }
+  },
+  {
+   "id": "sc-ib0505ls-1wr3l-9adc",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Module nguồn cách ly 5V IB0505LS-1WR3L",
+   "nameEn": "IB0505LS-1WR3L",
+   "codes": [
+    "IB0505LS-1WR3L"
+   ],
+   "modelRefs": [],
+   "brand": "",
+   "chip": "",
+   "topics": [
+    "Nguồn AC–DC & cách ly"
+   ],
+   "group": "Nguồn AC–DC & cách ly",
+   "summary": "Module nguồn cách ly nhỏ 1W, vào 5V ra 5V.",
+   "summaryNote": "Tự động thêm từ LCSC: tìm theo từ khóa. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Module nguồn cách ly nhỏ 1W, vào 5V ra 5V.",
+   "viecDung": "Dùng để tách nguồn giữa hai phần mạch, giảm nhiễu.",
+   "duAn": [
+    "Cách ly mạch RS485",
+    "Cấp nguồn cho cảm biến công nghiệp",
+    "Tách nguồn mạch đo và mạch công suất"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "Module nguồn cách ly 5V IB0505LS-1WR3L"
+    ],
+    "en": [
+     "IB0505LS-1WR3L"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-26",
+     "evidence": "Bộ quét tìm thấy tại LCSC: tìm theo từ khóa, lượt r20261226071937"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "LCSC: tìm theo từ khóa: IB0505LS-1WR3L",
+     "url": "https://www.lcsc.com/product-detail/C18203037.html",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.lcsc.com/product-detail/C18203037.html",
+     "title": "IB0505LS-1WR3L",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-26"
+    }
+   ],
+   "scan": {
+    "runId": "r20261226071937",
+    "sourceId": "lcsc-tu-khoa"
+   }
+  },
+  {
    "id": "sc-ib1212s-2w-00e5",
    "kind": "component",
    "status": "published",
@@ -25304,6 +26732,243 @@
    "scan": {
     "runId": "r20261219071939",
     "sourceId": "lcsc-tu-khoa"
+   }
+  },
+  {
+   "id": "sc-icstation-15w-adjustable-step-up-down-power-module-13452-ff66",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Mạch tăng/hạ áp chỉnh được 15W ICStation",
+   "nameEn": "ICStation 15W Adjustable Step Up/Down Power Module (13452)",
+   "codes": [
+    "ICStation 13452"
+   ],
+   "modelRefs": [],
+   "brand": "ICStation",
+   "chip": "",
+   "topics": [
+    "DC–DC hạ áp/tăng áp"
+   ],
+   "group": "DC–DC hạ áp/tăng áp",
+   "summary": "Mạch tăng/hạ áp có màn hình số, vào 4-13V hoặc 5V qua USB, ra 0,5-30V, tối đa 2A và 15W.",
+   "summaryNote": "Tự động thêm từ Tindie: module cộng đồng. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Mạch tăng/hạ áp có màn hình số, vào 4-13V hoặc 5V qua USB, ra 0,5-30V, tối đa 2A và 15W.",
+   "viecDung": "Dùng làm nguồn chỉnh nhỏ, sạc pin hoặc cấp dòng cố định cho LED.",
+   "duAn": [
+    "Nguồn thử mạch chạy bằng sạc dự phòng",
+    "Bộ sạc pin tự chỉnh",
+    "Nguồn cho đèn LED công suất nhỏ"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "$9.99",
+   "keywords": {
+    "vi": [
+     "Mạch tăng/hạ áp chỉnh được 15W ICStation"
+    ],
+    "en": [
+     "ICStation 15W Adjustable Step Up/Down Power Module (13452)"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-26",
+     "evidence": "Bộ quét tìm thấy tại Tindie: module cộng đồng, lượt r20261226071937"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "Tindie: module cộng đồng: ICStation 15W Adjustable Step Up/Down Power Module (13452)",
+     "url": "https://www.tindie.com/products/ICStation/15w-adjustable-step-updown-power-module-13452/",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.tindie.com/products/ICStation/15w-adjustable-step-updown-power-module-13452/",
+     "title": "ICStation 15W Adjustable Step Up/Down Power Module (13452)",
+     "fields": [
+      "tên",
+      "giá"
+     ],
+     "checkedAt": "2026-12-26"
+    }
+   ],
+   "scan": {
+    "runId": "r20261226071937",
+    "sourceId": "tindie"
+   }
+  },
+  {
+   "id": "sc-ifixit-game-console-toolkit-7b17",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Bộ dụng cụ sửa máy chơi game iFixit",
+   "nameEn": "iFixit Game Console Toolkit",
+   "codes": [
+    "6578"
+   ],
+   "modelRefs": [],
+   "brand": "iFixit",
+   "chip": "",
+   "topics": [
+    "Hàn & sửa chữa điện tử"
+   ],
+   "group": "Hàn & sửa chữa điện tử",
+   "summary": "Bộ dụng cụ để tháo mở máy chơi game.",
+   "summaryNote": "Tự động thêm từ Adafruit: sản phẩm mới. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Bộ dụng cụ để tháo mở máy chơi game.",
+   "viecDung": "Dùng khi tháo vỏ, vệ sinh hoặc thay linh kiện máy chơi game.",
+   "duAn": [
+    "Vệ sinh quạt máy chơi game",
+    "Thay cần analog tay cầm",
+    "Thay pin máy cầm tay"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "$29.95",
+   "keywords": {
+    "vi": [
+     "Bộ dụng cụ sửa máy chơi game iFixit"
+    ],
+    "en": [
+     "iFixit Game Console Toolkit"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-26",
+     "evidence": "Bộ quét tìm thấy tại Adafruit: sản phẩm mới, lượt r20261226071937"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "maker",
+     "label": "Adafruit: sản phẩm mới: iFixit Game Console Toolkit",
+     "url": "https://www.adafruit.com/product/6578",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.adafruit.com/product/6578",
+     "title": "iFixit Game Console Toolkit",
+     "fields": [
+      "tên",
+      "giá"
+     ],
+     "checkedAt": "2026-12-26"
+    }
+   ],
+   "scan": {
+    "runId": "r20261226071937",
+    "sourceId": "adafruit-new"
+   }
+  },
+  {
+   "id": "sc-ifixit-megalodon-16-bit-driver-kit-7a17",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Bộ tua vít 16 đầu iFixit Megalodon",
+   "nameEn": "iFixit Megalodon 16-Bit Driver Kit",
+   "codes": [
+    "6579"
+   ],
+   "modelRefs": [],
+   "brand": "iFixit",
+   "chip": "",
+   "topics": [
+    "Hàn & sửa chữa điện tử"
+   ],
+   "group": "Hàn & sửa chữa điện tử",
+   "summary": "Bộ tua vít kèm 16 đầu vít thay được.",
+   "summaryNote": "Tự động thêm từ Adafruit: sản phẩm mới. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Bộ tua vít kèm 16 đầu vít thay được.",
+   "viecDung": "Dùng để tháo lắp thiết bị, đồ gia dụng và khung máy.",
+   "duAn": [
+    "Lắp khung máy in 3D",
+    "Tháo đồ điện gia dụng",
+    "Lắp tủ điện nhỏ"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "$34.95",
+   "keywords": {
+    "vi": [
+     "Bộ tua vít 16 đầu iFixit Megalodon"
+    ],
+    "en": [
+     "iFixit Megalodon 16-Bit Driver Kit"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-26",
+     "evidence": "Bộ quét tìm thấy tại Adafruit: sản phẩm mới, lượt r20261226071937"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "maker",
+     "label": "Adafruit: sản phẩm mới: iFixit Megalodon 16-Bit Driver Kit",
+     "url": "https://www.adafruit.com/product/6579",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.adafruit.com/product/6579",
+     "title": "iFixit Megalodon 16-Bit Driver Kit",
+     "fields": [
+      "tên",
+      "giá"
+     ],
+     "checkedAt": "2026-12-26"
+    }
+   ],
+   "scan": {
+    "runId": "r20261226071937",
+    "sourceId": "adafruit-new"
    }
   },
   {
@@ -26430,6 +28095,85 @@
    }
   },
   {
+   "id": "sc-jt500-12v-24v-dc-miniature-brush-submersible-pump-600l-h-0920",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Bơm chìm mini JT500 12V/24V 600 lít/giờ",
+   "nameEn": "JT500 12V 24V DC Miniature Brush Submersible Pump 600L/H",
+   "codes": [],
+   "modelRefs": [
+    "JT500",
+    "Pump 600L"
+   ],
+   "brand": "",
+   "chip": "",
+   "topics": [
+    "Điều khiển động cơ"
+   ],
+   "group": "Điều khiển động cơ",
+   "summary": "Bơm chìm nhỏ động cơ chổi than, điện 12V hoặc 24V một chiều, lưu lượng ghi trên trang 600 lít/giờ.",
+   "summaryNote": "Tự động thêm từ AliExpress: tìm theo từ khóa. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Bơm chìm nhỏ động cơ chổi than, điện 12V hoặc 24V một chiều, lưu lượng ghi trên trang 600 lít/giờ.",
+   "viecDung": "Dùng để bơm nước tuần hoàn hoặc tưới nhỏ.",
+   "duAn": [
+    "Tưới cây tự động",
+    "Tuần hoàn nước làm mát",
+    "Thác nước tiểu cảnh"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "Bơm chìm mini JT500 12V/24V 600 lít/giờ"
+    ],
+    "en": [
+     "JT500 12V 24V DC Miniature Brush Submersible Pump 600L/H"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-26",
+     "evidence": "Bộ quét tìm thấy tại AliExpress: tìm theo từ khóa, lượt r20261226071937"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "AliExpress: tìm theo từ khóa: JT500 12V 24V DC Miniature Brush Submersible Pump 600L/H",
+     "url": "https://www.aliexpress.com/item/3256805440180083.html",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.aliexpress.com/item/3256805440180083.html",
+     "title": "JT500 12V 24V DC Miniature Brush Submersible Pump 600L/H",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-26"
+    }
+   ],
+   "scan": {
+    "runId": "r20261226071937",
+    "sourceId": "aliexpress-tu-khoa"
+   }
+  },
+  {
    "id": "sc-keo-bao-ve-mach-kbv-705-38b2",
    "kind": "component",
    "status": "published",
@@ -26508,6 +28252,85 @@
    "scan": {
     "runId": "r20261212071753",
     "sourceId": "dientutuonglai"
+   }
+  },
+  {
+   "id": "sc-keo-tan-nhiet-stars-922-593c",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Keo tản nhiệt STARS-922",
+   "nameEn": "Keo tản nhiệt STARS-922",
+   "codes": [],
+   "modelRefs": [
+    "STARS-922"
+   ],
+   "brand": "STARS",
+   "chip": "",
+   "topics": [
+    "Nhiệt & gia nhiệt"
+   ],
+   "group": "Nhiệt & gia nhiệt",
+   "summary": "Keo dẫn nhiệt giúp truyền nhiệt từ linh kiện sang miếng tản nhiệt.",
+   "summaryNote": "Tự động thêm từ Icdayroi. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Keo dẫn nhiệt giúp truyền nhiệt từ linh kiện sang miếng tản nhiệt.",
+   "viecDung": "Dùng để gắn tản nhiệt vào IC, LED công suất.",
+   "duAn": [
+    "Gắn tản nhiệt cho driver động cơ",
+    "Lắp đèn LED công suất",
+    "Gắn tản nhiệt Raspberry Pi"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "12.000₫",
+   "keywords": {
+    "vi": [
+     "Keo tản nhiệt STARS-922"
+    ],
+    "en": [
+     "Keo tản nhiệt STARS-922"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-26",
+     "evidence": "Bộ quét tìm thấy tại Icdayroi, lượt r20261226071937"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "Icdayroi: Keo tản nhiệt STARS-922",
+     "url": "https://icdayroi.com/keo-tan-nhiet-stars-922",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://icdayroi.com/keo-tan-nhiet-stars-922",
+     "title": "Keo tản nhiệt STARS-922",
+     "fields": [
+      "tên",
+      "giá"
+     ],
+     "checkedAt": "2026-12-26"
+    }
+   ],
+   "scan": {
+    "runId": "r20261226071937",
+    "sourceId": "icdayroi"
    }
   },
   {
@@ -27871,6 +29694,89 @@
    ],
    "scan": {
     "runId": "r20261223071936",
+    "sourceId": "cnx-software"
+   }
+  },
+  {
+   "id": "sc-lilygo-t-deck-max-esp32-s3-lora-4g-7eb9",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Máy cầm tay LILYGO T-Deck Max",
+   "nameEn": "LILYGO T-Deck Max (ESP32-S3, LoRa, 4G)",
+   "codes": [],
+   "modelRefs": [
+    "ESP32-S3"
+   ],
+   "brand": "LILYGO",
+   "chip": "",
+   "topics": [
+    "RF, LoRa, Zigbee & anten"
+   ],
+   "group": "RF, LoRa, Zigbee & anten",
+   "summary": "Máy cầm tay chip ESP32-S3 có bàn phím, màn e-paper cảm ứng 3.1 inch, LoRa SX1262, GPS, modem 4G LTE Cat 1 và pin 1.400mAh.",
+   "summaryNote": "Tự động thêm từ CNX Software (RSS). Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Máy cầm tay chip ESP32-S3 có bàn phím, màn e-paper cảm ứng 3.1 inch, LoRa SX1262, GPS, modem 4G LTE Cat 1 và pin 1.400mAh.",
+   "viecDung": "Dùng để nhắn tin tầm xa qua LoRa và làm thiết bị cầm tay tự lập trình. Modem 4G thiết kế cho châu Âu, Trung Đông và châu Phi.",
+   "duAn": [
+    "Máy nhắn tin LoRa đi rừng",
+    "Máy ghi hành trình GPS",
+    "Thiết bị xem dữ liệu cảm biến từ xa"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "$109.87",
+   "keywords": {
+    "vi": [
+     "Máy cầm tay LILYGO T-Deck Max"
+    ],
+    "en": [
+     "LILYGO T-Deck Max (ESP32-S3, LoRa, 4G)"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-26",
+     "evidence": "Bộ quét tìm thấy tại CNX Software (RSS), lượt r20261226071937"
+    },
+    "announcedAt": {
+     "date": "2026-12-23",
+     "sourceUrl": "https://www.cnx-software.com/2026/12/23/lilygo-t-deck-max-a-blackberry-like-handheld-with-esp32-s3-lora-e-paper-touchscreen-and-4g-lte-support/",
+     "sourceLabel": "CNX Software (RSS)"
+    }
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "project",
+     "label": "CNX Software (RSS): LILYGO T-Deck Max (ESP32-S3, LoRa, 4G)",
+     "url": "https://www.cnx-software.com/2026/12/23/lilygo-t-deck-max-a-blackberry-like-handheld-with-esp32-s3-lora-e-paper-touchscreen-and-4g-lte-support/",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.cnx-software.com/2026/12/23/lilygo-t-deck-max-a-blackberry-like-handheld-with-esp32-s3-lora-e-paper-touchscreen-and-4g-lte-support/",
+     "title": "LILYGO T-Deck Max (ESP32-S3, LoRa, 4G)",
+     "fields": [
+      "tên",
+      "giá"
+     ],
+     "checkedAt": "2026-12-26"
+    }
+   ],
+   "scan": {
+    "runId": "r20261226071937",
     "sourceId": "cnx-software"
    }
   },
@@ -31697,6 +33603,84 @@
    }
   },
   {
+   "id": "sc-micropetal-uno-py32f071-4e74",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Bo MicroPetal Uno thay thế Arduino Uno",
+   "nameEn": "MicroPetal Uno (PY32F071)",
+   "codes": [],
+   "modelRefs": [
+    "PY32F071"
+   ],
+   "brand": "Anders Nielsen",
+   "chip": "",
+   "topics": [
+    "Vi điều khiển & board"
+   ],
+   "group": "Vi điều khiển & board",
+   "summary": "Bo thay thẳng Arduino Uno, dùng chip Arm Cortex-M0+ PY32F071C1BU6, chạy 5V, nạp chương trình qua USB-C không cần chip chuyển USB. Phần cứng và phần mềm mã nguồn mở.",
+   "summaryNote": "Tự động thêm từ Hackster.io News. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Bo thay thẳng Arduino Uno, dùng chip Arm Cortex-M0+ PY32F071C1BU6, chạy 5V, nạp chương trình qua USB-C không cần chip chuyển USB. Phần cứng và phần mềm mã nguồn mở.",
+   "viecDung": "Dùng thay Arduino Uno khi cần nhanh hơn mà vẫn cắm được shield 5V.",
+   "duAn": [
+    "Điều khiển relay bằng shield Uno",
+    "Máy đo nhiệt độ hiện LCD",
+    "Xe robot dùng shield động cơ"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "Bo MicroPetal Uno thay thế Arduino Uno"
+    ],
+    "en": [
+     "MicroPetal Uno (PY32F071)"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-26",
+     "evidence": "Bộ quét tìm thấy tại Hackster.io News, lượt r20261226071937"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "project",
+     "label": "Hackster.io News: MicroPetal Uno (PY32F071)",
+     "url": "https://www.hackster.io/news/building-a-better-uno-152c1a7b3a7a",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.hackster.io/news/building-a-better-uno-152c1a7b3a7a",
+     "title": "MicroPetal Uno (PY32F071)",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-26"
+    }
+   ],
+   "scan": {
+    "runId": "r20261226071937",
+    "sourceId": "hackster-news"
+   }
+  },
+  {
    "id": "sc-mini-pupper-4-robot-dog-12-dof-9977",
    "kind": "component",
    "status": "published",
@@ -31857,6 +33841,85 @@
    "scan": {
     "runId": "r20261212071753",
     "sourceId": "icdayroi"
+   }
+  },
+  {
+   "id": "sc-module-4-so-led-7-doan-0-36inch-74hc595-do-4a03",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Module 4 số LED 7 đoạn 0.36 inch 74HC595 màu đỏ",
+   "nameEn": "Module 4 Số LED 7 Đoạn 0.36inch 74HC595 Đỏ",
+   "codes": [],
+   "modelRefs": [
+    "Module 4 S",
+    "LED 7"
+   ],
+   "brand": "",
+   "chip": "",
+   "topics": [
+    "OLED, TFT, E-Ink & HMI"
+   ],
+   "group": "OLED, TFT, E-Ink & HMI",
+   "summary": "Module hiện 4 chữ số LED đỏ 0,36 inch, điều khiển qua IC 74HC595, nguồn 5V, cỡ 51x14mm.",
+   "summaryNote": "Tự động thêm từ ThegioiIC. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Module hiện 4 chữ số LED đỏ 0,36 inch, điều khiển qua IC 74HC595, nguồn 5V, cỡ 51x14mm.",
+   "viecDung": "Dùng để hiện số đo, giờ hoặc bộ đếm mà tốn ít chân điều khiển.",
+   "duAn": [
+    "Đồng hồ điện tử",
+    "Bộ đếm sản phẩm",
+    "Nhiệt kế hiện số"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "Module 4 số LED 7 đoạn 0.36 inch 74HC595 màu đỏ"
+    ],
+    "en": [
+     "Module 4 Số LED 7 Đoạn 0.36inch 74HC595 Đỏ"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-26",
+     "evidence": "Bộ quét tìm thấy tại ThegioiIC, lượt r20261226071937"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "ThegioiIC: Module 4 Số LED 7 Đoạn 0.36inch 74HC595 Đỏ",
+     "url": "https://www.thegioiic.com/products/module-4-so-led-7-doan-0-36inch-74hc595",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.thegioiic.com/products/module-4-so-led-7-doan-0-36inch-74hc595",
+     "title": "Module 4 Số LED 7 Đoạn 0.36inch 74HC595 Đỏ",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-26"
+    }
+   ],
+   "scan": {
+    "runId": "r20261226071937",
+    "sourceId": "thegioiic"
    }
   },
   {
@@ -34848,6 +36911,84 @@
    }
   },
   {
+   "id": "sc-omzlo-bme280-i2c-qwiic-atmospheric-sensor-breakout-1e7d",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Module BME280 I2C/Qwiic của Omzlo",
+   "nameEn": "Omzlo BME280 I2C/Qwiic atmospheric sensor breakout",
+   "codes": [],
+   "modelRefs": [
+    "BME280"
+   ],
+   "brand": "Omzlo",
+   "chip": "",
+   "topics": [
+    "Cảm biến & đo lường"
+   ],
+   "group": "Cảm biến & đo lường",
+   "summary": "Cảm biến BME280 đo nhiệt độ, độ ẩm và áp suất không khí, đầu cắm Qwiic.",
+   "summaryNote": "Tự động thêm từ Tindie: module cộng đồng. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Cảm biến BME280 đo nhiệt độ, độ ẩm và áp suất không khí, đầu cắm Qwiic.",
+   "viecDung": "Dùng để đo thời tiết, khí hậu trong phòng.",
+   "duAn": [
+    "Trạm thời tiết mini",
+    "Máy đo độ cao",
+    "Theo dõi nhà kính"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "Module BME280 I2C/Qwiic của Omzlo"
+    ],
+    "en": [
+     "Omzlo BME280 I2C/Qwiic atmospheric sensor breakout"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-26",
+     "evidence": "Bộ quét tìm thấy tại Tindie: module cộng đồng, lượt r20261226071937"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "Tindie: module cộng đồng: Omzlo BME280 I2C/Qwiic atmospheric sensor breakout",
+     "url": "https://www.tindie.com/products/omzlo/bme280-i2cqwiic-atmospheric-sensor-breakout/",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.tindie.com/products/omzlo/bme280-i2cqwiic-atmospheric-sensor-breakout/",
+     "title": "Omzlo BME280 I2C/Qwiic atmospheric sensor breakout",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-26"
+    }
+   ],
+   "scan": {
+    "runId": "r20261226071937",
+    "sourceId": "tindie"
+   }
+  },
+  {
    "id": "sc-opendisplay-4-26-mono-7-3-color-epaper-kits-65d9",
    "kind": "component",
    "status": "published",
@@ -37393,6 +39534,84 @@
    ],
    "scan": {
     "runId": "r20261219071939",
+    "sourceId": "lcsc-tu-khoa"
+   }
+  },
+  {
+   "id": "sc-ra-08-93f6",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Module LoRa Ra-08",
+   "nameEn": "Ra-08",
+   "codes": [
+    "Ra-08"
+   ],
+   "modelRefs": [],
+   "brand": "Ai-Thinker",
+   "chip": "",
+   "topics": [
+    "RF, LoRa, Zigbee & anten"
+   ],
+   "group": "RF, LoRa, Zigbee & anten",
+   "summary": "Module LoRa của Ai-Thinker có sẵn vi điều khiển bên trong.",
+   "summaryNote": "Tự động thêm từ LCSC: tìm theo từ khóa. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Module LoRa của Ai-Thinker có sẵn vi điều khiển bên trong.",
+   "viecDung": "Dùng để gửi dữ liệu ít nhưng xa, tốn ít điện.",
+   "duAn": [
+    "Đo mực nước ao từ xa",
+    "Báo cổng mở cách xa nhà",
+    "Mạng cảm biến nông trại"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "Module LoRa Ra-08"
+    ],
+    "en": [
+     "Ra-08"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-26",
+     "evidence": "Bộ quét tìm thấy tại LCSC: tìm theo từ khóa, lượt r20261226071937"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "LCSC: tìm theo từ khóa: Ra-08",
+     "url": "https://www.lcsc.com/product-detail/lora-modules_ai-thinker-ra-08_C2991931.html",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.lcsc.com/product-detail/lora-modules_ai-thinker-ra-08_C2991931.html",
+     "title": "Ra-08",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-26"
+    }
+   ],
+   "scan": {
+    "runId": "r20261226071937",
     "sourceId": "lcsc-tu-khoa"
    }
   },
@@ -40342,6 +42561,89 @@
    }
   },
   {
+   "id": "sc-seeed-studio-xiao-ch32x035-risc-v-development-board-8de9",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Bo Seeed XIAO CH32X035 chip RISC-V",
+   "nameEn": "Seeed Studio XIAO CH32X035 RISC-V development board",
+   "codes": [],
+   "modelRefs": [
+    "CH32X035"
+   ],
+   "brand": "Seeed Studio",
+   "chip": "",
+   "topics": [
+    "Vi điều khiển & board"
+   ],
+   "group": "Vi điều khiển & board",
+   "summary": "Bo cỡ nhỏ XIAO chip RISC-V CH32X035 48MHz, 20KB RAM, 62KB flash, cổng USB-C, 18 chân vào ra. Không có Wi-Fi hay Bluetooth. Đang nhận đặt trước.",
+   "summaryNote": "Tự động thêm từ Seeed Studio: sản phẩm mới. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Bo cỡ nhỏ XIAO chip RISC-V CH32X035 48MHz, 20KB RAM, 62KB flash, cổng USB-C, 18 chân vào ra. Không có Wi-Fi hay Bluetooth. Đang nhận đặt trước.",
+   "viecDung": "Dùng cho mạch nhỏ, rẻ, cần USB; lập trình bằng Arduino IDE hoặc PlatformIO.",
+   "duAn": [
+    "Bàn phím macro USB",
+    "Bộ điều khiển LED RGB",
+    "Mạch đọc cảm biến giá rẻ"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "$1",
+   "keywords": {
+    "vi": [
+     "Bo Seeed XIAO CH32X035 chip RISC-V"
+    ],
+    "en": [
+     "Seeed Studio XIAO CH32X035 RISC-V development board"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-26",
+     "evidence": "Bộ quét tìm thấy tại Seeed Studio: sản phẩm mới, lượt r20261226071937"
+    },
+    "announcedAt": {
+     "date": "2026-12-23",
+     "sourceUrl": "https://www.seeedstudio.com/blog/2026/12/23/meet-the-seeed-studio-xiao-ch32x035-a-risc-v-development-board-for-just-1/",
+     "sourceLabel": "Seeed Studio: sản phẩm mới"
+    }
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "maker",
+     "label": "Seeed Studio: sản phẩm mới: Seeed Studio XIAO CH32X035 RISC-V development board",
+     "url": "https://www.seeedstudio.com/blog/2026/12/23/meet-the-seeed-studio-xiao-ch32x035-a-risc-v-development-board-for-just-1/",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.seeedstudio.com/blog/2026/12/23/meet-the-seeed-studio-xiao-ch32x035-a-risc-v-development-board-for-just-1/",
+     "title": "Seeed Studio XIAO CH32X035 RISC-V development board",
+     "fields": [
+      "tên",
+      "giá"
+     ],
+     "checkedAt": "2026-12-26"
+    }
+   ],
+   "scan": {
+    "runId": "r20261226071937",
+    "sourceId": "seeed-new"
+   }
+  },
+  {
    "id": "sc-seeed-studio-xiao-esp32-s3-plus-113d",
    "kind": "component",
    "status": "published",
@@ -41606,6 +43908,84 @@
    "scan": {
     "runId": "r20261212071753",
     "sourceId": "tindie"
+   }
+  },
+  {
+   "id": "sc-smi240-cf0c",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Cảm biến quán tính 6 trục SMI240",
+   "nameEn": "SMI240",
+   "codes": [
+    "SMI240"
+   ],
+   "modelRefs": [],
+   "brand": "Bosch Sensortec",
+   "chip": "",
+   "topics": [
+    "Cảm biến & đo lường"
+   ],
+   "group": "Cảm biến & đo lường",
+   "summary": "Cảm biến gia tốc và con quay 6 trục, dòng dùng cho ô tô.",
+   "summaryNote": "Tự động thêm từ LCSC: tìm theo từ khóa. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Cảm biến gia tốc và con quay 6 trục, dòng dùng cho ô tô.",
+   "viecDung": "Dùng để đo rung, nghiêng và xoay của xe, máy.",
+   "duAn": [
+    "Đo góc nghiêng xe",
+    "Ghi dữ liệu dao động",
+    "Ổn định khung robot"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "Cảm biến quán tính 6 trục SMI240"
+    ],
+    "en": [
+     "SMI240"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-26",
+     "evidence": "Bộ quét tìm thấy tại LCSC: tìm theo từ khóa, lượt r20261226071937"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "LCSC: tìm theo từ khóa: SMI240",
+     "url": "https://www.lcsc.com/product-detail/C39389631.html",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.lcsc.com/product-detail/C39389631.html",
+     "title": "SMI240",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-26"
+    }
+   ],
+   "scan": {
+    "runId": "r20261226071937",
+    "sourceId": "lcsc-tu-khoa"
    }
   },
   {
@@ -43331,6 +45711,168 @@
    }
   },
   {
+   "id": "sc-square-mipi-dsi-30-pin-tft-display-4-480x480-no-touchscreen-7913",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Màn hình vuông MIPI DSI 4 inch 480x480 không cảm ứng",
+   "nameEn": "Square MIPI DSI 30-pin TFT Display - 4\" 480x480 No Touchscreen",
+   "codes": [
+    "6556"
+   ],
+   "modelRefs": [
+    "DSI 30-pin"
+   ],
+   "brand": "",
+   "chip": "",
+   "topics": [
+    "OLED, TFT, E-Ink & HMI"
+   ],
+   "group": "OLED, TFT, E-Ink & HMI",
+   "summary": "Màn hình màu vuông 4 inch, 480x480 điểm ảnh, không cảm ứng, nối cổng MIPI DSI 30 chân.",
+   "summaryNote": "Tự động thêm từ Adafruit: sản phẩm mới. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Màn hình màu vuông 4 inch, 480x480 điểm ảnh, không cảm ứng, nối cổng MIPI DSI 30 chân.",
+   "viecDung": "Dùng để hiển thị hình và số liệu khi không cần chạm.",
+   "duAn": [
+    "Khung ảnh số nhỏ",
+    "Màn hình thông số máy tính",
+    "Đồng hồ để bàn"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "$16.50",
+   "keywords": {
+    "vi": [
+     "Màn hình vuông MIPI DSI 4 inch 480x480 không cảm ứng"
+    ],
+    "en": [
+     "Square MIPI DSI 30-pin TFT Display - 4\" 480x480 No Touchscreen"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-26",
+     "evidence": "Bộ quét tìm thấy tại Adafruit: sản phẩm mới, lượt r20261226071937"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "maker",
+     "label": "Adafruit: sản phẩm mới: Square MIPI DSI 30-pin TFT Display - 4\" 480x480 No Touchscreen",
+     "url": "https://www.adafruit.com/product/6556",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.adafruit.com/product/6556",
+     "title": "Square MIPI DSI 30-pin TFT Display - 4\" 480x480 No Touchscreen",
+     "fields": [
+      "tên",
+      "giá"
+     ],
+     "checkedAt": "2026-12-26"
+    }
+   ],
+   "scan": {
+    "runId": "r20261226071937",
+    "sourceId": "adafruit-new"
+   }
+  },
+  {
+   "id": "sc-square-mipi-dsi-30-pin-tft-display-4-480x480-with-touchscree-7f13",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Màn hình vuông MIPI DSI 4 inch 480x480 có cảm ứng",
+   "nameEn": "Square MIPI DSI 30-pin TFT Display - 4\" 480x480 with Touchscreen",
+   "codes": [
+    "6558"
+   ],
+   "modelRefs": [
+    "DSI 30-pin"
+   ],
+   "brand": "",
+   "chip": "",
+   "topics": [
+    "OLED, TFT, E-Ink & HMI"
+   ],
+   "group": "OLED, TFT, E-Ink & HMI",
+   "summary": "Màn hình màu vuông 4 inch, 480x480 điểm ảnh, có cảm ứng, nối cổng MIPI DSI 30 chân.",
+   "summaryNote": "Tự động thêm từ Adafruit: sản phẩm mới. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Màn hình màu vuông 4 inch, 480x480 điểm ảnh, có cảm ứng, nối cổng MIPI DSI 30 chân.",
+   "viecDung": "Dùng làm màn hình điều khiển cho bo có cổng MIPI DSI phù hợp, như dòng ESP32-P4.",
+   "duAn": [
+    "Bảng điều khiển gắn tường",
+    "Đồng hồ thời tiết",
+    "Màn hình máy nghe nhạc"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "$29.95",
+   "keywords": {
+    "vi": [
+     "Màn hình vuông MIPI DSI 4 inch 480x480 có cảm ứng"
+    ],
+    "en": [
+     "Square MIPI DSI 30-pin TFT Display - 4\" 480x480 with Touchscreen"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-26",
+     "evidence": "Bộ quét tìm thấy tại Adafruit: sản phẩm mới, lượt r20261226071937"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "maker",
+     "label": "Adafruit: sản phẩm mới: Square MIPI DSI 30-pin TFT Display - 4\" 480x480 with Touchscreen",
+     "url": "https://www.adafruit.com/product/6558",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.adafruit.com/product/6558",
+     "title": "Square MIPI DSI 30-pin TFT Display - 4\" 480x480 with Touchscreen",
+     "fields": [
+      "tên",
+      "giá"
+     ],
+     "checkedAt": "2026-12-26"
+    }
+   ],
+   "scan": {
+    "runId": "r20261226071937",
+    "sourceId": "adafruit-new"
+   }
+  },
+  {
    "id": "sc-ss6285l-so-tp-7610",
    "kind": "component",
    "status": "published",
@@ -43734,6 +46276,84 @@
    }
   },
   {
+   "id": "sc-stm32g431cbt6-ec16",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Vi điều khiển STM32G431CBT6",
+   "nameEn": "STM32G431CBT6",
+   "codes": [
+    "STM32G431CBT6"
+   ],
+   "modelRefs": [],
+   "brand": "STMicroelectronics",
+   "chip": "",
+   "topics": [
+    "Vi điều khiển & board"
+   ],
+   "group": "Vi điều khiển & board",
+   "summary": "Vi điều khiển Cortex-M4 có sẵn mạch analog, hợp điều khiển động cơ, vỏ LQFP48.",
+   "summaryNote": "Tự động thêm từ LCSC: tìm theo từ khóa. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Vi điều khiển Cortex-M4 có sẵn mạch analog, hợp điều khiển động cơ, vỏ LQFP48.",
+   "viecDung": "Dùng cho điều khiển động cơ không chổi than và nguồn số.",
+   "duAn": [
+    "Driver BLDC điều khiển FOC",
+    "Bộ nguồn số",
+    "Bộ chuyển USB sang CAN FD"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "Vi điều khiển STM32G431CBT6"
+    ],
+    "en": [
+     "STM32G431CBT6"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-26",
+     "evidence": "Bộ quét tìm thấy tại LCSC: tìm theo từ khóa, lượt r20261226071937"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "LCSC: tìm theo từ khóa: STM32G431CBT6",
+     "url": "https://www.lcsc.com/product-detail/C529355.html",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.lcsc.com/product-detail/C529355.html",
+     "title": "STM32G431CBT6",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-26"
+    }
+   ],
+   "scan": {
+    "runId": "r20261226071937",
+    "sourceId": "lcsc-tu-khoa"
+   }
+  },
+  {
    "id": "sc-stm32g5-microcontroller-series-8c77",
    "kind": "component",
    "status": "published",
@@ -43816,6 +46436,84 @@
    }
   },
   {
+   "id": "sc-stm32h750vbt6-cddc",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Vi điều khiển STM32H750VBT6",
+   "nameEn": "STM32H750VBT6",
+   "codes": [
+    "STM32H750VBT6"
+   ],
+   "modelRefs": [],
+   "brand": "STMicroelectronics",
+   "chip": "",
+   "topics": [
+    "Vi điều khiển & board"
+   ],
+   "group": "Vi điều khiển & board",
+   "summary": "Vi điều khiển Cortex-M7 tốc độ cao, vỏ LQFP100.",
+   "summaryNote": "Tự động thêm từ LCSC: tìm theo từ khóa. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Vi điều khiển Cortex-M7 tốc độ cao, vỏ LQFP100.",
+   "viecDung": "Dùng cho mạch cần tính nhanh như màn hình, âm thanh.",
+   "duAn": [
+    "Bộ xử lý hiệu ứng âm thanh",
+    "Máy hiện sóng mini",
+    "Màn hình giao diện cảm ứng"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "Vi điều khiển STM32H750VBT6"
+    ],
+    "en": [
+     "STM32H750VBT6"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-26",
+     "evidence": "Bộ quét tìm thấy tại LCSC: tìm theo từ khóa, lượt r20261226071937"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "LCSC: tìm theo từ khóa: STM32H750VBT6",
+     "url": "https://www.lcsc.com/product-detail/C404010.html",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.lcsc.com/product-detail/C404010.html",
+     "title": "STM32H750VBT6",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-26"
+    }
+   ],
+   "scan": {
+    "runId": "r20261226071937",
+    "sourceId": "lcsc-tu-khoa"
+   }
+  },
+  {
    "id": "sc-stm32h753zit6-9d16",
    "kind": "component",
    "status": "published",
@@ -43892,6 +46590,85 @@
    "scan": {
     "runId": "r20261223071936",
     "sourceId": "lcsc-tu-khoa"
+   }
+  },
+  {
+   "id": "sc-supermini-dev-board-for-esp32-s3-esp32-s3fh4r2-d7ac",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Bo ESP32-S3 Supermini",
+   "nameEn": "Supermini Dev Board for ESP32-S3 (ESP32-S3FH4R2)",
+   "codes": [],
+   "modelRefs": [
+    "ESP32-S3",
+    "ESP32-S3FH4R2"
+   ],
+   "brand": "",
+   "chip": "",
+   "topics": [
+    "Vi điều khiển & board"
+   ],
+   "group": "Vi điều khiển & board",
+   "summary": "Bo ESP32-S3 cỡ rất nhỏ, có Wi-Fi và Bluetooth 5.0, lập trình bằng Arduino hoặc MicroPython.",
+   "summaryNote": "Tự động thêm từ AliExpress: tìm theo từ khóa. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Bo ESP32-S3 cỡ rất nhỏ, có Wi-Fi và Bluetooth 5.0, lập trình bằng Arduino hoặc MicroPython.",
+   "viecDung": "Dùng cho thiết bị không dây cần mạch nhỏ gọn.",
+   "duAn": [
+    "Công tắc Wi-Fi nhỏ",
+    "Cảm biến đeo người",
+    "Điều khiển từ xa Bluetooth"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "Bo ESP32-S3 Supermini"
+    ],
+    "en": [
+     "Supermini Dev Board for ESP32-S3 (ESP32-S3FH4R2)"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-26",
+     "evidence": "Bộ quét tìm thấy tại AliExpress: tìm theo từ khóa, lượt r20261226071937"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "AliExpress: tìm theo từ khóa: Supermini Dev Board for ESP32-S3 (ESP32-S3FH4R2)",
+     "url": "https://www.aliexpress.com/item/1005008347081787.html",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.aliexpress.com/item/1005008347081787.html",
+     "title": "Supermini Dev Board for ESP32-S3 (ESP32-S3FH4R2)",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-26"
+    }
+   ],
+   "scan": {
+    "runId": "r20261226071937",
+    "sourceId": "aliexpress-tu-khoa"
    }
   },
   {
@@ -44769,6 +47546,84 @@
    }
   },
   {
+   "id": "sc-the-fdc1004-capacitive-sensing-breakout-board-9db2",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Module cảm biến điện dung FDC1004",
+   "nameEn": "The FDC1004 Capacitive Sensing Breakout Board",
+   "codes": [],
+   "modelRefs": [
+    "FDC1004"
+   ],
+   "brand": "Kage Techworks",
+   "chip": "",
+   "topics": [
+    "Cảm biến & đo lường"
+   ],
+   "group": "Cảm biến & đo lường",
+   "summary": "Mạch đo điện dung chip FDC1004, giao tiếp I2C.",
+   "summaryNote": "Tự động thêm từ Tindie: module cộng đồng. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Mạch đo điện dung chip FDC1004, giao tiếp I2C.",
+   "viecDung": "Dùng để đo mức nước không chạm hoặc phát hiện vật tới gần.",
+   "duAn": [
+    "Đo mức nước qua thành bình nhựa",
+    "Nút chạm ẩn sau tấm nhựa",
+    "Cảm biến tay lại gần"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "Module cảm biến điện dung FDC1004"
+    ],
+    "en": [
+     "The FDC1004 Capacitive Sensing Breakout Board"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-26",
+     "evidence": "Bộ quét tìm thấy tại Tindie: module cộng đồng, lượt r20261226071937"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "Tindie: module cộng đồng: The FDC1004 Capacitive Sensing Breakout Board",
+     "url": "https://www.tindie.com/products/kagetechworks/the-fdc1004-capacitive-sensing-breakout-board/",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.tindie.com/products/kagetechworks/the-fdc1004-capacitive-sensing-breakout-board/",
+     "title": "The FDC1004 Capacitive Sensing Breakout Board",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-26"
+    }
+   ],
+   "scan": {
+    "runId": "r20261226071937",
+    "sourceId": "tindie"
+   }
+  },
+  {
    "id": "sc-thermal-imaging-usb-camera-module-90da",
    "kind": "component",
    "status": "published",
@@ -45003,6 +47858,85 @@
    "scan": {
     "runId": "r20261223071936",
     "sourceId": "hshop"
+   }
+  },
+  {
+   "id": "sc-thiec-han-mechanic-6337-0-3mm-55g-8d40",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Thiếc hàn MECHANIC 6337 0.3MM 55G",
+   "nameEn": "Thiếc hàn MECHANIC 6337 0.3MM 55G",
+   "codes": [],
+   "modelRefs": [
+    "MECHANIC 6337"
+   ],
+   "brand": "MECHANIC",
+   "chip": "",
+   "topics": [
+    "Hàn & sửa chữa điện tử"
+   ],
+   "group": "Hàn & sửa chữa điện tử",
+   "summary": "Dây thiếc hàn có chì tỉ lệ 63/37, đường kính 0,3mm, cuộn 55g.",
+   "summaryNote": "Tự động thêm từ Icdayroi. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Dây thiếc hàn có chì tỉ lệ 63/37, đường kính 0,3mm, cuộn 55g.",
+   "viecDung": "Dùng để hàn linh kiện nhỏ và linh kiện dán.",
+   "duAn": [
+    "Hàn IC chân dày",
+    "Sửa mạch điện thoại",
+    "Lắp mạch linh kiện dán"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "98.000₫",
+   "keywords": {
+    "vi": [
+     "Thiếc hàn MECHANIC 6337 0.3MM 55G"
+    ],
+    "en": [
+     "Thiếc hàn MECHANIC 6337 0.3MM 55G"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-26",
+     "evidence": "Bộ quét tìm thấy tại Icdayroi, lượt r20261226071937"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "Icdayroi: Thiếc hàn MECHANIC 6337 0.3MM 55G",
+     "url": "https://icdayroi.com/thiec-han-mechanic-6337-0-3mm-55g",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://icdayroi.com/thiec-han-mechanic-6337-0-3mm-55g",
+     "title": "Thiếc hàn MECHANIC 6337 0.3MM 55G",
+     "fields": [
+      "tên",
+      "giá"
+     ],
+     "checkedAt": "2026-12-26"
+    }
+   ],
+   "scan": {
+    "runId": "r20261226071937",
+    "sourceId": "icdayroi"
    }
   },
   {
@@ -46827,6 +49761,90 @@
    }
   },
   {
+   "id": "sc-unexpectedmaker-feathers31-d-esp32-s31-board-d759",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Bo FeatherS31[D] chip ESP32-S31",
+   "nameEn": "UnexpectedMaker FeatherS31[D] ESP32-S31 board",
+   "codes": [],
+   "modelRefs": [
+    "FeatherS31",
+    "ESP32-S31"
+   ],
+   "brand": "UnexpectedMaker",
+   "chip": "",
+   "topics": [
+    "Vi điều khiển & board"
+   ],
+   "group": "Vi điều khiển & board",
+   "summary": "Bo cỡ Feather chip ESP32-S31 có Wi-Fi 6, Bluetooth 5.4, Zigbee/Thread, 16MB PSRAM, 16MB flash, mạch sạc pin LiPo và đo dung lượng pin.",
+   "summaryNote": "Tự động thêm từ CNX Software (RSS). Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Bo cỡ Feather chip ESP32-S31 có Wi-Fi 6, Bluetooth 5.4, Zigbee/Thread, 16MB PSRAM, 16MB flash, mạch sạc pin LiPo và đo dung lượng pin.",
+   "viecDung": "Dùng làm mạch chính cho thiết bị không dây chạy pin, cắm được cảm biến STEMMA QT không cần hàn.",
+   "duAn": [
+    "Trạm cảm biến Wi-Fi chạy pin",
+    "Nút điều khiển Matter",
+    "Thiết bị âm thanh Bluetooth"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "$27",
+   "keywords": {
+    "vi": [
+     "Bo FeatherS31[D] chip ESP32-S31"
+    ],
+    "en": [
+     "UnexpectedMaker FeatherS31[D] ESP32-S31 board"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-26",
+     "evidence": "Bộ quét tìm thấy tại CNX Software (RSS), lượt r20261226071937"
+    },
+    "announcedAt": {
+     "date": "2026-12-23",
+     "sourceUrl": "https://www.cnx-software.com/2026/12/23/feathers31d-an-esp32-s31-board-in-adafruit-feather-form-factor/",
+     "sourceLabel": "CNX Software (RSS)"
+    }
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "project",
+     "label": "CNX Software (RSS): UnexpectedMaker FeatherS31[D] ESP32-S31 board",
+     "url": "https://www.cnx-software.com/2026/12/23/feathers31d-an-esp32-s31-board-in-adafruit-feather-form-factor/",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.cnx-software.com/2026/12/23/feathers31d-an-esp32-s31-board-in-adafruit-feather-form-factor/",
+     "title": "UnexpectedMaker FeatherS31[D] ESP32-S31 board",
+     "fields": [
+      "tên",
+      "giá"
+     ],
+     "checkedAt": "2026-12-26"
+    }
+   ],
+   "scan": {
+    "runId": "r20261226071937",
+    "sourceId": "cnx-software"
+   }
+  },
+  {
    "id": "sc-unihiker-k10-ai-coding-board-7321",
    "kind": "component",
    "status": "published",
@@ -47531,6 +50549,480 @@
    }
   },
   {
+   "id": "sc-usb-2-0-type-c-to-type-c-extension-cable-2-meter-7310",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Cáp nối dài USB-C 2.0 dài 2m",
+   "nameEn": "USB 2.0 Type C to Type C Extension Cable - 2 meter",
+   "codes": [
+    "6542"
+   ],
+   "modelRefs": [],
+   "brand": "",
+   "chip": "",
+   "topics": [
+    "IoT & truyền thông"
+   ],
+   "group": "IoT & truyền thông",
+   "summary": "Cáp nối dài USB-C chuẩn USB 2.0, dài 2m.",
+   "summaryNote": "Tự động thêm từ Adafruit: sản phẩm mới. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Cáp nối dài USB-C chuẩn USB 2.0, dài 2m.",
+   "viecDung": "Dùng để kéo dài cổng USB-C ra xa máy tính hoặc nguồn.",
+   "duAn": [
+    "Đưa cổng nạp ra ngoài vỏ hộp",
+    "Nối bo mạch đặt xa máy tính",
+    "Kéo dài dây cấp nguồn"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "$14.50",
+   "keywords": {
+    "vi": [
+     "Cáp nối dài USB-C 2.0 dài 2m"
+    ],
+    "en": [
+     "USB 2.0 Type C to Type C Extension Cable - 2 meter"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-26",
+     "evidence": "Bộ quét tìm thấy tại Adafruit: sản phẩm mới, lượt r20261226071937"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "maker",
+     "label": "Adafruit: sản phẩm mới: USB 2.0 Type C to Type C Extension Cable - 2 meter",
+     "url": "https://www.adafruit.com/product/6542",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.adafruit.com/product/6542",
+     "title": "USB 2.0 Type C to Type C Extension Cable - 2 meter",
+     "fields": [
+      "tên",
+      "giá"
+     ],
+     "checkedAt": "2026-12-26"
+    }
+   ],
+   "scan": {
+    "runId": "r20261226071937",
+    "sourceId": "adafruit-new"
+   }
+  },
+  {
+   "id": "sc-usb-a-plug-to-4-pin-xh-2-5mm-cable-1-5-meter-long-7811",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Cáp USB-A đực ra đầu XH 2.5mm 4 chân dài 1,5m",
+   "nameEn": "USB A Plug to 4-pin XH 2.5mm Cable - 1.5 meter long",
+   "codes": [
+    "6547"
+   ],
+   "modelRefs": [],
+   "brand": "",
+   "chip": "",
+   "topics": [
+    "IoT & truyền thông"
+   ],
+   "group": "IoT & truyền thông",
+   "summary": "Dây một đầu USB-A đực, đầu kia là giắc XH 2.5mm 4 chân.",
+   "summaryNote": "Tự động thêm từ Adafruit: sản phẩm mới. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Dây một đầu USB-A đực, đầu kia là giắc XH 2.5mm 4 chân.",
+   "viecDung": "Dùng để đưa nguồn và tín hiệu USB vào mạch có đế XH, đỡ phải hàn dây.",
+   "duAn": [
+    "Làm cổng USB cho hộp máy",
+    "Nối mạch tự thiết kế với USB",
+    "Cấp nguồn 5V cho mạch"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "$3.95",
+   "keywords": {
+    "vi": [
+     "Cáp USB-A đực ra đầu XH 2.5mm 4 chân dài 1,5m"
+    ],
+    "en": [
+     "USB A Plug to 4-pin XH 2.5mm Cable - 1.5 meter long"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-26",
+     "evidence": "Bộ quét tìm thấy tại Adafruit: sản phẩm mới, lượt r20261226071937"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "maker",
+     "label": "Adafruit: sản phẩm mới: USB A Plug to 4-pin XH 2.5mm Cable - 1.5 meter long",
+     "url": "https://www.adafruit.com/product/6547",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.adafruit.com/product/6547",
+     "title": "USB A Plug to 4-pin XH 2.5mm Cable - 1.5 meter long",
+     "fields": [
+      "tên",
+      "giá"
+     ],
+     "checkedAt": "2026-12-26"
+    }
+   ],
+   "scan": {
+    "runId": "r20261226071937",
+    "sourceId": "adafruit-new"
+   }
+  },
+  {
+   "id": "sc-usb-a-plug-to-4-pin-xh-2-5mm-cable-30-cm-long-7711",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Cáp USB-A đực ra đầu XH 2.5mm 4 chân dài 30cm",
+   "nameEn": "USB A Plug to 4-pin XH 2.5mm Cable - 30 cm long",
+   "codes": [
+    "6546"
+   ],
+   "modelRefs": [],
+   "brand": "",
+   "chip": "",
+   "topics": [
+    "IoT & truyền thông"
+   ],
+   "group": "IoT & truyền thông",
+   "summary": "Dây một đầu USB-A đực, đầu kia là giắc XH 2.5mm 4 chân.",
+   "summaryNote": "Tự động thêm từ Adafruit: sản phẩm mới. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Dây một đầu USB-A đực, đầu kia là giắc XH 2.5mm 4 chân.",
+   "viecDung": "Dùng để đưa nguồn và tín hiệu USB vào mạch có đế XH, đỡ phải hàn dây.",
+   "duAn": [
+    "Làm cổng USB cho hộp máy",
+    "Nối mạch tự thiết kế với USB",
+    "Cấp nguồn 5V cho mạch"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "$2.25",
+   "keywords": {
+    "vi": [
+     "Cáp USB-A đực ra đầu XH 2.5mm 4 chân dài 30cm"
+    ],
+    "en": [
+     "USB A Plug to 4-pin XH 2.5mm Cable - 30 cm long"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-26",
+     "evidence": "Bộ quét tìm thấy tại Adafruit: sản phẩm mới, lượt r20261226071937"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "maker",
+     "label": "Adafruit: sản phẩm mới: USB A Plug to 4-pin XH 2.5mm Cable - 30 cm long",
+     "url": "https://www.adafruit.com/product/6546",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.adafruit.com/product/6546",
+     "title": "USB A Plug to 4-pin XH 2.5mm Cable - 30 cm long",
+     "fields": [
+      "tên",
+      "giá"
+     ],
+     "checkedAt": "2026-12-26"
+    }
+   ],
+   "scan": {
+    "runId": "r20261226071937",
+    "sourceId": "adafruit-new"
+   }
+  },
+  {
+   "id": "sc-usb-a-socket-to-4-pin-xh-2-5mm-cable-1-5-m-long-7a11",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Cáp USB-A cái ra đầu XH 2.5mm 4 chân dài 1,5m",
+   "nameEn": "USB A Socket to 4-pin XH 2.5mm Cable - 1.5 m long",
+   "codes": [
+    "6549"
+   ],
+   "modelRefs": [],
+   "brand": "",
+   "chip": "",
+   "topics": [
+    "IoT & truyền thông"
+   ],
+   "group": "IoT & truyền thông",
+   "summary": "Dây một đầu USB-A cái, đầu kia là giắc XH 2.5mm 4 chân.",
+   "summaryNote": "Tự động thêm từ Adafruit: sản phẩm mới. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Dây một đầu USB-A cái, đầu kia là giắc XH 2.5mm 4 chân.",
+   "viecDung": "Dùng để đưa nguồn và tín hiệu USB vào mạch có đế XH, đỡ phải hàn dây.",
+   "duAn": [
+    "Làm cổng USB cho hộp máy",
+    "Nối mạch tự thiết kế với USB",
+    "Cấp nguồn 5V cho mạch"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "$3.95",
+   "keywords": {
+    "vi": [
+     "Cáp USB-A cái ra đầu XH 2.5mm 4 chân dài 1,5m"
+    ],
+    "en": [
+     "USB A Socket to 4-pin XH 2.5mm Cable - 1.5 m long"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-26",
+     "evidence": "Bộ quét tìm thấy tại Adafruit: sản phẩm mới, lượt r20261226071937"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "maker",
+     "label": "Adafruit: sản phẩm mới: USB A Socket to 4-pin XH 2.5mm Cable - 1.5 m long",
+     "url": "https://www.adafruit.com/product/6549",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.adafruit.com/product/6549",
+     "title": "USB A Socket to 4-pin XH 2.5mm Cable - 1.5 m long",
+     "fields": [
+      "tên",
+      "giá"
+     ],
+     "checkedAt": "2026-12-26"
+    }
+   ],
+   "scan": {
+    "runId": "r20261226071937",
+    "sourceId": "adafruit-new"
+   }
+  },
+  {
+   "id": "sc-usb-a-socket-to-4-pin-xh-2-5mm-cable-30-cm-long-7911",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Cáp USB-A cái ra đầu XH 2.5mm 4 chân dài 30cm",
+   "nameEn": "USB A Socket to 4-pin XH 2.5mm Cable - 30 cm long",
+   "codes": [
+    "6548"
+   ],
+   "modelRefs": [],
+   "brand": "",
+   "chip": "",
+   "topics": [
+    "IoT & truyền thông"
+   ],
+   "group": "IoT & truyền thông",
+   "summary": "Dây một đầu USB-A cái, đầu kia là giắc XH 2.5mm 4 chân.",
+   "summaryNote": "Tự động thêm từ Adafruit: sản phẩm mới. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Dây một đầu USB-A cái, đầu kia là giắc XH 2.5mm 4 chân.",
+   "viecDung": "Dùng để đưa nguồn và tín hiệu USB vào mạch có đế XH, đỡ phải hàn dây.",
+   "duAn": [
+    "Làm cổng USB cho hộp máy",
+    "Nối mạch tự thiết kế với USB",
+    "Cấp nguồn 5V cho mạch"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "$2.25",
+   "keywords": {
+    "vi": [
+     "Cáp USB-A cái ra đầu XH 2.5mm 4 chân dài 30cm"
+    ],
+    "en": [
+     "USB A Socket to 4-pin XH 2.5mm Cable - 30 cm long"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-26",
+     "evidence": "Bộ quét tìm thấy tại Adafruit: sản phẩm mới, lượt r20261226071937"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "maker",
+     "label": "Adafruit: sản phẩm mới: USB A Socket to 4-pin XH 2.5mm Cable - 30 cm long",
+     "url": "https://www.adafruit.com/product/6548",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.adafruit.com/product/6548",
+     "title": "USB A Socket to 4-pin XH 2.5mm Cable - 30 cm long",
+     "fields": [
+      "tên",
+      "giá"
+     ],
+     "checkedAt": "2026-12-26"
+    }
+   ],
+   "scan": {
+    "runId": "r20261226071937",
+    "sourceId": "adafruit-new"
+   }
+  },
+  {
+   "id": "sc-usb-c-hub-dock-usb-c-pd-2xc-2x-usb-a-hdmi-ethernet-7a22",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Bộ chia USB-C có HDMI và mạng dây",
+   "nameEn": "USB C Hub Dock - USB C PD / 2xC / 2x USB A / HDMI / Ethernet",
+   "codes": [
+    "6531"
+   ],
+   "modelRefs": [],
+   "brand": "",
+   "chip": "",
+   "topics": [
+    "IoT & truyền thông"
+   ],
+   "group": "IoT & truyền thông",
+   "summary": "Bộ chia một cổng USB-C thành 2 cổng USB-C, 2 cổng USB-A, HDMI, cổng cấp nguồn PD và mạng dây.",
+   "summaryNote": "Tự động thêm từ Adafruit: sản phẩm mới. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Bộ chia một cổng USB-C thành 2 cổng USB-C, 2 cổng USB-A, HDMI, cổng cấp nguồn PD và mạng dây.",
+   "viecDung": "Dùng để thêm cổng cho máy tính hoặc máy tính nhúng có USB-C.",
+   "duAn": [
+    "Góc làm việc với máy tính nhúng",
+    "Máy chủ nhỏ dùng mạng dây",
+    "Nối màn hình và bàn phím qua một dây"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "$32.95",
+   "keywords": {
+    "vi": [
+     "Bộ chia USB-C có HDMI và mạng dây"
+    ],
+    "en": [
+     "USB C Hub Dock - USB C PD / 2xC / 2x USB A / HDMI / Ethernet"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-26",
+     "evidence": "Bộ quét tìm thấy tại Adafruit: sản phẩm mới, lượt r20261226071937"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "maker",
+     "label": "Adafruit: sản phẩm mới: USB C Hub Dock - USB C PD / 2xC / 2x USB A / HDMI / Ethernet",
+     "url": "https://www.adafruit.com/product/6531",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.adafruit.com/product/6531",
+     "title": "USB C Hub Dock - USB C PD / 2xC / 2x USB A / HDMI / Ethernet",
+     "fields": [
+      "tên",
+      "giá"
+     ],
+     "checkedAt": "2026-12-26"
+    }
+   ],
+   "scan": {
+    "runId": "r20261226071937",
+    "sourceId": "adafruit-new"
+   }
+  },
+  {
    "id": "sc-usb-c-hub-dock-usb-pd-2xc-2xa-hdmi-ethernet-microsd-7d22",
    "kind": "component",
    "status": "published",
@@ -47608,6 +51100,326 @@
    }
   },
   {
+   "id": "sc-usb-c-hub-dock-usb-pd-c-2xc-2xa-micro-sd-hdmi-7c22",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Bộ chia USB-C có HDMI và khe thẻ SD",
+   "nameEn": "USB-C Hub Dock - USB PD C + 2xC + 2xA + micro/SD + HDMI",
+   "codes": [
+    "6533"
+   ],
+   "modelRefs": [],
+   "brand": "",
+   "chip": "",
+   "topics": [
+    "IoT & truyền thông"
+   ],
+   "group": "IoT & truyền thông",
+   "summary": "Bộ chia một cổng USB-C thành 2 cổng USB-C, 2 cổng USB-A, HDMI, cổng cấp nguồn PD và khe thẻ SD, microSD.",
+   "summaryNote": "Tự động thêm từ Adafruit: sản phẩm mới. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Bộ chia một cổng USB-C thành 2 cổng USB-C, 2 cổng USB-A, HDMI, cổng cấp nguồn PD và khe thẻ SD, microSD.",
+   "viecDung": "Dùng để thêm cổng cho máy tính hoặc máy tính nhúng có USB-C.",
+   "duAn": [
+    "Góc làm việc với máy tính nhúng",
+    "Trạm ghi thẻ nhớ cho Raspberry Pi",
+    "Nối màn hình và bàn phím qua một dây"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "$39.95",
+   "keywords": {
+    "vi": [
+     "Bộ chia USB-C có HDMI và khe thẻ SD"
+    ],
+    "en": [
+     "USB-C Hub Dock - USB PD C + 2xC + 2xA + micro/SD + HDMI"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-26",
+     "evidence": "Bộ quét tìm thấy tại Adafruit: sản phẩm mới, lượt r20261226071937"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "maker",
+     "label": "Adafruit: sản phẩm mới: USB-C Hub Dock - USB PD C + 2xC + 2xA + micro/SD + HDMI",
+     "url": "https://www.adafruit.com/product/6533",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.adafruit.com/product/6533",
+     "title": "USB-C Hub Dock - USB PD C + 2xC + 2xA + micro/SD + HDMI",
+     "fields": [
+      "tên",
+      "giá"
+     ],
+     "checkedAt": "2026-12-26"
+    }
+   ],
+   "scan": {
+    "runId": "r20261226071937",
+    "sourceId": "adafruit-new"
+   }
+  },
+  {
+   "id": "sc-usb-c-plug-to-4-pin-xh-2-5mm-cable-7611",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Cáp USB-C đực ra đầu XH 2.5mm 4 chân",
+   "nameEn": "USB C Plug to 4-pin XH 2.5mm Cable",
+   "codes": [
+    "6545"
+   ],
+   "modelRefs": [],
+   "brand": "",
+   "chip": "",
+   "topics": [
+    "IoT & truyền thông"
+   ],
+   "group": "IoT & truyền thông",
+   "summary": "Dây một đầu USB-C đực, đầu kia là giắc XH 2.5mm 4 chân.",
+   "summaryNote": "Tự động thêm từ Adafruit: sản phẩm mới. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Dây một đầu USB-C đực, đầu kia là giắc XH 2.5mm 4 chân.",
+   "viecDung": "Dùng để đưa nguồn và tín hiệu USB vào mạch có đế XH, đỡ phải hàn dây.",
+   "duAn": [
+    "Làm cổng USB cho hộp máy",
+    "Nối mạch tự thiết kế với USB",
+    "Cấp nguồn 5V cho mạch"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "$2.50",
+   "keywords": {
+    "vi": [
+     "Cáp USB-C đực ra đầu XH 2.5mm 4 chân"
+    ],
+    "en": [
+     "USB C Plug to 4-pin XH 2.5mm Cable"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-26",
+     "evidence": "Bộ quét tìm thấy tại Adafruit: sản phẩm mới, lượt r20261226071937"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "maker",
+     "label": "Adafruit: sản phẩm mới: USB C Plug to 4-pin XH 2.5mm Cable",
+     "url": "https://www.adafruit.com/product/6545",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.adafruit.com/product/6545",
+     "title": "USB C Plug to 4-pin XH 2.5mm Cable",
+     "fields": [
+      "tên",
+      "giá"
+     ],
+     "checkedAt": "2026-12-26"
+    }
+   ],
+   "scan": {
+    "runId": "r20261226071937",
+    "sourceId": "adafruit-new"
+   }
+  },
+  {
+   "id": "sc-usb-c-to-rj-45-100mbps-ethernet-cable-2-meter-long-7110",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Cáp USB-C sang mạng RJ-45 100Mbps dài 2m",
+   "nameEn": "USB C to RJ-45 100Mbps Ethernet Cable - 2 meter long",
+   "codes": [
+    "6540"
+   ],
+   "modelRefs": [
+    "RJ-45"
+   ],
+   "brand": "",
+   "chip": "",
+   "topics": [
+    "IoT & truyền thông"
+   ],
+   "group": "IoT & truyền thông",
+   "summary": "Cáp chuyển cổng USB-C sang mạng dây RJ-45 tốc độ 100Mbps, dài 2m.",
+   "summaryNote": "Tự động thêm từ Adafruit: sản phẩm mới. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Cáp chuyển cổng USB-C sang mạng dây RJ-45 tốc độ 100Mbps, dài 2m.",
+   "viecDung": "Dùng để cắm mạng dây cho máy có cổng USB-C.",
+   "duAn": [
+    "Nối mạng cho máy tính nhúng",
+    "Máy chủ nhỏ dùng mạng dây",
+    "Cài đặt router khi không có Wi-Fi"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "$13.50",
+   "keywords": {
+    "vi": [
+     "Cáp USB-C sang mạng RJ-45 100Mbps dài 2m"
+    ],
+    "en": [
+     "USB C to RJ-45 100Mbps Ethernet Cable - 2 meter long"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-26",
+     "evidence": "Bộ quét tìm thấy tại Adafruit: sản phẩm mới, lượt r20261226071937"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "maker",
+     "label": "Adafruit: sản phẩm mới: USB C to RJ-45 100Mbps Ethernet Cable - 2 meter long",
+     "url": "https://www.adafruit.com/product/6540",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.adafruit.com/product/6540",
+     "title": "USB C to RJ-45 100Mbps Ethernet Cable - 2 meter long",
+     "fields": [
+      "tên",
+      "giá"
+     ],
+     "checkedAt": "2026-12-26"
+    }
+   ],
+   "scan": {
+    "runId": "r20261226071937",
+    "sourceId": "adafruit-new"
+   }
+  },
+  {
+   "id": "sc-usb-c-to-rj-45-100mbps-ethernet-cable-3-meter-long-7210",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Cáp USB-C sang mạng RJ-45 100Mbps dài 3m",
+   "nameEn": "USB C to RJ-45 100Mbps Ethernet Cable - 3 meter long",
+   "codes": [
+    "6541"
+   ],
+   "modelRefs": [
+    "RJ-45"
+   ],
+   "brand": "",
+   "chip": "",
+   "topics": [
+    "IoT & truyền thông"
+   ],
+   "group": "IoT & truyền thông",
+   "summary": "Cáp chuyển cổng USB-C sang mạng dây RJ-45 tốc độ 100Mbps, dài 3m.",
+   "summaryNote": "Tự động thêm từ Adafruit: sản phẩm mới. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Cáp chuyển cổng USB-C sang mạng dây RJ-45 tốc độ 100Mbps, dài 3m.",
+   "viecDung": "Dùng để cắm mạng dây cho máy có cổng USB-C.",
+   "duAn": [
+    "Nối mạng cho máy tính nhúng",
+    "Máy chủ nhỏ dùng mạng dây",
+    "Cài đặt router khi không có Wi-Fi"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "$14.95",
+   "keywords": {
+    "vi": [
+     "Cáp USB-C sang mạng RJ-45 100Mbps dài 3m"
+    ],
+    "en": [
+     "USB C to RJ-45 100Mbps Ethernet Cable - 3 meter long"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-26",
+     "evidence": "Bộ quét tìm thấy tại Adafruit: sản phẩm mới, lượt r20261226071937"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "maker",
+     "label": "Adafruit: sản phẩm mới: USB C to RJ-45 100Mbps Ethernet Cable - 3 meter long",
+     "url": "https://www.adafruit.com/product/6541",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.adafruit.com/product/6541",
+     "title": "USB C to RJ-45 100Mbps Ethernet Cable - 3 meter long",
+     "fields": [
+      "tên",
+      "giá"
+     ],
+     "checkedAt": "2026-12-26"
+    }
+   ],
+   "scan": {
+    "runId": "r20261226071937",
+    "sourceId": "adafruit-new"
+   }
+  },
+  {
    "id": "sc-usbsid-pico-v1-3-kit-7cac",
    "kind": "component",
    "status": "published",
@@ -47681,6 +51493,88 @@
    "scan": {
     "runId": "r20261219071939",
     "sourceId": "tindie"
+   }
+  },
+  {
+   "id": "sc-w-fl-to-w-fl-rf-jumper-cable-3-cm-long-wfl-mhf3-ipex3-fc2e",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Dây nối anten RF w.FL sang w.FL dài 3cm",
+   "nameEn": "w.FL to w.FL RF Jumper Cable - 3 cm Long - wFL / MHF3 / IPEX3",
+   "codes": [
+    "6583"
+   ],
+   "modelRefs": [
+    "MHF3",
+    "IPEX3"
+   ],
+   "brand": "",
+   "chip": "",
+   "topics": [
+    "RF, LoRa, Zigbee & anten"
+   ],
+   "group": "RF, LoRa, Zigbee & anten",
+   "summary": "Dây đồng trục ngắn 3cm, hai đầu cắm cỡ nhỏ w.FL (MHF3, IPEX3).",
+   "summaryNote": "Tự động thêm từ Adafruit: sản phẩm mới. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Dây đồng trục ngắn 3cm, hai đầu cắm cỡ nhỏ w.FL (MHF3, IPEX3).",
+   "viecDung": "Dùng để nối tín hiệu cao tần giữa hai mạch có đầu w.FL.",
+   "duAn": [
+    "Nối module LoRa với mạch anten",
+    "Nối bộ lọc cao tần",
+    "Thử mạch khuếch đại RF"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "$0.95",
+   "keywords": {
+    "vi": [
+     "Dây nối anten RF w.FL sang w.FL dài 3cm"
+    ],
+    "en": [
+     "w.FL to w.FL RF Jumper Cable - 3 cm Long - wFL / MHF3 / IPEX3"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-26",
+     "evidence": "Bộ quét tìm thấy tại Adafruit: sản phẩm mới, lượt r20261226071937"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "maker",
+     "label": "Adafruit: sản phẩm mới: w.FL to w.FL RF Jumper Cable - 3 cm Long - wFL / MHF3 / IPEX3",
+     "url": "https://www.adafruit.com/product/6583",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.adafruit.com/product/6583",
+     "title": "w.FL to w.FL RF Jumper Cable - 3 cm Long - wFL / MHF3 / IPEX3",
+     "fields": [
+      "tên",
+      "giá"
+     ],
+     "checkedAt": "2026-12-26"
+    }
+   ],
+   "scan": {
+    "runId": "r20261226071937",
+    "sourceId": "adafruit-new"
    }
   },
   {
@@ -47842,6 +51736,89 @@
    "scan": {
     "runId": "r20261223071936",
     "sourceId": "waveshare-new"
+   }
+  },
+  {
+   "id": "sc-waveshare-esp32-p4-wifi6-db-development-board-12f0",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Bo Waveshare ESP32-P4-WIFI6-DB Wi-Fi 6 hai băng tần",
+   "nameEn": "Waveshare ESP32-P4-WIFI6-DB development board",
+   "codes": [
+    "ESP32-P4-WIFI6-DB"
+   ],
+   "modelRefs": [],
+   "brand": "Waveshare",
+   "chip": "",
+   "topics": [
+    "Vi điều khiển & board"
+   ],
+   "group": "Vi điều khiển & board",
+   "summary": "Bo ESP32-P4 lõi kép RISC-V 400MHz kèm module ESP32-C5, có Wi-Fi 6 hai băng tần, Bluetooth LE, Zigbee/Thread, cổng màn hình MIPI DSI và camera MIPI CSI.",
+   "summaryNote": "Tự động thêm từ CNX Software (RSS). Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Bo ESP32-P4 lõi kép RISC-V 400MHz kèm module ESP32-C5, có Wi-Fi 6 hai băng tần, Bluetooth LE, Zigbee/Thread, cổng màn hình MIPI DSI và camera MIPI CSI.",
+   "viecDung": "Dùng cho thiết bị có màn hình cảm ứng, camera hoặc điều khiển bằng giọng nói.",
+   "duAn": [
+    "Bảng điều khiển nhà thông minh",
+    "Chuông cửa có camera",
+    "Trợ lý giọng nói để bàn"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "$26.99 - $83.99",
+   "keywords": {
+    "vi": [
+     "Bo Waveshare ESP32-P4-WIFI6-DB Wi-Fi 6 hai băng tần"
+    ],
+    "en": [
+     "Waveshare ESP32-P4-WIFI6-DB development board"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-26",
+     "evidence": "Bộ quét tìm thấy tại CNX Software (RSS), lượt r20261226071937"
+    },
+    "announcedAt": {
+     "date": "2026-12-23",
+     "sourceUrl": "https://www.cnx-software.com/2026/12/23/waveshare-esp32-p4-wifi6-db-board-gains-dual-band-wifi-6-ships-with-optional-touch-display-camera-and-speaker/",
+     "sourceLabel": "CNX Software (RSS)"
+    }
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "project",
+     "label": "CNX Software (RSS): Waveshare ESP32-P4-WIFI6-DB development board",
+     "url": "https://www.cnx-software.com/2026/12/23/waveshare-esp32-p4-wifi6-db-board-gains-dual-band-wifi-6-ships-with-optional-touch-display-camera-and-speaker/",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.cnx-software.com/2026/12/23/waveshare-esp32-p4-wifi6-db-board-gains-dual-band-wifi-6-ships-with-optional-touch-display-camera-and-speaker/",
+     "title": "Waveshare ESP32-P4-WIFI6-DB development board",
+     "fields": [
+      "tên",
+      "giá"
+     ],
+     "checkedAt": "2026-12-26"
+    }
+   ],
+   "scan": {
+    "runId": "r20261226071937",
+    "sourceId": "cnx-software"
    }
   },
   {
