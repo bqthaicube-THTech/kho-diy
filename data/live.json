@@ -1,5 +1,5 @@
 {
- "exportedAt": "2026-12-26T07:26:07.556Z",
+ "exportedAt": "2026-12-30T07:26:14.199Z",
  "items": [
   {
    "brand": "Arduino",
@@ -1453,6 +1453,82 @@
    "scan": {
     "runId": "r20261212071753",
     "sourceId": "dfrobot-new"
+   }
+  },
+  {
+   "id": "sc-12v-24v-to-5v-3a-15w-dc-buck-converter-type-c-micro-usb-3a15",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Mạch hạ áp 12V/24V xuống 5V 3A đầu USB",
+   "nameEn": "12V 24V to 5V 3A 15W DC Buck Converter (Type-C / Micro USB)",
+   "codes": [],
+   "modelRefs": [],
+   "brand": "",
+   "chip": "",
+   "topics": [
+    "DC–DC hạ áp/tăng áp"
+   ],
+   "group": "DC–DC hạ áp/tăng áp",
+   "summary": "Bộ hạ áp từ 12V hoặc 24V xuống 5V 3A (15W), đầu ra Type-C hoặc Micro USB.",
+   "summaryNote": "Tự động thêm từ AliExpress: tìm theo từ khóa. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Bộ hạ áp từ 12V hoặc 24V xuống 5V 3A (15W), đầu ra Type-C hoặc Micro USB.",
+   "viecDung": "Dùng để lấy nguồn 5V từ bình ắc quy xe.",
+   "duAn": [
+    "Nguồn camera hành trình",
+    "Nguồn Raspberry Pi trên xe",
+    "Sạc điện thoại trên xe máy điện"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "Mạch hạ áp 12V/24V xuống 5V 3A đầu USB"
+    ],
+    "en": [
+     "12V 24V to 5V 3A 15W DC Buck Converter (Type-C / Micro USB)"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-30",
+     "evidence": "Bộ quét tìm thấy tại AliExpress: tìm theo từ khóa, lượt r20261230071951"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "AliExpress: tìm theo từ khóa: 12V 24V to 5V 3A 15W DC Buck Converter (Type-C / Micro USB)",
+     "url": "https://www.aliexpress.com/i/3256808763221930.html",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.aliexpress.com/i/3256808763221930.html",
+     "title": "12V 24V to 5V 3A 15W DC Buck Converter (Type-C / Micro USB)",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-30"
+    }
+   ],
+   "scan": {
+    "runId": "r20261230071951",
+    "sourceId": "aliexpress-tu-khoa"
    }
   },
   {
@@ -8812,6 +8888,88 @@
    "scan": {
     "runId": "r20261211150557",
     "sourceId": "hshop"
+   }
+  },
+  {
+   "id": "sc-biostar-biwcl-iht-thin-mini-itx-motherboard-fd3e",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Bo mạch chủ công nghiệp BIOSTAR BIWCL-IHT",
+   "nameEn": "BIOSTAR BIWCL-IHT thin Mini-ITX motherboard",
+   "codes": [
+    "BIWCL-IHT"
+   ],
+   "modelRefs": [],
+   "brand": "BIOSTAR",
+   "chip": "",
+   "topics": [
+    "PLC mini, Modbus & I/O công nghiệp"
+   ],
+   "group": "PLC mini, Modbus & I/O công nghiệp",
+   "summary": "Bo mạch chủ Mini-ITX mỏng dùng chip Intel Wildcat Lake, tối đa 64GB DDR5, hai cổng mạng 2.5GbE, sáu cổng COM, nguồn 9–24V DC.",
+   "summaryNote": "Tự động thêm từ CNX Software (RSS). Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Bo mạch chủ Mini-ITX mỏng dùng chip Intel Wildcat Lake, tối đa 64GB DDR5, hai cổng mạng 2.5GbE, sáu cổng COM, nguồn 9–24V DC.",
+   "viecDung": "Dùng làm máy tính điều khiển trong tủ điện, máy bán hàng, dây chuyền.",
+   "duAn": [
+    "Máy tính giám sát xưởng",
+    "Trạm gom dữ liệu qua cổng COM",
+    "Kiosk thông tin"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "Bo mạch chủ công nghiệp BIOSTAR BIWCL-IHT"
+    ],
+    "en": [
+     "BIOSTAR BIWCL-IHT thin Mini-ITX motherboard"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-30",
+     "evidence": "Bộ quét tìm thấy tại CNX Software (RSS), lượt r20261230071951"
+    },
+    "announcedAt": {
+     "date": "2026-12-28",
+     "sourceUrl": "https://www.cnx-software.com/2026/12/28/biostar-biwcl-iht-an-industrial-grade-wildcat-lake-thin-mini-itx-motherboard-with-dual-2-5gbe-six-com-ports/",
+     "sourceLabel": "CNX Software (RSS)"
+    }
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "project",
+     "label": "CNX Software (RSS): BIOSTAR BIWCL-IHT thin Mini-ITX motherboard",
+     "url": "https://www.cnx-software.com/2026/12/28/biostar-biwcl-iht-an-industrial-grade-wildcat-lake-thin-mini-itx-motherboard-with-dual-2-5gbe-six-com-ports/",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.cnx-software.com/2026/12/28/biostar-biwcl-iht-an-industrial-grade-wildcat-lake-thin-mini-itx-motherboard-with-dual-2-5gbe-six-com-ports/",
+     "title": "BIOSTAR BIWCL-IHT thin Mini-ITX motherboard",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-30"
+    }
+   ],
+   "scan": {
+    "runId": "r20261230071951",
+    "sourceId": "cnx-software"
    }
   },
   {
@@ -17317,6 +17475,86 @@
    }
   },
   {
+   "id": "sc-ds18b20u-cam-bien-nhiet-do-8-msop-a9df",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Cảm biến nhiệt độ DS18B20U vỏ dán 8-MSOP",
+   "nameEn": "DS18B20U Cảm Biến Nhiệt Độ 8-MSOP",
+   "codes": [
+    "DS18B20U"
+   ],
+   "modelRefs": [
+    "DS18B20U C"
+   ],
+   "brand": "",
+   "chip": "",
+   "topics": [
+    "Cảm biến & đo lường"
+   ],
+   "group": "Cảm biến & đo lường",
+   "summary": "IC đo nhiệt độ DS18B20 loại vỏ dán 8-MSOP, truyền dữ liệu số qua một dây.",
+   "summaryNote": "Tự động thêm từ ThegioiIC. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "IC đo nhiệt độ DS18B20 loại vỏ dán 8-MSOP, truyền dữ liệu số qua một dây.",
+   "viecDung": "Dùng để đo nhiệt độ ngay trên bo mạch tự thiết kế.",
+   "duAn": [
+    "Theo dõi nhiệt độ tủ điện",
+    "Mạch quạt tự bật khi nóng",
+    "Nhiệt kế nhỏ gọn"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "Cảm biến nhiệt độ DS18B20U vỏ dán 8-MSOP"
+    ],
+    "en": [
+     "DS18B20U Cảm Biến Nhiệt Độ 8-MSOP"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-30",
+     "evidence": "Bộ quét tìm thấy tại ThegioiIC, lượt r20261230071951"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "ThegioiIC: DS18B20U Cảm Biến Nhiệt Độ 8-MSOP",
+     "url": "https://www.thegioiic.com/ds18b20u-cam-bien-nhiet-do-8-msop",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.thegioiic.com/ds18b20u-cam-bien-nhiet-do-8-msop",
+     "title": "DS18B20U Cảm Biến Nhiệt Độ 8-MSOP",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-30"
+    }
+   ],
+   "scan": {
+    "runId": "r20261230071951",
+    "sourceId": "thegioiic"
+   }
+  },
+  {
    "id": "sc-e-paper-driver-esp32-wifi-bluetooth-giao-tiep-spi-sku-15823-8115",
    "kind": "component",
    "status": "published",
@@ -17953,6 +18191,84 @@
    "scan": {
     "runId": "r20261211150557",
     "sourceId": "cnx-software"
+   }
+  },
+  {
+   "id": "sc-electromagnetic-hall-3d-analog-joystick-module-for-ps5-porta-1eed",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Cần xoay Hall cho PlayStation Portal",
+   "nameEn": "Electromagnetic Hall 3D Analog Joystick Module for PS5 Portal",
+   "codes": [],
+   "modelRefs": [
+    "Hall 3D"
+   ],
+   "brand": "",
+   "chip": "",
+   "topics": [
+    "Mạch chức năng & PCB"
+   ],
+   "group": "Mạch chức năng & PCB",
+   "summary": "Cần xoay dùng cảm biến từ Hall, thay cho cần gốc của máy PlayStation Portal.",
+   "summaryNote": "Tự động thêm từ AliExpress: tìm theo từ khóa. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Cần xoay dùng cảm biến từ Hall, thay cho cần gốc của máy PlayStation Portal.",
+   "viecDung": "Dùng để sửa cần bị trôi hoặc làm tay điều khiển tự chế.",
+   "duAn": [
+    "Sửa tay cầm bị trôi cần",
+    "Tay điều khiển robot",
+    "Cần điều khiển camera"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "Cần xoay Hall cho PlayStation Portal"
+    ],
+    "en": [
+     "Electromagnetic Hall 3D Analog Joystick Module for PS5 Portal"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-30",
+     "evidence": "Bộ quét tìm thấy tại AliExpress: tìm theo từ khóa, lượt r20261230071951"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "AliExpress: tìm theo từ khóa: Electromagnetic Hall 3D Analog Joystick Module for PS5 Portal",
+     "url": "https://www.aliexpress.com/item/1005010747519329.html",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.aliexpress.com/item/1005010747519329.html",
+     "title": "Electromagnetic Hall 3D Analog Joystick Module for PS5 Portal",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-30"
+    }
+   ],
+   "scan": {
+    "runId": "r20261230071951",
+    "sourceId": "aliexpress-tu-khoa"
    }
   },
   {
@@ -24512,6 +24828,86 @@
    }
   },
   {
+   "id": "sc-hc-sr05-ultrasonic-distance-sensor-6175",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Cảm biến khoảng cách siêu âm HC-SR05",
+   "nameEn": "HC-SR05 Ultrasonic Distance Sensor",
+   "codes": [
+    "HC-SR05"
+   ],
+   "modelRefs": [
+    "SR05"
+   ],
+   "brand": "",
+   "chip": "",
+   "topics": [
+    "Cảm biến & đo lường"
+   ],
+   "group": "Cảm biến & đo lường",
+   "summary": "Cảm biến đo khoảng cách bằng sóng siêu âm cho Arduino.",
+   "summaryNote": "Tự động thêm từ AliExpress: tìm theo từ khóa. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Cảm biến đo khoảng cách bằng sóng siêu âm cho Arduino.",
+   "viecDung": "Dùng để đo khoảng cách hoặc phát hiện vật cản.",
+   "duAn": [
+    "Xe robot tránh vật cản",
+    "Đo mực nước bồn",
+    "Cảnh báo lùi xe"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "Cảm biến khoảng cách siêu âm HC-SR05"
+    ],
+    "en": [
+     "HC-SR05 Ultrasonic Distance Sensor"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-30",
+     "evidence": "Bộ quét tìm thấy tại AliExpress: tìm theo từ khóa, lượt r20261230071951"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "AliExpress: tìm theo từ khóa: HC-SR05 Ultrasonic Distance Sensor",
+     "url": "https://www.aliexpress.com/item/1005007532986846.html",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.aliexpress.com/item/1005007532986846.html",
+     "title": "HC-SR05 Ultrasonic Distance Sensor",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-30"
+    }
+   ],
+   "scan": {
+    "runId": "r20261230071951",
+    "sourceId": "aliexpress-tu-khoa"
+   }
+  },
+  {
    "id": "sc-hdc2080-ti-humidity-temperature-sensor-breakout-41c8",
    "kind": "component",
    "status": "published",
@@ -24983,6 +25379,89 @@
    ],
    "scan": {
     "runId": "r20261216071739",
+    "sourceId": "cnx-software"
+   }
+  },
+  {
+   "id": "sc-hiwonder-wonderduck-bipedal-robot-rk3566-34ae",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Robot vịt hai chân Hiwonder WonderDuck",
+   "nameEn": "Hiwonder WonderDuck bipedal robot (RK3566)",
+   "codes": [],
+   "modelRefs": [
+    "RK3566"
+   ],
+   "brand": "Hiwonder",
+   "chip": "",
+   "topics": [
+    "Robot & tay máy DIY"
+   ],
+   "group": "Robot & tay máy DIY",
+   "summary": "Robot vịt đi hai chân có 15 khớp, chip RK3566, vi điều khiển AT32 lo servo và camera 8MP.",
+   "summaryNote": "Tự động thêm từ CNX Software (RSS). Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Robot vịt đi hai chân có 15 khớp, chip RK3566, vi điều khiển AT32 lo servo và camera 8MP.",
+   "viecDung": "Dùng để học robot hai chân, học tăng cường và thị giác máy.",
+   "duAn": [
+    "Dạy robot tự giữ thăng bằng",
+    "Robot đi theo người",
+    "Robot nhận diện đồ vật"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "$599.99",
+   "keywords": {
+    "vi": [
+     "Robot vịt hai chân Hiwonder WonderDuck"
+    ],
+    "en": [
+     "Hiwonder WonderDuck bipedal robot (RK3566)"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-30",
+     "evidence": "Bộ quét tìm thấy tại CNX Software (RSS), lượt r20261230071951"
+    },
+    "announcedAt": {
+     "date": "2026-12-29",
+     "sourceUrl": "https://www.cnx-software.com/2026/12/29/hiwonder-wonderduck-a-rockchip-rk3566-powered-duck-like-bipedal-robot-designed-for-reinforcement-learning/",
+     "sourceLabel": "CNX Software (RSS)"
+    }
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "project",
+     "label": "CNX Software (RSS): Hiwonder WonderDuck bipedal robot (RK3566)",
+     "url": "https://www.cnx-software.com/2026/12/29/hiwonder-wonderduck-a-rockchip-rk3566-powered-duck-like-bipedal-robot-designed-for-reinforcement-learning/",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.cnx-software.com/2026/12/29/hiwonder-wonderduck-a-rockchip-rk3566-powered-duck-like-bipedal-robot-designed-for-reinforcement-learning/",
+     "title": "Hiwonder WonderDuck bipedal robot (RK3566)",
+     "fields": [
+      "tên",
+      "giá"
+     ],
+     "checkedAt": "2026-12-30"
+    }
+   ],
+   "scan": {
+    "runId": "r20261230071951",
     "sourceId": "cnx-software"
    }
   },
@@ -26814,6 +27293,85 @@
    }
   },
   {
+   "id": "sc-icstation-24v-2a-ac-dc-power-supply-module-abe9",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Module nguồn AC-DC 24V 2A ICStation",
+   "nameEn": "ICStation 24V 2A AC-DC Power Supply Module",
+   "codes": [
+    "MP-H48S24-FT"
+   ],
+   "modelRefs": [],
+   "brand": "ICStation",
+   "chip": "",
+   "topics": [
+    "Nguồn AC–DC & cách ly"
+   ],
+   "group": "Nguồn AC–DC & cách ly",
+   "summary": "Module đổi điện lưới 90–264VAC sang 24V DC, tối đa 2A (1.5A khi điện vào dưới 176V), có bảo vệ quá dòng, quá áp, ngắn mạch.",
+   "summaryNote": "Tự động thêm từ Tindie: module cộng đồng. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Module đổi điện lưới 90–264VAC sang 24V DC, tối đa 2A (1.5A khi điện vào dưới 176V), có bảo vệ quá dòng, quá áp, ngắn mạch.",
+   "viecDung": "Dùng cấp nguồn 24V cho thiết bị; phần đầu vào là điện lưới nên phải bọc cách điện.",
+   "duAn": [
+    "Nguồn cho van điện từ 24V",
+    "Nguồn cho dây LED 24V",
+    "Nguồn cho mạch điều khiển công nghiệp"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "$16.99",
+   "keywords": {
+    "vi": [
+     "Module nguồn AC-DC 24V 2A ICStation"
+    ],
+    "en": [
+     "ICStation 24V 2A AC-DC Power Supply Module"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-30",
+     "evidence": "Bộ quét tìm thấy tại Tindie: module cộng đồng, lượt r20261230071951"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "Tindie: module cộng đồng: ICStation 24V 2A AC-DC Power Supply Module",
+     "url": "https://www.tindie.com/products/icstation/24v-2a-ac-dc-power-supply-module/",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.tindie.com/products/icstation/24v-2a-ac-dc-power-supply-module/",
+     "title": "ICStation 24V 2A AC-DC Power Supply Module",
+     "fields": [
+      "tên",
+      "giá"
+     ],
+     "checkedAt": "2026-12-30"
+    }
+   ],
+   "scan": {
+    "runId": "r20261230071951",
+    "sourceId": "tindie"
+   }
+  },
+  {
    "id": "sc-ifixit-game-console-toolkit-7b17",
    "kind": "component",
    "status": "published",
@@ -27930,6 +28488,84 @@
    }
   },
   {
+   "id": "sc-inmp441-omnidirectional-i2s-microphone-module-562f",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Module micro INMP441",
+   "nameEn": "INMP441 Omnidirectional I2S Microphone Module",
+   "codes": [
+    "INMP441"
+   ],
+   "modelRefs": [],
+   "brand": "",
+   "chip": "",
+   "topics": [
+    "Mạch âm thanh, DAC & DSP"
+   ],
+   "group": "Mạch âm thanh, DAC & DSP",
+   "summary": "Micro thu âm mọi hướng cho ESP32, xuất tín hiệu số I2S.",
+   "summaryNote": "Tự động thêm từ AliExpress: tìm theo từ khóa. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Micro thu âm mọi hướng cho ESP32, xuất tín hiệu số I2S.",
+   "viecDung": "Dùng để thu tiếng nói và âm thanh cho ESP32.",
+   "duAn": [
+    "Trợ lý giọng nói ESP32",
+    "Đèn nháy theo nhạc",
+    "Máy đo độ ồn"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "Module micro INMP441"
+    ],
+    "en": [
+     "INMP441 Omnidirectional I2S Microphone Module"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-30",
+     "evidence": "Bộ quét tìm thấy tại AliExpress: tìm theo từ khóa, lượt r20261230071951"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "AliExpress: tìm theo từ khóa: INMP441 Omnidirectional I2S Microphone Module",
+     "url": "https://www.aliexpress.com/item/32934187800.html",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.aliexpress.com/item/32934187800.html",
+     "title": "INMP441 Omnidirectional I2S Microphone Module",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-30"
+    }
+   ],
+   "scan": {
+    "runId": "r20261230071951",
+    "sourceId": "aliexpress-tu-khoa"
+   }
+  },
+  {
    "id": "sc-irf9540strlpbf-mosfet-p-ch-19a-100v-to-263-8b89",
    "kind": "component",
    "status": "published",
@@ -28809,6 +29445,84 @@
    "scan": {
     "runId": "r20261216071739",
     "sourceId": "icdayroi"
+   }
+  },
+  {
+   "id": "sc-laboratory-precise-adjustable-power-supply-1-36v-buck-module-2dc1",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Module nguồn hạ áp chỉnh núm 1–36V",
+   "nameEn": "Laboratory precise adjustable Power Supply 1 - 36V (buck module)",
+   "codes": [],
+   "modelRefs": [
+    "Supply 1"
+   ],
+   "brand": "power_market",
+   "chip": "",
+   "topics": [
+    "DC–DC hạ áp/tăng áp"
+   ],
+   "group": "DC–DC hạ áp/tăng áp",
+   "summary": "Module hạ áp vào 4–40V, ra 1–36V chỉnh bằng núm lớn, tối đa 8A và 250W, có màn hiện áp và dòng.",
+   "summaryNote": "Tự động thêm từ Tindie: module cộng đồng. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Module hạ áp vào 4–40V, ra 1–36V chỉnh bằng núm lớn, tối đa 8A và 250W, có màn hiện áp và dòng.",
+   "viecDung": "Dùng làm nguồn thí nghiệm để bàn; áp ra luôn thấp hơn áp vào.",
+   "duAn": [
+    "Bộ nguồn để bàn từ nguồn laptop",
+    "Chỉnh tốc độ động cơ DC",
+    "Nguồn thử mạch điện tử"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "Module nguồn hạ áp chỉnh núm 1–36V"
+    ],
+    "en": [
+     "Laboratory precise adjustable Power Supply 1 - 36V (buck module)"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-30",
+     "evidence": "Bộ quét tìm thấy tại Tindie: module cộng đồng, lượt r20261230071951"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "Tindie: module cộng đồng: Laboratory precise adjustable Power Supply 1 - 36V (buck module)",
+     "url": "https://www.tindie.com/products/power_modules/laboratory-precise-adjustable-power-supply-1-36v/",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.tindie.com/products/power_modules/laboratory-precise-adjustable-power-supply-1-36v/",
+     "title": "Laboratory precise adjustable Power Supply 1 - 36V (buck module)",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-30"
+    }
+   ],
+   "scan": {
+    "runId": "r20261230071951",
+    "sourceId": "tindie"
    }
   },
   {
@@ -29859,6 +30573,89 @@
    }
   },
   {
+   "id": "sc-logic-boole-16-usb-3-0-logic-analyzer-9df1",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Máy phân tích logic Logic Boole 16",
+   "nameEn": "Logic Boole 16 USB 3.0 logic analyzer",
+   "codes": [],
+   "modelRefs": [
+    "Boole 16"
+   ],
+   "brand": "Near Field Supply",
+   "chip": "",
+   "topics": [
+    "Thiết bị đo DIY"
+   ],
+   "group": "Thiết bị đo DIY",
+   "summary": "Máy phân tích logic mã nguồn mở 16 kênh, lấy mẫu 200 MS/s, đầu vào chịu ±25V, nối máy tính qua USB-C. Bán dạng bo trần, không kèm vỏ và dây đo.",
+   "summaryNote": "Tự động thêm từ CNX Software (RSS). Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Máy phân tích logic mã nguồn mở 16 kênh, lấy mẫu 200 MS/s, đầu vào chịu ±25V, nối máy tính qua USB-C. Bán dạng bo trần, không kèm vỏ và dây đo.",
+   "viecDung": "Dùng để xem và giải mã tín hiệu số khi sửa hoặc thiết kế mạch.",
+   "duAn": [
+    "Bắt lỗi giao tiếp I2C, SPI",
+    "Đo thời gian xung điều khiển động cơ",
+    "Đọc dữ liệu UART từ thiết bị lạ"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "$99 (khuyến mại đến 31/12), giá thường $114",
+   "keywords": {
+    "vi": [
+     "Máy phân tích logic Logic Boole 16"
+    ],
+    "en": [
+     "Logic Boole 16 USB 3.0 logic analyzer"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-30",
+     "evidence": "Bộ quét tìm thấy tại CNX Software (RSS), lượt r20261230071951"
+    },
+    "announcedAt": {
+     "date": "2026-12-29",
+     "sourceUrl": "https://www.cnx-software.com/2026/12/29/99-16-channel-usb-3-0-open-source-hardware-logic-analyzer-can-work-with-ai-agents-through-an-mcp-server/",
+     "sourceLabel": "CNX Software (RSS)"
+    }
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "project",
+     "label": "CNX Software (RSS): Logic Boole 16 USB 3.0 logic analyzer",
+     "url": "https://www.cnx-software.com/2026/12/29/99-16-channel-usb-3-0-open-source-hardware-logic-analyzer-can-work-with-ai-agents-through-an-mcp-server/",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.cnx-software.com/2026/12/29/99-16-channel-usb-3-0-open-source-hardware-logic-analyzer-can-work-with-ai-agents-through-an-mcp-server/",
+     "title": "Logic Boole 16 USB 3.0 logic analyzer",
+     "fields": [
+      "tên",
+      "giá"
+     ],
+     "checkedAt": "2026-12-30"
+    }
+   ],
+   "scan": {
+    "runId": "r20261230071951",
+    "sourceId": "cnx-software"
+   }
+  },
+  {
    "id": "sc-long-range-spread-spectrum-sx1278-433m-lora-module-902a",
    "kind": "component",
    "status": "published",
@@ -30171,6 +30968,85 @@
    ],
    "scan": {
     "runId": "r20261212071753",
+    "sourceId": "lcsc-tu-khoa"
+   }
+  },
+  {
+   "id": "sc-lora1262-868tcxo-896b",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Module LoRa SX1262 868MHz G-NiceRF",
+   "nameEn": "LORA1262-868TCXO",
+   "codes": [
+    "LORA1262-868TCXO"
+   ],
+   "modelRefs": [],
+   "brand": "G-NiceRF",
+   "chip": "",
+   "topics": [
+    "RF, LoRa, Zigbee & anten"
+   ],
+   "group": "RF, LoRa, Zigbee & anten",
+   "summary": "Module LoRa cỡ 16x16mm, nguồn 3.3V, phát tối đa 22dBm, giao tiếp SPI.",
+   "summaryNote": "Tự động thêm từ LCSC: tìm theo từ khóa. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Module LoRa cỡ 16x16mm, nguồn 3.3V, phát tối đa 22dBm, giao tiếp SPI.",
+   "viecDung": "Dùng để truyền dữ liệu tầm xa, ít tốn pin.",
+   "duAn": [
+    "Cảm biến vườn gửi tín hiệu xa",
+    "Điều khiển máy bơm từ xa",
+    "Trạm đo thời tiết LoRa"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "từ $7.8066",
+   "keywords": {
+    "vi": [
+     "Module LoRa SX1262 868MHz G-NiceRF"
+    ],
+    "en": [
+     "LORA1262-868TCXO"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-30",
+     "evidence": "Bộ quét tìm thấy tại LCSC: tìm theo từ khóa, lượt r20261230071951"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "LCSC: tìm theo từ khóa: LORA1262-868TCXO",
+     "url": "https://www.lcsc.com/product-detail/LoRa-Modules_G-NiceRF-LORA1262-868TCXO_C5356644.html",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.lcsc.com/product-detail/LoRa-Modules_G-NiceRF-LORA1262-868TCXO_C5356644.html",
+     "title": "LORA1262-868TCXO",
+     "fields": [
+      "tên",
+      "giá"
+     ],
+     "checkedAt": "2026-12-30"
+    }
+   ],
+   "scan": {
+    "runId": "r20261230071951",
     "sourceId": "lcsc-tu-khoa"
    }
   },
@@ -31622,6 +32498,82 @@
    }
   },
   {
+   "id": "sc-mach-chuyen-doi-12vdc-ra-nguon-doi-15vdc-ac-059e",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Mạch đổi 12VDC ra nguồn đôi ±15V",
+   "nameEn": "Mạch Chuyển Đổi 12VDC Ra Nguồn Đôi ±15VDC/AC",
+   "codes": [],
+   "modelRefs": [],
+   "brand": "",
+   "chip": "",
+   "topics": [
+    "DC–DC hạ áp/tăng áp"
+   ],
+   "group": "DC–DC hạ áp/tăng áp",
+   "summary": "Mạch đổi nguồn 12VDC thành nguồn đôi ±15V, có ngõ AC dạng sóng vuông cao tần.",
+   "summaryNote": "Tự động thêm từ ThegioiIC. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Mạch đổi nguồn 12VDC thành nguồn đôi ±15V, có ngõ AC dạng sóng vuông cao tần.",
+   "viecDung": "Dùng cấp nguồn đôi cho mạch khuếch đại thuật toán, mạch âm thanh khi chỉ có nguồn 12V.",
+   "duAn": [
+    "Nguồn cho mạch tiền khuếch đại",
+    "Nguồn mạch op-amp",
+    "Nguồn máy phát sóng tự làm"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "Mạch đổi 12VDC ra nguồn đôi ±15V"
+    ],
+    "en": [
+     "Mạch Chuyển Đổi 12VDC Ra Nguồn Đôi ±15VDC/AC"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-30",
+     "evidence": "Bộ quét tìm thấy tại ThegioiIC, lượt r20261230071951"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "ThegioiIC: Mạch Chuyển Đổi 12VDC Ra Nguồn Đôi ±15VDC/AC",
+     "url": "https://www.thegioiic.com/mach-chuyen-doi-12vdc-ra-nguon-doi-15vdc-ac",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.thegioiic.com/mach-chuyen-doi-12vdc-ra-nguon-doi-15vdc-ac",
+     "title": "Mạch Chuyển Đổi 12VDC Ra Nguồn Đôi ±15VDC/AC",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-30"
+    }
+   ],
+   "scan": {
+    "runId": "r20261230071951",
+    "sourceId": "thegioiic"
+   }
+  },
+  {
    "id": "sc-mach-den-nhay-canh-sat-tu-rap-diy-e6fa",
    "kind": "component",
    "status": "published",
@@ -32094,6 +33046,84 @@
    "scan": {
     "runId": "r20261211150557",
     "sourceId": "hshop"
+   }
+  },
+  {
+   "id": "sc-mach-nguon-cho-testboard-mb-102-ngo-ra-3-3v-5v-22ab",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Mạch nguồn cho testboard MB-102 3.3V/5V",
+   "nameEn": "Mạch nguồn cho testboard MB-102 ngõ ra 3.3V, 5V",
+   "codes": [],
+   "modelRefs": [
+    "MB-102"
+   ],
+   "brand": "",
+   "chip": "",
+   "topics": [
+    "Nguồn điện & pin"
+   ],
+   "group": "Nguồn điện & pin",
+   "summary": "Mạch cắm thẳng lên testboard MB-102, cấp sẵn nguồn 3.3V và 5V.",
+   "summaryNote": "Tự động thêm từ ThegioiIC. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Mạch cắm thẳng lên testboard MB-102, cấp sẵn nguồn 3.3V và 5V.",
+   "viecDung": "Dùng cấp nguồn khi lắp thử mạch trên testboard.",
+   "duAn": [
+    "Lắp thử mạch cảm biến",
+    "Bộ thực hành điện tử cho học sinh",
+    "Cấp nguồn thử module 3.3V"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "Mạch nguồn cho testboard MB-102 3.3V/5V"
+    ],
+    "en": [
+     "Mạch nguồn cho testboard MB-102 ngõ ra 3.3V, 5V"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-30",
+     "evidence": "Bộ quét tìm thấy tại ThegioiIC, lượt r20261230071951"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "ThegioiIC: Mạch nguồn cho testboard MB-102 ngõ ra 3.3V, 5V",
+     "url": "https://www.thegioiic.com/tin-tuc/mach-nguon-cho-testboard-mb-102-ngo-ra-3-3v-5v",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.thegioiic.com/tin-tuc/mach-nguon-cho-testboard-mb-102-ngo-ra-3-3v-5v",
+     "title": "Mạch nguồn cho testboard MB-102 ngõ ra 3.3V, 5V",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-30"
+    }
+   ],
+   "scan": {
+    "runId": "r20261230071951",
+    "sourceId": "thegioiic"
    }
   },
   {
@@ -32805,6 +33835,85 @@
    ],
    "scan": {
     "runId": "r20261216071739",
+    "sourceId": "tindie"
+   }
+  },
+  {
+   "id": "sc-maker-go-esp32-s31-development-board-cb-v1-1-a6e5",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Bo phát triển ESP32-S31 có màn cảm ứng (Maker go)",
+   "nameEn": "Maker go ESP32-S31 Development Board (CB V1.1)",
+   "codes": [],
+   "modelRefs": [
+    "ESP32-S31"
+   ],
+   "brand": "Maker go",
+   "chip": "",
+   "topics": [
+    "Vi điều khiển & board"
+   ],
+   "group": "Vi điều khiển & board",
+   "summary": "Bo ESP32-S31 kèm màn cảm ứng RGB, cổng camera DVP, hai micro và hai loa, thiết kế mở.",
+   "summaryNote": "Tự động thêm từ Tindie: module cộng đồng. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Bo ESP32-S31 kèm màn cảm ứng RGB, cổng camera DVP, hai micro và hai loa, thiết kế mở.",
+   "viecDung": "Dùng để làm thiết bị có màn hình, giọng nói và camera.",
+   "duAn": [
+    "Trợ lý giọng nói để bàn",
+    "Bảng điều khiển cảm ứng",
+    "Chuông cửa có camera"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "$30.00",
+   "keywords": {
+    "vi": [
+     "Bo phát triển ESP32-S31 có màn cảm ứng (Maker go)"
+    ],
+    "en": [
+     "Maker go ESP32-S31 Development Board (CB V1.1)"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-30",
+     "evidence": "Bộ quét tìm thấy tại Tindie: module cộng đồng, lượt r20261230071951"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "Tindie: module cộng đồng: Maker go ESP32-S31 Development Board (CB V1.1)",
+     "url": "https://www.tindie.com/products/adz1122/esp32-s31-development-board/",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.tindie.com/products/adz1122/esp32-s31-development-board/",
+     "title": "Maker go ESP32-S31 Development Board (CB V1.1)",
+     "fields": [
+      "tên",
+      "giá"
+     ],
+     "checkedAt": "2026-12-30"
+    }
+   ],
+   "scan": {
+    "runId": "r20261230071951",
     "sourceId": "tindie"
    }
   },
@@ -33765,6 +34874,85 @@
    }
   },
   {
+   "id": "sc-mo-han-co-man-hinh-lcd-hien-thi-908dr-80w-41eb",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Mỏ hàn chỉnh nhiệt 908DR 80W có màn LCD",
+   "nameEn": "Mỏ hàn có màn hình LCD hiển thị 908DR 80W",
+   "codes": [
+    "908DR"
+   ],
+   "modelRefs": [],
+   "brand": "",
+   "chip": "",
+   "topics": [
+    "Hàn & sửa chữa điện tử"
+   ],
+   "group": "Hàn & sửa chữa điện tử",
+   "summary": "Mỏ hàn 220V 80W chỉnh nhiệt 180–480°C, có màn hiện nhiệt độ, lõi gốm, dùng mũi hàn loại 936.",
+   "summaryNote": "Tự động thêm từ Icdayroi. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Mỏ hàn 220V 80W chỉnh nhiệt 180–480°C, có màn hiện nhiệt độ, lõi gốm, dùng mũi hàn loại 936.",
+   "viecDung": "Dùng để hàn mạch, hàn dây, thay linh kiện.",
+   "duAn": [
+    "Hàn bộ kit điện tử",
+    "Thay cổng sạc",
+    "Hàn dây pin, dây loa"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "260.000₫",
+   "keywords": {
+    "vi": [
+     "Mỏ hàn chỉnh nhiệt 908DR 80W có màn LCD"
+    ],
+    "en": [
+     "Mỏ hàn có màn hình LCD hiển thị 908DR 80W"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-30",
+     "evidence": "Bộ quét tìm thấy tại Icdayroi, lượt r20261230071951"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "Icdayroi: Mỏ hàn có màn hình LCD hiển thị 908DR 80W",
+     "url": "https://icdayroi.com/mo-han-co-man-hinh-lcd-hien-thi-908dr-80w",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://icdayroi.com/mo-han-co-man-hinh-lcd-hien-thi-908dr-80w",
+     "title": "Mỏ hàn có màn hình LCD hiển thị 908DR 80W",
+     "fields": [
+      "tên",
+      "giá"
+     ],
+     "checkedAt": "2026-12-30"
+    }
+   ],
+   "scan": {
+    "runId": "r20261230071951",
+    "sourceId": "icdayroi"
+   }
+  },
+  {
    "id": "sc-mo-han-rma-223-10cc-02f9",
    "kind": "component",
    "status": "published",
@@ -34240,6 +35428,84 @@
    "scan": {
     "runId": "r20261212071753",
     "sourceId": "nshopvn"
+   }
+  },
+  {
+   "id": "sc-module-rf-zigbee-cc2530-pa-2-4ghz-v2-8e95",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Module Zigbee CC2530 có khuếch đại công suất",
+   "nameEn": "Module RF Zigbee CC2530+PA 2.4GHz V2",
+   "codes": [],
+   "modelRefs": [
+    "CC2530"
+   ],
+   "brand": "",
+   "chip": "",
+   "topics": [
+    "RF, LoRa, Zigbee & anten"
+   ],
+   "group": "RF, LoRa, Zigbee & anten",
+   "summary": "Module Zigbee 2.4GHz chip CC2530, có tầng khuếch đại công suất (PA) để tăng tầm phát.",
+   "summaryNote": "Tự động thêm từ ThegioiIC. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Module Zigbee 2.4GHz chip CC2530, có tầng khuếch đại công suất (PA) để tăng tầm phát.",
+   "viecDung": "Dùng để làm thiết bị Zigbee cho nhà thông minh.",
+   "duAn": [
+    "Bộ lặp sóng Zigbee",
+    "Cảm biến cửa không dây",
+    "Công tắc Zigbee tự làm"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "Module Zigbee CC2530 có khuếch đại công suất"
+    ],
+    "en": [
+     "Module RF Zigbee CC2530+PA 2.4GHz V2"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-30",
+     "evidence": "Bộ quét tìm thấy tại ThegioiIC, lượt r20261230071951"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "ThegioiIC: Module RF Zigbee CC2530+PA 2.4GHz V2",
+     "url": "https://www.thegioiic.com/tin-tuc/module-rf-zigbee-cc2530-pa-2-4ghz-v2",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.thegioiic.com/tin-tuc/module-rf-zigbee-cc2530-pa-2-4ghz-v2",
+     "title": "Module RF Zigbee CC2530+PA 2.4GHz V2",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-30"
+    }
+   ],
+   "scan": {
+    "runId": "r20261230071951",
+    "sourceId": "thegioiic"
    }
   },
   {
@@ -35334,6 +36600,84 @@
    }
   },
   {
+   "id": "sc-ms1100-voc-gas-sensor-module-0720",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Module cảm biến khí VOC MS1100",
+   "nameEn": "MS1100 VOC Gas Sensor Module",
+   "codes": [],
+   "modelRefs": [
+    "MS1100"
+   ],
+   "brand": "",
+   "chip": "",
+   "topics": [
+    "Cảm biến & đo lường"
+   ],
+   "group": "Cảm biến & đo lường",
+   "summary": "Cảm biến phát hiện hơi hữu cơ như formaldehyde, benzen, toluen, nối được Arduino và ESP32.",
+   "summaryNote": "Tự động thêm từ AliExpress: tìm theo từ khóa. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Cảm biến phát hiện hơi hữu cơ như formaldehyde, benzen, toluen, nối được Arduino và ESP32.",
+   "viecDung": "Dùng để báo không khí trong nhà có mùi sơn, keo, dung môi.",
+   "duAn": [
+    "Máy báo mùi sơn trong phòng mới",
+    "Quạt hút tự bật khi có hơi độc",
+    "Trạm đo không khí trong nhà"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "Module cảm biến khí VOC MS1100"
+    ],
+    "en": [
+     "MS1100 VOC Gas Sensor Module"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-30",
+     "evidence": "Bộ quét tìm thấy tại AliExpress: tìm theo từ khóa, lượt r20261230071951"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "AliExpress: tìm theo từ khóa: MS1100 VOC Gas Sensor Module",
+     "url": "https://www.aliexpress.com/item/1005012636209093.html",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.aliexpress.com/item/1005012636209093.html",
+     "title": "MS1100 VOC Gas Sensor Module",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-30"
+    }
+   ],
+   "scan": {
+    "runId": "r20261230071951",
+    "sourceId": "aliexpress-tu-khoa"
+   }
+  },
+  {
    "id": "sc-ms560702ba03-50-fd77",
    "kind": "component",
    "status": "published",
@@ -35654,6 +36998,87 @@
    }
   },
   {
+   "id": "sc-mui-han-mechanic-900m-t-fs-eed8",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Mũi hàn MECHANIC 900M-T-FS",
+   "nameEn": "Mũi hàn MECHANIC 900M-T-FS",
+   "codes": [
+    "900M-T-FS"
+   ],
+   "modelRefs": [
+    "MECHANIC 900M-T-FS"
+   ],
+   "brand": "MECHANIC",
+   "chip": "",
+   "topics": [
+    "Hàn & sửa chữa điện tử"
+   ],
+   "group": "Hàn & sửa chữa điện tử",
+   "summary": "Mũi hàn thay thế cho tay hàn dùng mũi loại 900M.",
+   "summaryNote": "Tự động thêm từ Icdayroi. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Mũi hàn thay thế cho tay hàn dùng mũi loại 900M.",
+   "viecDung": "Dùng để thay mũi cũ khi hàn linh kiện nhỏ.",
+   "duAn": [
+    "Hàn linh kiện dán",
+    "Sửa bo điện thoại",
+    "Câu dây trên bo mạch"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "115.000₫",
+   "keywords": {
+    "vi": [
+     "Mũi hàn MECHANIC 900M-T-FS"
+    ],
+    "en": [
+     "Mũi hàn MECHANIC 900M-T-FS"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-30",
+     "evidence": "Bộ quét tìm thấy tại Icdayroi, lượt r20261230071951"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "Icdayroi: Mũi hàn MECHANIC 900M-T-FS",
+     "url": "https://icdayroi.com/mui-han-mechanic-900m-t-fs",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://icdayroi.com/mui-han-mechanic-900m-t-fs",
+     "title": "Mũi hàn MECHANIC 900M-T-FS",
+     "fields": [
+      "tên",
+      "giá"
+     ],
+     "checkedAt": "2026-12-30"
+    }
+   ],
+   "scan": {
+    "runId": "r20261230071951",
+    "sourceId": "icdayroi"
+   }
+  },
+  {
    "id": "sc-n20-micro-metal-gear-motor-6v-1-150-096e",
    "kind": "component",
    "status": "published",
@@ -35728,6 +37153,85 @@
    "scan": {
     "runId": "r20261211150557",
     "sourceId": "dfrobot-new"
+   }
+  },
+  {
+   "id": "sc-nae12s20-c-29d0",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Module nguồn hạ áp Huawei NAE12S20-C 20A",
+   "nameEn": "NAE12S20-C",
+   "codes": [
+    "NAE12S20-C"
+   ],
+   "modelRefs": [],
+   "brand": "HUAWEI",
+   "chip": "",
+   "topics": [
+    "DC–DC hạ áp/tăng áp"
+   ],
+   "group": "DC–DC hạ áp/tăng áp",
+   "summary": "Module hạ áp dán bo, vào 3–14V, ra chỉnh 0.6–5.5V, tối đa 20A, cỡ 11×11×4 mm.",
+   "summaryNote": "Tự động thêm từ LCSC: tìm theo từ khóa. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Module hạ áp dán bo, vào 3–14V, ra chỉnh 0.6–5.5V, tối đa 20A, cỡ 11×11×4 mm.",
+   "viecDung": "Dùng cấp nguồn dòng lớn, áp thấp cho chip xử lý, FPGA.",
+   "duAn": [
+    "Nguồn 5V dòng lớn cho dây LED",
+    "Nguồn lõi cho bo FPGA",
+    "Nguồn cho cụm Raspberry Pi"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "từ $9.0647",
+   "keywords": {
+    "vi": [
+     "Module nguồn hạ áp Huawei NAE12S20-C 20A"
+    ],
+    "en": [
+     "NAE12S20-C"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-30",
+     "evidence": "Bộ quét tìm thấy tại LCSC: tìm theo từ khóa, lượt r20261230071951"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "LCSC: tìm theo từ khóa: NAE12S20-C",
+     "url": "https://www.lcsc.com/product-detail/Power-Modules_HUAWEI-NAE12S20-C_C5377571.html",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.lcsc.com/product-detail/Power-Modules_HUAWEI-NAE12S20-C_C5377571.html",
+     "title": "NAE12S20-C",
+     "fields": [
+      "tên",
+      "giá"
+     ],
+     "checkedAt": "2026-12-30"
+    }
+   ],
+   "scan": {
+    "runId": "r20261230071951",
+    "sourceId": "lcsc-tu-khoa"
    }
   },
   {
@@ -36989,6 +38493,88 @@
    }
   },
   {
+   "id": "sc-onsemi-microfc-60035-silicon-photomultiplier-sipm-5ef1",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Cảm biến quang SiPM onsemi MicroFC-60035",
+   "nameEn": "onsemi MicroFC-60035 silicon photomultiplier (SiPM)",
+   "codes": [
+    "MicroFC-60035"
+   ],
+   "modelRefs": [],
+   "brand": "onsemi",
+   "chip": "",
+   "topics": [
+    "Cảm biến & đo lường"
+   ],
+   "group": "Cảm biến & đo lường",
+   "summary": "Cảm biến ánh sáng cực yếu cỡ 6×6 mm. Trong bài, hai chiếc chạy ở 29V để đọc chớp sáng từ tấm nhấp nháy khi có hạt muon bay qua.",
+   "summaryNote": "Tự động thêm từ Hackaday: linh kiện trong bài. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Cảm biến ánh sáng cực yếu cỡ 6×6 mm. Trong bài, hai chiếc chạy ở 29V để đọc chớp sáng từ tấm nhấp nháy khi có hạt muon bay qua.",
+   "viecDung": "Dùng để bắt chớp sáng rất yếu, ví dụ trong máy dò tia vũ trụ hoặc phóng xạ.",
+   "duAn": [
+    "Máy dò hạt muon để bàn",
+    "Chuông reo khi có tia vũ trụ",
+    "Máy đếm bức xạ nền"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "Cảm biến quang SiPM onsemi MicroFC-60035"
+    ],
+    "en": [
+     "onsemi MicroFC-60035 silicon photomultiplier (SiPM)"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-30",
+     "evidence": "Bộ quét tìm thấy tại Hackaday: linh kiện trong bài, lượt r20261230071951"
+    },
+    "announcedAt": {
+     "date": "2026-12-29",
+     "sourceUrl": "https://hackaday.com/2026/12/29/a-muon-was-detected-to-ring-this-bell/",
+     "sourceLabel": "Hackaday: linh kiện trong bài"
+    }
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "project",
+     "label": "Hackaday: linh kiện trong bài: onsemi MicroFC-60035 silicon photomultiplier (SiPM)",
+     "url": "https://hackaday.com/2026/12/29/a-muon-was-detected-to-ring-this-bell/",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://hackaday.com/2026/12/29/a-muon-was-detected-to-ring-this-bell/",
+     "title": "onsemi MicroFC-60035 silicon photomultiplier (SiPM)",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-30"
+    }
+   ],
+   "scan": {
+    "runId": "r20261230071951",
+    "sourceId": "hackaday-linh-kien"
+   }
+  },
+  {
    "id": "sc-opendisplay-4-26-mono-7-3-color-epaper-kits-65d9",
    "kind": "component",
    "status": "published",
@@ -37302,6 +38888,163 @@
    "scan": {
     "runId": "r20261223071936",
     "sourceId": "waveshare-new"
+   }
+  },
+  {
+   "id": "sc-ov2640-camera-module-for-esp32-cam-2mp-24pin-0-5mm-66-222-de-6ce5",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Module camera OV2640 cho ESP32-CAM nhiều góc nhìn",
+   "nameEn": "OV2640 Camera Module for ESP32-CAM 2MP 24PIN 0.5MM (66-222 degree lens, 650nm/850nm)",
+   "codes": [],
+   "modelRefs": [
+    "OV2640",
+    "ESP32-CAM"
+   ],
+   "brand": "",
+   "chip": "",
+   "topics": [
+    "AI & thị giác máy"
+   ],
+   "group": "AI & thị giác máy",
+   "summary": "Camera 2MP OV2640 cáp 24 chân cho ESP32-CAM, có nhiều loại ống kính từ 66 đến 222 độ và loại nhìn đêm 850nm.",
+   "summaryNote": "Tự động thêm từ AliExpress: tìm theo từ khóa. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Camera 2MP OV2640 cáp 24 chân cho ESP32-CAM, có nhiều loại ống kính từ 66 đến 222 độ và loại nhìn đêm 850nm.",
+   "viecDung": "Dùng để thay camera hoặc đổi góc nhìn cho ESP32-CAM.",
+   "duAn": [
+    "Camera trông nhà góc rộng",
+    "Camera nhìn đêm",
+    "Camera quan sát tổ chim"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "Module camera OV2640 cho ESP32-CAM nhiều góc nhìn"
+    ],
+    "en": [
+     "OV2640 Camera Module for ESP32-CAM 2MP 24PIN 0.5MM (66-222 degree lens, 650nm/850nm)"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-30",
+     "evidence": "Bộ quét tìm thấy tại AliExpress: tìm theo từ khóa, lượt r20261230071951"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "AliExpress: tìm theo từ khóa: OV2640 Camera Module for ESP32-CAM 2MP 24PIN 0.5MM (66-222 degree lens, 650nm/850nm)",
+     "url": "https://www.aliexpress.com/item/1005003040149873.html",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.aliexpress.com/item/1005003040149873.html",
+     "title": "OV2640 Camera Module for ESP32-CAM 2MP 24PIN 0.5MM (66-222 degree lens, 650nm/850nm)",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-30"
+    }
+   ],
+   "scan": {
+    "runId": "r20261230071951",
+    "sourceId": "aliexpress-tu-khoa"
+   }
+  },
+  {
+   "id": "sc-ov5647-5mp-camera-module-for-raspberry-pi-130-160-degree-22p-70ac",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Module camera OV5647 5MP góc rộng cho Raspberry Pi",
+   "nameEn": "OV5647 5MP Camera Module for Raspberry Pi (130/160 degree, 22PIN)",
+   "codes": [],
+   "modelRefs": [
+    "OV5647"
+   ],
+   "brand": "",
+   "chip": "",
+   "topics": [
+    "AI & thị giác máy"
+   ],
+   "group": "AI & thị giác máy",
+   "summary": "Camera 5MP OV5647 cho Raspberry Pi 3, 4, 5 và Zero, ống kính góc rộng 130 hoặc 160 độ.",
+   "summaryNote": "Tự động thêm từ AliExpress: tìm theo từ khóa. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Camera 5MP OV5647 cho Raspberry Pi 3, 4, 5 và Zero, ống kính góc rộng 130 hoặc 160 độ.",
+   "viecDung": "Dùng để chụp ảnh, quay phim bằng Raspberry Pi.",
+   "duAn": [
+    "Camera giám sát",
+    "Camera theo dõi máy in 3D",
+    "Xe robot có hình ảnh"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "Module camera OV5647 5MP góc rộng cho Raspberry Pi"
+    ],
+    "en": [
+     "OV5647 5MP Camera Module for Raspberry Pi (130/160 degree, 22PIN)"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-30",
+     "evidence": "Bộ quét tìm thấy tại AliExpress: tìm theo từ khóa, lượt r20261230071951"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "AliExpress: tìm theo từ khóa: OV5647 5MP Camera Module for Raspberry Pi (130/160 degree, 22PIN)",
+     "url": "https://www.aliexpress.com/item/1005007619526615.html",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.aliexpress.com/item/1005007619526615.html",
+     "title": "OV5647 5MP Camera Module for Raspberry Pi (130/160 degree, 22PIN)",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-30"
+    }
+   ],
+   "scan": {
+    "runId": "r20261230071951",
+    "sourceId": "aliexpress-tu-khoa"
    }
   },
   {
@@ -41052,6 +42795,85 @@
    }
   },
   {
+   "id": "sc-rk3576-5589",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Bộ xử lý Rockchip RK3576",
+   "nameEn": "RK3576",
+   "codes": [
+    "RK3576"
+   ],
+   "modelRefs": [],
+   "brand": "Rockchip",
+   "chip": "",
+   "topics": [
+    "Vi điều khiển & board"
+   ],
+   "group": "Vi điều khiển & board",
+   "summary": "Bộ xử lý 8 nhân ARM (4 A72 và 4 A53) 2.2GHz, giải mã video 8K, vỏ dán 698 chân.",
+   "summaryNote": "Tự động thêm từ LCSC: tìm theo từ khóa. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Bộ xử lý 8 nhân ARM (4 A72 và 4 A53) 2.2GHz, giải mã video 8K, vỏ dán 698 chân.",
+   "viecDung": "Dùng làm chip chính cho máy tính nhúng; mạch nhiều lớp, khó tự hàn.",
+   "duAn": [
+    "Thiết kế máy tính nhúng",
+    "Hộp phát video",
+    "Thiết bị xử lý AI tại chỗ"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "từ $20.62",
+   "keywords": {
+    "vi": [
+     "Bộ xử lý Rockchip RK3576"
+    ],
+    "en": [
+     "RK3576"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-30",
+     "evidence": "Bộ quét tìm thấy tại LCSC: tìm theo từ khóa, lượt r20261230071951"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "LCSC: tìm theo từ khóa: RK3576",
+     "url": "https://www.lcsc.com/product-detail/C42388007.html",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.lcsc.com/product-detail/C42388007.html",
+     "title": "RK3576",
+     "fields": [
+      "tên",
+      "giá"
+     ],
+     "checkedAt": "2026-12-30"
+    }
+   ],
+   "scan": {
+    "runId": "r20261230071951",
+    "sourceId": "lcsc-tu-khoa"
+   }
+  },
+  {
    "id": "sc-rk3576-rk1828-edge-ai-development-kit-for-local-llm-bd81",
    "kind": "component",
    "status": "published",
@@ -41129,6 +42951,88 @@
    "scan": {
     "runId": "r20261211150557",
     "sourceId": "dfrobot-new"
+   }
+  },
+  {
+   "id": "sc-rohm-bd19001muf-c-small-engine-ecu-driver-ic-ffdd",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "IC driver ECU xe máy ROHM BD19001MUF-C",
+   "nameEn": "ROHM BD19001MUF-C small-engine ECU driver IC",
+   "codes": [
+    "BD19001MUF-C"
+   ],
+   "modelRefs": [],
+   "brand": "ROHM",
+   "chip": "",
+   "topics": [
+    "Bo mạch ô tô, xe máy & OBD"
+   ],
+   "group": "Bo mạch ô tô, xe máy & OBD",
+   "summary": "IC gộp mạch kích cổng, công tắc phía thấp, nguồn 5V và giao tiếp cảm biến cho hộp điều khiển động cơ nhỏ, đạt chuẩn ô tô AEC-Q100.",
+   "summaryNote": "Tự động thêm từ Electronics-Lab (RSS). Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "IC gộp mạch kích cổng, công tắc phía thấp, nguồn 5V và giao tiếp cảm biến cho hộp điều khiển động cơ nhỏ, đạt chuẩn ô tô AEC-Q100.",
+   "viecDung": "Dùng trong hộp điều khiển động cơ (ECU) của xe hai bánh, ba bánh.",
+   "duAn": [
+    "Nghiên cứu ECU xe máy",
+    "Bo điều khiển kim phun thử nghiệm",
+    "Mạch điều khiển động cơ xăng nhỏ"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "IC driver ECU xe máy ROHM BD19001MUF-C"
+    ],
+    "en": [
+     "ROHM BD19001MUF-C small-engine ECU driver IC"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-30",
+     "evidence": "Bộ quét tìm thấy tại Electronics-Lab (RSS), lượt r20261230071951"
+    },
+    "announcedAt": {
+     "date": "2026-12-28",
+     "sourceUrl": "https://www.electronics-lab.com/news/rohm-consolidates-small-engine-ecu-functions-in-one-driver-ic/",
+     "sourceLabel": "Electronics-Lab (RSS)"
+    }
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "project",
+     "label": "Electronics-Lab (RSS): ROHM BD19001MUF-C small-engine ECU driver IC",
+     "url": "https://www.electronics-lab.com/news/rohm-consolidates-small-engine-ecu-functions-in-one-driver-ic/",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.electronics-lab.com/news/rohm-consolidates-small-engine-ecu-functions-in-one-driver-ic/",
+     "title": "ROHM BD19001MUF-C small-engine ECU driver IC",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-30"
+    }
+   ],
+   "scan": {
+    "runId": "r20261230071951",
+    "sourceId": "electronics-lab"
    }
   },
   {
@@ -42095,6 +43999,176 @@
    }
   },
   {
+   "id": "sc-seeed-recomputer-rk3576-rk3588-ai-box-a95b",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Hộp máy tính AI Seeed reComputer RK3576 / RK3588",
+   "nameEn": "Seeed reComputer RK3576 / RK3588 AI box",
+   "codes": [
+    "100062096",
+    "100052518",
+    "100071234",
+    "100086238"
+   ],
+   "modelRefs": [
+    "RK3576",
+    "RK3588"
+   ],
+   "brand": "Seeed Studio",
+   "chip": "",
+   "topics": [
+    "AI & thị giác máy"
+   ],
+   "group": "AI & thị giác máy",
+   "summary": "Hộp máy tính nhỏ chip Rockchip có NPU 6 TOPS, RAM 4–16GB, mạng dây, Wi-Fi 6, khe M.2, nguồn 9–19V, cài sẵn Armbian.",
+   "summaryNote": "Tự động thêm từ Seeed Studio: sản phẩm mới. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Hộp máy tính nhỏ chip Rockchip có NPU 6 TOPS, RAM 4–16GB, mạng dây, Wi-Fi 6, khe M.2, nguồn 9–19V, cài sẵn Armbian.",
+   "viecDung": "Dùng để chạy AI tại chỗ: nhận diện hình ảnh, xử lý camera, làm máy chủ nhỏ.",
+   "duAn": [
+    "Camera đếm người",
+    "Đầu ghi camera có nhận diện vật",
+    "Máy chủ Home Assistant"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "từ $159 (RK3576-20), từ $279 (RK3588-30)",
+   "keywords": {
+    "vi": [
+     "Hộp máy tính AI Seeed reComputer RK3576 / RK3588"
+    ],
+    "en": [
+     "Seeed reComputer RK3576 / RK3588 AI box"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-30",
+     "evidence": "Bộ quét tìm thấy tại Seeed Studio: sản phẩm mới, lượt r20261230071951"
+    },
+    "announcedAt": {
+     "date": "2026-05-26",
+     "sourceUrl": "https://www.seeedstudio.com/blog/2026/05/26/introducing-recomputer-rk3576-rk3588-open-source-rockchip-ai-boxes-for-real-world-ai-development/",
+     "sourceLabel": "Seeed Studio: sản phẩm mới"
+    }
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "maker",
+     "label": "Seeed Studio: sản phẩm mới: Seeed reComputer RK3576 / RK3588 AI box",
+     "url": "https://www.seeedstudio.com/blog/2026/05/26/introducing-recomputer-rk3576-rk3588-open-source-rockchip-ai-boxes-for-real-world-ai-development/",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.seeedstudio.com/blog/2026/05/26/introducing-recomputer-rk3576-rk3588-open-source-rockchip-ai-boxes-for-real-world-ai-development/",
+     "title": "Seeed reComputer RK3576 / RK3588 AI box",
+     "fields": [
+      "tên",
+      "giá"
+     ],
+     "checkedAt": "2026-12-30"
+    }
+   ],
+   "scan": {
+    "runId": "r20261230071951",
+    "sourceId": "seeed-new"
+   }
+  },
+  {
+   "id": "sc-seeed-reterminal-d1001-esp32-p4-cc8f",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Màn hình điều khiển Seeed reTerminal D1001",
+   "nameEn": "Seeed reTerminal D1001 (ESP32-P4)",
+   "codes": [
+    "100058144"
+   ],
+   "modelRefs": [
+    "D1001",
+    "ESP32-P4"
+   ],
+   "brand": "Seeed Studio",
+   "chip": "",
+   "topics": [
+    "OLED, TFT, E-Ink & HMI"
+   ],
+   "group": "OLED, TFT, E-Ink & HMI",
+   "summary": "Màn cảm ứng 8 inch 800×1280 chip ESP32-P4, Wi-Fi 6 qua ESP32-C6, có camera, hai micro, loa, pin 2500 mAh và khe gắn 4G.",
+   "summaryNote": "Tự động thêm từ Seeed Studio: sản phẩm mới. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Màn cảm ứng 8 inch 800×1280 chip ESP32-P4, Wi-Fi 6 qua ESP32-C6, có camera, hai micro, loa, pin 2500 mAh và khe gắn 4G.",
+   "viecDung": "Dùng làm bảng điều khiển có hình, tiếng và camera.",
+   "duAn": [
+    "Chuông cửa có hình",
+    "Bảng điều khiển nhà thông minh",
+    "Khung hiện số liệu xưởng"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "Màn hình điều khiển Seeed reTerminal D1001"
+    ],
+    "en": [
+     "Seeed reTerminal D1001 (ESP32-P4)"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-30",
+     "evidence": "Bộ quét tìm thấy tại Seeed Studio: sản phẩm mới, lượt r20261230071951"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "maker",
+     "label": "Seeed Studio: sản phẩm mới: Seeed reTerminal D1001 (ESP32-P4)",
+     "url": "https://wiki.seeedstudio.com/getting_started_with_reterminal_d1001/",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://wiki.seeedstudio.com/getting_started_with_reterminal_d1001/",
+     "title": "Seeed reTerminal D1001 (ESP32-P4)",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-30"
+    }
+   ],
+   "scan": {
+    "runId": "r20261230071951",
+    "sourceId": "seeed-new"
+   }
+  },
+  {
    "id": "sc-seeed-reterminal-e-epaper-display-hmi-11cf",
    "kind": "component",
    "status": "published",
@@ -42876,6 +44950,87 @@
    }
   },
   {
+   "id": "sc-seeed-studio-xiao-nrf52840-sense-plus-9af3",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Bo Seeed XIAO nRF52840 Sense Plus",
+   "nameEn": "Seeed Studio XIAO nRF52840 Sense Plus",
+   "codes": [
+    "102010694"
+   ],
+   "modelRefs": [
+    "nRF52840"
+   ],
+   "brand": "Seeed Studio",
+   "chip": "",
+   "topics": [
+    "Vi điều khiển & board"
+   ],
+   "group": "Vi điều khiển & board",
+   "summary": "Bo Bluetooth cỡ 21 x 17.8 mm chip nRF52840, có sẵn cảm biến chuyển động 6 trục, micro, mạch sạc pin; ngủ sâu tốn 5 μA.",
+   "summaryNote": "Tự động thêm từ Seeed Studio: sản phẩm mới. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Bo Bluetooth cỡ 21 x 17.8 mm chip nRF52840, có sẵn cảm biến chuyển động 6 trục, micro, mạch sạc pin; ngủ sâu tốn 5 μA.",
+   "viecDung": "Dùng cho thiết bị đeo và cảm biến Bluetooth chạy pin.",
+   "duAn": [
+    "Vòng tay nhận cử chỉ",
+    "Cảm biến rung máy móc",
+    "Nút bấm Bluetooth ra lệnh giọng nói"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "$16.40",
+   "keywords": {
+    "vi": [
+     "Bo Seeed XIAO nRF52840 Sense Plus"
+    ],
+    "en": [
+     "Seeed Studio XIAO nRF52840 Sense Plus"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-30",
+     "evidence": "Bộ quét tìm thấy tại Seeed Studio: sản phẩm mới, lượt r20261230071951"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "maker",
+     "label": "Seeed Studio: sản phẩm mới: Seeed Studio XIAO nRF52840 Sense Plus",
+     "url": "https://www.seeedstudio.com/Seeed-Studio-XIAO-nRF52840-Sense-Plus-p-6360.html",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.seeedstudio.com/Seeed-Studio-XIAO-nRF52840-Sense-Plus-p-6360.html",
+     "title": "Seeed Studio XIAO nRF52840 Sense Plus",
+     "fields": [
+      "tên",
+      "giá"
+     ],
+     "checkedAt": "2026-12-30"
+    }
+   ],
+   "scan": {
+    "runId": "r20261230071951",
+    "sourceId": "seeed-new"
+   }
+  },
+  {
    "id": "sc-seeed-studio-xiao-rp2040-plus-412e",
    "kind": "component",
    "status": "published",
@@ -43266,6 +45421,86 @@
    "scan": {
     "runId": "r20261216071739",
     "sourceId": "lcsc-tu-khoa"
+   }
+  },
+  {
+   "id": "sc-sensecap-meshtracker-x1-abbc",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Thiết bị định vị SenseCAP MeshTracker X1",
+   "nameEn": "SenseCAP MeshTracker X1",
+   "codes": [],
+   "modelRefs": [],
+   "brand": "Seeed Studio",
+   "chip": "",
+   "topics": [
+    "RF, LoRa, Zigbee & anten"
+   ],
+   "group": "RF, LoRa, Zigbee & anten",
+   "summary": "Máy định vị nhỏ chạy Meshtastic, LoRa LR2021, GPS hai băng tần, đo áp suất, vỏ chống nước IP66, pin 1100mAh dùng tới 5 ngày.",
+   "summaryNote": "Tự động thêm từ Seeed Studio: sản phẩm mới. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Máy định vị nhỏ chạy Meshtastic, LoRa LR2021, GPS hai băng tần, đo áp suất, vỏ chống nước IP66, pin 1100mAh dùng tới 5 ngày.",
+   "viecDung": "Dùng để nhắn tin và chia sẻ vị trí khi không có sóng điện thoại.",
+   "duAn": [
+    "Theo dõi nhóm đi rừng",
+    "Mạng liên lạc Meshtastic trong xóm",
+    "Định vị xe, thuyền"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "Thiết bị định vị SenseCAP MeshTracker X1"
+    ],
+    "en": [
+     "SenseCAP MeshTracker X1"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-30",
+     "evidence": "Bộ quét tìm thấy tại Seeed Studio: sản phẩm mới, lượt r20261230071951"
+    },
+    "announcedAt": {
+     "date": "2026-07-23",
+     "sourceUrl": "https://www.seeedstudio.com/blog/2026/07/23/introducing-sensecap-meshtracker-x1/",
+     "sourceLabel": "Seeed Studio: sản phẩm mới"
+    }
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "maker",
+     "label": "Seeed Studio: sản phẩm mới: SenseCAP MeshTracker X1",
+     "url": "https://www.seeedstudio.com/blog/2026/07/23/introducing-sensecap-meshtracker-x1/",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.seeedstudio.com/blog/2026/07/23/introducing-sensecap-meshtracker-x1/",
+     "title": "SenseCAP MeshTracker X1",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-30"
+    }
+   ],
+   "scan": {
+    "runId": "r20261230071951",
+    "sourceId": "seeed-new"
    }
   },
   {
@@ -44464,6 +46699,85 @@
    "scan": {
     "runId": "r20261219071939",
     "sourceId": "cnx-software"
+   }
+  },
+  {
+   "id": "sc-sonocotta-hifi-esp32-plus-be8a",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Bo phát nhạc Sonocotta HiFi ESP32 Plus",
+   "nameEn": "Sonocotta HiFi ESP32 Plus",
+   "codes": [],
+   "modelRefs": [
+    "ESP32"
+   ],
+   "brand": "Sonocotta",
+   "chip": "",
+   "topics": [
+    "Mạch âm thanh, DAC & DSP"
+   ],
+   "group": "Mạch âm thanh, DAC & DSP",
+   "summary": "Bo phát nhạc qua mạng dùng ESP32 hoặc ESP32-S3 với DAC PCM5122 32 bit. Ngõ ra tín hiệu 2.1V, cần ampli hoặc loa có sẵn công suất.",
+   "summaryNote": "Tự động thêm từ Tindie: module cộng đồng. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Bo phát nhạc qua mạng dùng ESP32 hoặc ESP32-S3 với DAC PCM5122 32 bit. Ngõ ra tín hiệu 2.1V, cần ampli hoặc loa có sẵn công suất.",
+   "viecDung": "Dùng để biến dàn âm thanh cũ thành loa Wi-Fi, AirPlay, nghe nhạc nhiều phòng.",
+   "duAn": [
+    "Đầu phát nhạc Wi-Fi cho ampli cũ",
+    "Hệ thống nhạc nhiều phòng",
+    "Loa thông báo cho Home Assistant"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "$24.00",
+   "keywords": {
+    "vi": [
+     "Bo phát nhạc Sonocotta HiFi ESP32 Plus"
+    ],
+    "en": [
+     "Sonocotta HiFi ESP32 Plus"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-30",
+     "evidence": "Bộ quét tìm thấy tại Tindie: module cộng đồng, lượt r20261230071951"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "Tindie: module cộng đồng: Sonocotta HiFi ESP32 Plus",
+     "url": "https://www.tindie.com/products/sonocotta/hifi-esp32-plus/",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.tindie.com/products/sonocotta/hifi-esp32-plus/",
+     "title": "Sonocotta HiFi ESP32 Plus",
+     "fields": [
+      "tên",
+      "giá"
+     ],
+     "checkedAt": "2026-12-30"
+    }
+   ],
+   "scan": {
+    "runId": "r20261230071951",
+    "sourceId": "tindie"
    }
   },
   {
@@ -46194,6 +48508,85 @@
    "scan": {
     "runId": "r20261216071739",
     "sourceId": "lcsc-tu-khoa"
+   }
+  },
+  {
+   "id": "sc-step-motor-nema-17-size-42-x-40mm-cce1",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Động cơ bước NEMA 17 42x40mm",
+   "nameEn": "Step motor NEMA 17 size 42 x 40mm",
+   "codes": [],
+   "modelRefs": [
+    "NEMA 17"
+   ],
+   "brand": "",
+   "chip": "",
+   "topics": [
+    "Driver động cơ bước"
+   ],
+   "group": "Driver động cơ bước",
+   "summary": "Động cơ bước mặt 42mm, thân dài 40mm, 1.6A, lực 0.45Nm, 1.8° mỗi bước, trục 5mm, kèm dây 1m.",
+   "summaryNote": "Tự động thêm từ Icdayroi. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Động cơ bước mặt 42mm, thân dài 40mm, 1.6A, lực 0.45Nm, 1.8° mỗi bước, trục 5mm, kèm dây 1m.",
+   "viecDung": "Dùng cho máy cần quay chính xác từng góc như máy in 3D, CNC.",
+   "duAn": [
+    "Máy in 3D tự ráp",
+    "Máy khắc CNC mini",
+    "Máy cấp phôi tự động"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "179.000₫",
+   "keywords": {
+    "vi": [
+     "Động cơ bước NEMA 17 42x40mm"
+    ],
+    "en": [
+     "Step motor NEMA 17 size 42 x 40mm"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-30",
+     "evidence": "Bộ quét tìm thấy tại Icdayroi, lượt r20261230071951"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "Icdayroi: Step motor NEMA 17 size 42 x 40mm",
+     "url": "https://icdayroi.com/step-motor-nema-17-size-42-x-40mm-dong-co-buoc",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://icdayroi.com/step-motor-nema-17-size-42-x-40mm-dong-co-buoc",
+     "title": "Step motor NEMA 17 size 42 x 40mm",
+     "fields": [
+      "tên",
+      "giá"
+     ],
+     "checkedAt": "2026-12-30"
+    }
+   ],
+   "scan": {
+    "runId": "r20261230071951",
+    "sourceId": "icdayroi"
    }
   },
   {
@@ -48410,6 +50803,87 @@
    ],
    "scan": {
     "runId": "r20261219071939",
+    "sourceId": "lcsc-tu-khoa"
+   }
+  },
+  {
+   "id": "sc-tmc2240atj-t-fb91",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "IC driver động cơ bước TMC2240",
+   "nameEn": "TMC2240ATJ+T",
+   "codes": [
+    "TMC2240ATJ+T"
+   ],
+   "modelRefs": [
+    "TMC2240ATJ"
+   ],
+   "brand": "ADI/TRINAMIC",
+   "chip": "",
+   "topics": [
+    "Driver động cơ bước"
+   ],
+   "group": "Driver động cơ bước",
+   "summary": "IC điều khiển động cơ bước 4.5–36V, dòng tới 3A, chia 256 vi bước, giao tiếp STEP/DIR, SPI, UART.",
+   "summaryNote": "Tự động thêm từ LCSC: tìm theo từ khóa. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "IC điều khiển động cơ bước 4.5–36V, dòng tới 3A, chia 256 vi bước, giao tiếp STEP/DIR, SPI, UART.",
+   "viecDung": "Dùng làm driver động cơ bước chạy êm cho máy in 3D, CNC.",
+   "duAn": [
+    "Nâng cấp driver máy in 3D",
+    "Máy CNC mini",
+    "Trượt camera chạy êm"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "từ $3.9601",
+   "keywords": {
+    "vi": [
+     "IC driver động cơ bước TMC2240"
+    ],
+    "en": [
+     "TMC2240ATJ+T"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-30",
+     "evidence": "Bộ quét tìm thấy tại LCSC: tìm theo từ khóa, lượt r20261230071951"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "LCSC: tìm theo từ khóa: TMC2240ATJ+T",
+     "url": "https://www.lcsc.com/product-detail/C7429724.html",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.lcsc.com/product-detail/C7429724.html",
+     "title": "TMC2240ATJ+T",
+     "fields": [
+      "tên",
+      "giá"
+     ],
+     "checkedAt": "2026-12-30"
+    }
+   ],
+   "scan": {
+    "runId": "r20261230071951",
     "sourceId": "lcsc-tu-khoa"
    }
   },
@@ -51496,6 +53970,89 @@
    }
   },
   {
+   "id": "sc-viewe-desknob-smart-rotary-knob-esp32-s31-b636",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Núm xoay thông minh VIEWE DeskNob",
+   "nameEn": "VIEWE DeskNob smart rotary knob (ESP32-S31)",
+   "codes": [],
+   "modelRefs": [
+    "ESP32-S31"
+   ],
+   "brand": "VIEWE",
+   "chip": "",
+   "topics": [
+    "OLED, TFT, E-Ink & HMI"
+   ],
+   "group": "OLED, TFT, E-Ink & HMI",
+   "summary": "Núm xoay chạy pin 750 mAh có màn tròn cảm ứng 2.1 inch, chip ESP32-S31, Wi-Fi 6, Bluetooth 5.4 và Zigbee/Thread.",
+   "summaryNote": "Tự động thêm từ CNX Software (RSS). Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Núm xoay chạy pin 750 mAh có màn tròn cảm ứng 2.1 inch, chip ESP32-S31, Wi-Fi 6, Bluetooth 5.4 và Zigbee/Thread.",
+   "viecDung": "Dùng làm núm chỉnh để bàn, lập trình được theo ý.",
+   "duAn": [
+    "Núm chỉnh âm lượng máy tính",
+    "Núm chỉnh độ sáng đèn thông minh",
+    "Bộ hẹn giờ để bàn"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "$49.99 - $58.99",
+   "keywords": {
+    "vi": [
+     "Núm xoay thông minh VIEWE DeskNob"
+    ],
+    "en": [
+     "VIEWE DeskNob smart rotary knob (ESP32-S31)"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-30",
+     "evidence": "Bộ quét tìm thấy tại CNX Software (RSS), lượt r20261230071951"
+    },
+    "announcedAt": {
+     "date": "2026-12-26",
+     "sourceUrl": "https://www.cnx-software.com/2026/12/26/viewe-desknob-a-50-esp32-s31-smart-rotary-knob-with-a-2-1-inch-touchscreen-wi-fi-6-zigbee-and-thread/",
+     "sourceLabel": "CNX Software (RSS)"
+    }
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "project",
+     "label": "CNX Software (RSS): VIEWE DeskNob smart rotary knob (ESP32-S31)",
+     "url": "https://www.cnx-software.com/2026/12/26/viewe-desknob-a-50-esp32-s31-smart-rotary-knob-with-a-2-1-inch-touchscreen-wi-fi-6-zigbee-and-thread/",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.cnx-software.com/2026/12/26/viewe-desknob-a-50-esp32-s31-smart-rotary-knob-with-a-2-1-inch-touchscreen-wi-fi-6-zigbee-and-thread/",
+     "title": "VIEWE DeskNob smart rotary knob (ESP32-S31)",
+     "fields": [
+      "tên",
+      "giá"
+     ],
+     "checkedAt": "2026-12-30"
+    }
+   ],
+   "scan": {
+    "runId": "r20261230071951",
+    "sourceId": "cnx-software"
+   }
+  },
+  {
    "id": "sc-w-fl-to-w-fl-rf-jumper-cable-3-cm-long-wfl-mhf3-ipex3-fc2e",
    "kind": "component",
    "status": "published",
@@ -52153,6 +54710,91 @@
    }
   },
   {
+   "id": "sc-wireless-tag-wt32s31-86s-smart-home-panel-esp32-s31-58a7",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Bảng điều khiển nhà thông minh WT32S31-86S",
+   "nameEn": "Wireless-Tag WT32S31-86S smart home panel (ESP32-S31)",
+   "codes": [
+    "WT32S31-86S"
+   ],
+   "modelRefs": [
+    "ESP32-S31"
+   ],
+   "brand": "Wireless-Tag",
+   "chip": "",
+   "topics": [
+    "OLED, TFT, E-Ink & HMI"
+   ],
+   "group": "OLED, TFT, E-Ink & HMI",
+   "summary": "Bảng gắn tường cỡ 86, chip ESP32-S31, màn cảm ứng 3.95 inch 480×480, có Wi-Fi 6, Zigbee/Thread, mạng dây 100Mbps và RS485. Cấp nguồn qua dây mạng (PoE) cần bo mở rộng.",
+   "summaryNote": "Tự động thêm từ CNX Software (RSS). Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Bảng gắn tường cỡ 86, chip ESP32-S31, màn cảm ứng 3.95 inch 480×480, có Wi-Fi 6, Zigbee/Thread, mạng dây 100Mbps và RS485. Cấp nguồn qua dây mạng (PoE) cần bo mở rộng.",
+   "viecDung": "Dùng làm bảng điều khiển đèn, rèm, máy lạnh gắn trên tường.",
+   "duAn": [
+    "Công tắc cảm ứng cho Home Assistant",
+    "Bảng hiện nhiệt độ, độ ẩm từng phòng",
+    "Màn điều khiển thiết bị RS485"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "$45 (kèm mạch nạp)",
+   "keywords": {
+    "vi": [
+     "Bảng điều khiển nhà thông minh WT32S31-86S"
+    ],
+    "en": [
+     "Wireless-Tag WT32S31-86S smart home panel (ESP32-S31)"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-30",
+     "evidence": "Bộ quét tìm thấy tại CNX Software (RSS), lượt r20261230071951"
+    },
+    "announcedAt": {
+     "date": "2026-12-29",
+     "sourceUrl": "https://www.cnx-software.com/2026/12/29/wireless-tag-wt32s31-86s-an-86-type-smart-home-control-panel-with-esp32-s31-3-95-inch-touchscreen-poe-and-rs485/",
+     "sourceLabel": "CNX Software (RSS)"
+    }
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "project",
+     "label": "CNX Software (RSS): Wireless-Tag WT32S31-86S smart home panel (ESP32-S31)",
+     "url": "https://www.cnx-software.com/2026/12/29/wireless-tag-wt32s31-86s-an-86-type-smart-home-control-panel-with-esp32-s31-3-95-inch-touchscreen-poe-and-rs485/",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.cnx-software.com/2026/12/29/wireless-tag-wt32s31-86s-an-86-type-smart-home-control-panel-with-esp32-s31-3-95-inch-touchscreen-poe-and-rs485/",
+     "title": "Wireless-Tag WT32S31-86S smart home panel (ESP32-S31)",
+     "fields": [
+      "tên",
+      "giá"
+     ],
+     "checkedAt": "2026-12-30"
+    }
+   ],
+   "scan": {
+    "runId": "r20261230071951",
+    "sourceId": "cnx-software"
+   }
+  },
+  {
    "id": "sc-wondermca-network-edition-rp2350-wi-fi-5c2e",
    "kind": "component",
    "status": "published",
@@ -52784,6 +55426,84 @@
    "scan": {
     "runId": "r20261212071753",
     "sourceId": "seeed-new"
+   }
+  },
+  {
+   "id": "sc-xl6019-automatic-step-up-step-down-dc-dc-converter-20w-5-32v-e31a",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Mạch tăng hạ áp tự động XL6019 20W",
+   "nameEn": "XL6019 Automatic Step-Up Step-Down DC-DC Converter 20W 5-32V to 1.3-35V",
+   "codes": [],
+   "modelRefs": [
+    "XL6019"
+   ],
+   "brand": "",
+   "chip": "",
+   "topics": [
+    "DC–DC hạ áp/tăng áp"
+   ],
+   "group": "DC–DC hạ áp/tăng áp",
+   "summary": "Mạch tự tăng hoặc hạ áp, vào 5–32V, ra chỉnh 1.3–35V, công suất 20W, bản nâng cấp của XL6009.",
+   "summaryNote": "Tự động thêm từ AliExpress: tìm theo từ khóa. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Mạch tự tăng hoặc hạ áp, vào 5–32V, ra chỉnh 1.3–35V, công suất 20W, bản nâng cấp của XL6009.",
+   "viecDung": "Dùng khi áp vào lúc cao lúc thấp hơn áp cần ra, ví dụ chạy pin hoặc tấm pin mặt trời.",
+   "duAn": [
+    "Nguồn 12V ổn định từ pin",
+    "Nguồn cho đèn LED trên xe",
+    "Nguồn ra ổn định từ tấm pin mặt trời"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "Mạch tăng hạ áp tự động XL6019 20W"
+    ],
+    "en": [
+     "XL6019 Automatic Step-Up Step-Down DC-DC Converter 20W 5-32V to 1.3-35V"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2026-12-30",
+     "evidence": "Bộ quét tìm thấy tại AliExpress: tìm theo từ khóa, lượt r20261230071951"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "AliExpress: tìm theo từ khóa: XL6019 Automatic Step-Up Step-Down DC-DC Converter 20W 5-32V to 1.3-35V",
+     "url": "https://www.aliexpress.com/item/32788804655.html",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.aliexpress.com/item/32788804655.html",
+     "title": "XL6019 Automatic Step-Up Step-Down DC-DC Converter 20W 5-32V to 1.3-35V",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2026-12-30"
+    }
+   ],
+   "scan": {
+    "runId": "r20261230071951",
+    "sourceId": "aliexpress-tu-khoa"
    }
   },
   {
