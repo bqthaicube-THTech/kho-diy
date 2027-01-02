@@ -1,5 +1,5 @@
 {
- "exportedAt": "2026-12-30T07:26:14.199Z",
+ "exportedAt": "2027-01-02T07:26:58.942Z",
  "items": [
   {
    "brand": "Arduino",
@@ -2769,6 +2769,85 @@
    "scan": {
     "runId": "r20261212071753",
     "sourceId": "adafruit-new"
+   }
+  },
+  {
+   "id": "sc-38pin-esp32-breakout-board-for-esp32-development-board-gpio--fccd",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Đế mở rộng chân cho bo ESP32 38 chân",
+   "nameEn": "38Pin ESP32 Breakout Board for ESP32 Development Board (GPIO 1 into 2)",
+   "codes": [],
+   "modelRefs": [
+    "ESP32",
+    "GPIO 1"
+   ],
+   "brand": "",
+   "chip": "",
+   "topics": [
+    "Mạch chức năng & PCB"
+   ],
+   "group": "Mạch chức năng & PCB",
+   "summary": "Đế cắm bo ESP32 38 chân, chia mỗi chân GPIO thành hai chỗ nối.",
+   "summaryNote": "Tự động thêm từ AliExpress: tìm theo từ khóa. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Đế cắm bo ESP32 38 chân, chia mỗi chân GPIO thành hai chỗ nối.",
+   "viecDung": "Dùng để nối dây cảm biến vào ESP32 gọn và chắc hơn.",
+   "duAn": [
+    "Bảng thử nghiệm cảm biến",
+    "Hộp điều khiển tưới cây",
+    "Mạch nhà thông minh gắn dây rời"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "Đế mở rộng chân cho bo ESP32 38 chân"
+    ],
+    "en": [
+     "38Pin ESP32 Breakout Board for ESP32 Development Board (GPIO 1 into 2)"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2027-01-02",
+     "evidence": "Bộ quét tìm thấy tại AliExpress: tìm theo từ khóa, lượt r20270102071946"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "AliExpress: tìm theo từ khóa: 38Pin ESP32 Breakout Board for ESP32 Development Board (GPIO 1 into 2)",
+     "url": "https://www.aliexpress.com/item/1005004365502115.html",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.aliexpress.com/item/1005004365502115.html",
+     "title": "38Pin ESP32 Breakout Board for ESP32 Development Board (GPIO 1 into 2)",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2027-01-02"
+    }
+   ],
+   "scan": {
+    "runId": "r20270102071946",
+    "sourceId": "aliexpress-tu-khoa"
    }
   },
   {
@@ -13116,6 +13195,91 @@
    }
   },
   {
+   "id": "sc-camthink-ek410-color-e-paper-display-esp32-c61-2944",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Màn hình giấy điện tử màu CamThink EK410 7.09 inch",
+   "nameEn": "CamThink EK410 color e-paper display (ESP32-C61)",
+   "codes": [
+    "EK410"
+   ],
+   "modelRefs": [
+    "ESP32-C61"
+   ],
+   "brand": "CamThink",
+   "chip": "",
+   "topics": [
+    "OLED, TFT, E-Ink & HMI"
+   ],
+   "group": "OLED, TFT, E-Ink & HMI",
+   "summary": "Màn hình giấy điện tử 6 màu 1600x1200 chạy ESP32-C61, có Wi-Fi 6, khe microSD và pin 5000mAh. Hãng ghi dùng tới 6 tháng nếu đổi hình mỗi ngày một lần; mỗi lần đổi hình mất khoảng 30 giây.",
+   "summaryNote": "Tự động thêm từ CNX Software (RSS). Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Màn hình giấy điện tử 6 màu 1600x1200 chạy ESP32-C61, có Wi-Fi 6, khe microSD và pin 5000mAh. Hãng ghi dùng tới 6 tháng nếu đổi hình mỗi ngày một lần; mỗi lần đổi hình mất khoảng 30 giây.",
+   "viecDung": "Dùng để hiện ảnh hoặc thông tin ít thay đổi mà không cần dây nguồn.",
+   "duAn": [
+    "Khung ảnh không dây",
+    "Bảng lịch và thời tiết để bàn",
+    "Bảng thực đơn cho quán"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "$139 (khuyến mại đến 7/1), giá thường $188",
+   "keywords": {
+    "vi": [
+     "Màn hình giấy điện tử màu CamThink EK410 7.09 inch"
+    ],
+    "en": [
+     "CamThink EK410 color e-paper display (ESP32-C61)"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2027-01-02",
+     "evidence": "Bộ quét tìm thấy tại CNX Software (RSS), lượt r20270102071946"
+    },
+    "announcedAt": {
+     "date": "2026-12-31",
+     "sourceUrl": "https://www.cnx-software.com/2026/12/31/camthink-ek410-a-fully-integrated-esp32-c61-based-7-09-inch-color-e-paper-display/",
+     "sourceLabel": "CNX Software (RSS)"
+    }
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "project",
+     "label": "CNX Software (RSS): CamThink EK410 color e-paper display (ESP32-C61)",
+     "url": "https://www.cnx-software.com/2026/12/31/camthink-ek410-a-fully-integrated-esp32-c61-based-7-09-inch-color-e-paper-display/",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.cnx-software.com/2026/12/31/camthink-ek410-a-fully-integrated-esp32-c61-based-7-09-inch-color-e-paper-display/",
+     "title": "CamThink EK410 color e-paper display (ESP32-C61)",
+     "fields": [
+      "tên",
+      "giá"
+     ],
+     "checkedAt": "2027-01-02"
+    }
+   ],
+   "scan": {
+    "runId": "r20270102071946",
+    "sourceId": "cnx-software"
+   }
+  },
+  {
    "id": "sc-camthink-neoeyes-ne301-ne302-edge-ai-camera-7db8",
    "kind": "component",
    "status": "published",
@@ -15654,6 +15818,84 @@
    }
   },
   {
+   "id": "sc-dc-dc-5v-to-3-3v-9v-12v-24v-step-up-down-converter-module-53b4",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Mạch đổi nguồn 5V ra 3.3V, 9V, 12V, 24V",
+   "nameEn": "DC-DC 5V to 3.3V 9V 12V 24V Step Up Down Converter Module",
+   "codes": [],
+   "modelRefs": [
+    "DC 5V"
+   ],
+   "brand": "",
+   "chip": "",
+   "topics": [
+    "DC–DC hạ áp/tăng áp"
+   ],
+   "group": "DC–DC hạ áp/tăng áp",
+   "summary": "Mạch đổi điện 5V thành 3.3V, 9V, 12V hoặc 24V.",
+   "summaryNote": "Tự động thêm từ AliExpress: tìm theo từ khóa. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Mạch đổi điện 5V thành 3.3V, 9V, 12V hoặc 24V.",
+   "viecDung": "Dùng lấy điện áp khác từ nguồn 5V. Kiểm tra dòng tải trên trang bán trước khi dùng.",
+   "duAn": [
+    "Chạy quạt 12V nhỏ từ nguồn 5V",
+    "Cấp 9V cho mạch âm thanh nhỏ",
+    "Cấp 3.3V cho cảm biến"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "Mạch đổi nguồn 5V ra 3.3V, 9V, 12V, 24V"
+    ],
+    "en": [
+     "DC-DC 5V to 3.3V 9V 12V 24V Step Up Down Converter Module"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2027-01-02",
+     "evidence": "Bộ quét tìm thấy tại AliExpress: tìm theo từ khóa, lượt r20270102071946"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "AliExpress: tìm theo từ khóa: DC-DC 5V to 3.3V 9V 12V 24V Step Up Down Converter Module",
+     "url": "https://www.aliexpress.com/item/1005010562054158.html",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.aliexpress.com/item/1005010562054158.html",
+     "title": "DC-DC 5V to 3.3V 9V 12V 24V Step Up Down Converter Module",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2027-01-02"
+    }
+   ],
+   "scan": {
+    "runId": "r20270102071946",
+    "sourceId": "aliexpress-tu-khoa"
+   }
+  },
+  {
    "id": "sc-dc-dc-auto-boost-buck-converter-module-2-5-15v-to-3-3-4-2-5--41e5",
    "kind": "component",
    "status": "published",
@@ -17949,6 +18191,87 @@
    }
   },
   {
+   "id": "sc-e3x-zd11-cam-bien-soi-quang-ngo-ra-npn-12-24vdc-2f03",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Bộ cảm biến sợi quang Omron E3X-ZD11",
+   "nameEn": "E3X-ZD11 Cảm Biến Sợi Quang Ngõ Ra NPN 12~24VDC",
+   "codes": [
+    "E3X-ZD11"
+   ],
+   "modelRefs": [
+    "E3X-ZD11 C",
+    "NPN 12"
+   ],
+   "brand": "Omron",
+   "chip": "",
+   "topics": [
+    "Cảm biến & đo lường"
+   ],
+   "group": "Cảm biến & đo lường",
+   "summary": "Bộ cảm biến dùng sợi quang để nhận biết vật, ngõ ra NPN, nguồn 12–24VDC.",
+   "summaryNote": "Tự động thêm từ ThegioiIC. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Bộ cảm biến dùng sợi quang để nhận biết vật, ngõ ra NPN, nguồn 12–24VDC.",
+   "viecDung": "Dùng phát hiện vật nhỏ ở chỗ hẹp trên máy; cần lắp thêm đầu sợi quang phù hợp.",
+   "duAn": [
+    "Đếm sản phẩm trên băng chuyền",
+    "Báo hết phôi cho máy tự động",
+    "Nhận biết chi tiết nhỏ khi lắp ráp"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "Bộ cảm biến sợi quang Omron E3X-ZD11"
+    ],
+    "en": [
+     "E3X-ZD11 Cảm Biến Sợi Quang Ngõ Ra NPN 12~24VDC"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2027-01-02",
+     "evidence": "Bộ quét tìm thấy tại ThegioiIC, lượt r20270102071946"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "ThegioiIC: E3X-ZD11 Cảm Biến Sợi Quang Ngõ Ra NPN 12~24VDC",
+     "url": "https://www.thegioiic.com/e3x-zd11-cam-bien-soi-quang-ngo-ra-npn-12-24vdc",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.thegioiic.com/e3x-zd11-cam-bien-soi-quang-ngo-ra-npn-12-24vdc",
+     "title": "E3X-ZD11 Cảm Biến Sợi Quang Ngõ Ra NPN 12~24VDC",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2027-01-02"
+    }
+   ],
+   "scan": {
+    "runId": "r20270102071946",
+    "sourceId": "thegioiic"
+   }
+  },
+  {
    "id": "sc-e80-400m-900m2212s-lr2021-lora-dual-band-module-from-ebyte-5730",
    "kind": "component",
    "status": "published",
@@ -18109,6 +18432,85 @@
    "scan": {
     "runId": "r20261211150557",
     "sourceId": "cnx-software"
+   }
+  },
+  {
+   "id": "sc-egbo-esp32-s3-n16r8-wifi-bluetooth-ble-5-0-mesh-development--88c7",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Bo phát triển EGBO ESP32-S3-N16R8",
+   "nameEn": "EGBO ESP32-S3-N16R8 WiFi Bluetooth BLE 5.0 Mesh Development Board",
+   "codes": [],
+   "modelRefs": [
+    "ESP32-S3-N16R8",
+    "BLE 5"
+   ],
+   "brand": "EGBO",
+   "chip": "",
+   "topics": [
+    "Vi điều khiển & board"
+   ],
+   "group": "Vi điều khiển & board",
+   "summary": "Bo ESP32-S3 bản N16R8 có Wi-Fi và Bluetooth BLE 5.0.",
+   "summaryNote": "Tự động thêm từ AliExpress: tìm theo từ khóa. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Bo ESP32-S3 bản N16R8 có Wi-Fi và Bluetooth BLE 5.0.",
+   "viecDung": "Dùng làm bộ não cho thiết bị nối mạng, màn hình hoặc âm thanh.",
+   "duAn": [
+    "Bảng điều khiển có màn hình",
+    "Loa Wi-Fi tự làm",
+    "Trạm đo thời tiết"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "Bo phát triển EGBO ESP32-S3-N16R8"
+    ],
+    "en": [
+     "EGBO ESP32-S3-N16R8 WiFi Bluetooth BLE 5.0 Mesh Development Board"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2027-01-02",
+     "evidence": "Bộ quét tìm thấy tại AliExpress: tìm theo từ khóa, lượt r20270102071946"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "AliExpress: tìm theo từ khóa: EGBO ESP32-S3-N16R8 WiFi Bluetooth BLE 5.0 Mesh Development Board",
+     "url": "https://www.aliexpress.com/item/1005006002965361.html",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.aliexpress.com/item/1005006002965361.html",
+     "title": "EGBO ESP32-S3-N16R8 WiFi Bluetooth BLE 5.0 Mesh Development Board",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2027-01-02"
+    }
+   ],
+   "scan": {
+    "runId": "r20270102071946",
+    "sourceId": "aliexpress-tu-khoa"
    }
   },
   {
@@ -19062,6 +19464,86 @@
    "scan": {
     "runId": "r20261223071936",
     "sourceId": "tindie"
+   }
+  },
+  {
+   "id": "sc-esp32-expansion-board-30p-devkit-v1-esp32s-shield-c1b5",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Đế mở rộng ESP32 DEVKIT V1 30 chân",
+   "nameEn": "ESP32 Expansion Board 30P DEVKIT V1 (ESP32S Shield)",
+   "codes": [],
+   "modelRefs": [
+    "ESP32",
+    "Board 30P",
+    "ESP32S"
+   ],
+   "brand": "",
+   "chip": "",
+   "topics": [
+    "Mạch chức năng & PCB"
+   ],
+   "group": "Mạch chức năng & PCB",
+   "summary": "Đế mở rộng kèm phần cấp nguồn cho bo ESP32 DEVKIT V1 loại 30 chân.",
+   "summaryNote": "Tự động thêm từ AliExpress: tìm theo từ khóa. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Đế mở rộng kèm phần cấp nguồn cho bo ESP32 DEVKIT V1 loại 30 chân.",
+   "viecDung": "Dùng để cấp nguồn và nối cảm biến, servo vào ESP32 dễ hơn.",
+   "duAn": [
+    "Robot nhỏ dùng servo",
+    "Bộ tưới cây tự động",
+    "Bảng thử nghiệm cảm biến"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "Đế mở rộng ESP32 DEVKIT V1 30 chân"
+    ],
+    "en": [
+     "ESP32 Expansion Board 30P DEVKIT V1 (ESP32S Shield)"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2027-01-02",
+     "evidence": "Bộ quét tìm thấy tại AliExpress: tìm theo từ khóa, lượt r20270102071946"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "AliExpress: tìm theo từ khóa: ESP32 Expansion Board 30P DEVKIT V1 (ESP32S Shield)",
+     "url": "https://www.aliexpress.com/item/1005005553236672.html",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.aliexpress.com/item/1005005553236672.html",
+     "title": "ESP32 Expansion Board 30P DEVKIT V1 (ESP32S Shield)",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2027-01-02"
+    }
+   ],
+   "scan": {
+    "runId": "r20270102071946",
+    "sourceId": "aliexpress-tu-khoa"
    }
   },
   {
@@ -21765,6 +22247,168 @@
    }
   },
   {
+   "id": "sc-firefly-r3572a-sbc-and-icore-3572q38-som-rockchip-rk3572-b969",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Máy tính nhúng Firefly R3572A và module ICORE-3572Q38",
+   "nameEn": "Firefly R3572A SBC and ICORE-3572Q38 SoM (Rockchip RK3572)",
+   "codes": [
+    "R3572A",
+    "ICORE-3572Q38"
+   ],
+   "modelRefs": [
+    "RK3572"
+   ],
+   "brand": "Firefly",
+   "chip": "",
+   "topics": [
+    "AI & thị giác máy"
+   ],
+   "group": "AI & thị giác máy",
+   "summary": "Bo máy tính và module lõi 38×38 mm dùng chip Rockchip RK3572, có bộ xử lý AI 4 TOPS và RAM tối đa 16GB.",
+   "summaryNote": "Tự động thêm từ CNX Software (RSS). Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Bo máy tính và module lõi 38×38 mm dùng chip Rockchip RK3572, có bộ xử lý AI 4 TOPS và RAM tối đa 16GB.",
+   "viecDung": "Dùng làm máy tính nhúng xử lý hình ảnh và AI tại chỗ.",
+   "duAn": [
+    "Camera nhận diện vật thể",
+    "Máy chủ nhỏ trong nhà",
+    "Bộ điều khiển robot có camera"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "Máy tính nhúng Firefly R3572A và module ICORE-3572Q38"
+    ],
+    "en": [
+     "Firefly R3572A SBC and ICORE-3572Q38 SoM (Rockchip RK3572)"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2027-01-02",
+     "evidence": "Bộ quét tìm thấy tại CNX Software (RSS), lượt r20270102071946"
+    },
+    "announcedAt": {
+     "date": "2026-12-30",
+     "sourceUrl": "https://www.cnx-software.com/2026/12/30/firefly-rockchip-rk3572-hardware-38x38-mm-som-with-carrier-board-and-compact-edge-ai-sbc/",
+     "sourceLabel": "CNX Software (RSS)"
+    }
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "project",
+     "label": "CNX Software (RSS): Firefly R3572A SBC and ICORE-3572Q38 SoM (Rockchip RK3572)",
+     "url": "https://www.cnx-software.com/2026/12/30/firefly-rockchip-rk3572-hardware-38x38-mm-som-with-carrier-board-and-compact-edge-ai-sbc/",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.cnx-software.com/2026/12/30/firefly-rockchip-rk3572-hardware-38x38-mm-som-with-carrier-board-and-compact-edge-ai-sbc/",
+     "title": "Firefly R3572A SBC and ICORE-3572Q38 SoM (Rockchip RK3572)",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2027-01-02"
+    }
+   ],
+   "scan": {
+    "runId": "r20270102071946",
+    "sourceId": "cnx-software"
+   }
+  },
+  {
+   "id": "sc-flexible-qwiic-cable-female-jumper-4-pin-97c5",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Dây Qwiic mềm ra 4 đầu cái",
+   "nameEn": "Flexible Qwiic Cable - Female Jumper (4-pin)",
+   "codes": [],
+   "modelRefs": [],
+   "brand": "SparkFun",
+   "chip": "",
+   "topics": [
+    "RS485, CAN, UART & giao tiếp"
+   ],
+   "group": "RS485, CAN, UART & giao tiếp",
+   "summary": "Dây mềm một đầu Qwiic, đầu kia là 4 chân cái rời.",
+   "summaryNote": "Tự động thêm từ SparkFun: sản phẩm mới. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Dây mềm một đầu Qwiic, đầu kia là 4 chân cái rời.",
+   "viecDung": "Dùng nối module Qwiic với bo chỉ có hàng chân cắm.",
+   "duAn": [
+    "Nối cảm biến Qwiic vào Raspberry Pi",
+    "Nối màn hình I2C vào Arduino",
+    "Thử nhanh module I2C"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "$1.95",
+   "keywords": {
+    "vi": [
+     "Dây Qwiic mềm ra 4 đầu cái"
+    ],
+    "en": [
+     "Flexible Qwiic Cable - Female Jumper (4-pin)"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2027-01-02",
+     "evidence": "Bộ quét tìm thấy tại SparkFun: sản phẩm mới, lượt r20270102071946"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "maker",
+     "label": "SparkFun: sản phẩm mới: Flexible Qwiic Cable - Female Jumper (4-pin)",
+     "url": "https://www.sparkfun.com/flexible-qwiic-cable-female-jumper-4-pin.html",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.sparkfun.com/flexible-qwiic-cable-female-jumper-4-pin.html",
+     "title": "Flexible Qwiic Cable - Female Jumper (4-pin)",
+     "fields": [
+      "tên",
+      "giá"
+     ],
+     "checkedAt": "2027-01-02"
+    }
+   ],
+   "scan": {
+    "runId": "r20270102071946",
+    "sourceId": "sparkfun-new"
+   }
+  },
+  {
    "id": "sc-flipper-one-pocket-linux-computer-rk3576-ce3f",
    "kind": "component",
    "status": "published",
@@ -22798,6 +23442,85 @@
    "scan": {
     "runId": "r20261223071936",
     "sourceId": "dientutuonglai"
+   }
+  },
+  {
+   "id": "sc-gnss-multi-band-l1-l2-surveying-antenna-tnc-top106-0fae",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Anten GNSS đo đạc L1/L2 TOP106 đầu TNC",
+   "nameEn": "GNSS Multi-Band L1/L2 Surveying Antenna - TNC (TOP106)",
+   "codes": [
+    "TOP106"
+   ],
+   "modelRefs": [],
+   "brand": "",
+   "chip": "",
+   "topics": [
+    "RF, LoRa, Zigbee & anten"
+   ],
+   "group": "RF, LoRa, Zigbee & anten",
+   "summary": "Anten thu tín hiệu định vị vệ tinh hai băng L1/L2, đầu nối TNC, loại dùng cho đo đạc.",
+   "summaryNote": "Tự động thêm từ SparkFun: sản phẩm mới. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Anten thu tín hiệu định vị vệ tinh hai băng L1/L2, đầu nối TNC, loại dùng cho đo đạc.",
+   "viecDung": "Dùng với bộ thu GNSS RTK để đo vị trí chính xác hơn.",
+   "duAn": [
+    "Trạm gốc RTK",
+    "Đo ranh giới đất",
+    "Dẫn đường máy nông nghiệp"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "$199.95",
+   "keywords": {
+    "vi": [
+     "Anten GNSS đo đạc L1/L2 TOP106 đầu TNC"
+    ],
+    "en": [
+     "GNSS Multi-Band L1/L2 Surveying Antenna - TNC (TOP106)"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2027-01-02",
+     "evidence": "Bộ quét tìm thấy tại SparkFun: sản phẩm mới, lượt r20270102071946"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "maker",
+     "label": "SparkFun: sản phẩm mới: GNSS Multi-Band L1/L2 Surveying Antenna - TNC (TOP106)",
+     "url": "https://www.sparkfun.com/gnss-multi-band-l1-l2-surveying-antenna-tnc-top106.html",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.sparkfun.com/gnss-multi-band-l1-l2-surveying-antenna-tnc-top106.html",
+     "title": "GNSS Multi-Band L1/L2 Surveying Antenna - TNC (TOP106)",
+     "fields": [
+      "tên",
+      "giá"
+     ],
+     "checkedAt": "2027-01-02"
+    }
+   ],
+   "scan": {
+    "runId": "r20270102071946",
+    "sourceId": "sparkfun-new"
    }
   },
   {
@@ -24281,6 +25004,84 @@
    }
   },
   {
+   "id": "sc-grove-light-sensor-p-v1-1-ls06-s-phototransistor-0b06",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Cảm biến ánh sáng Grove Light Sensor (P) v1.1",
+   "nameEn": "Grove - Light Sensor (P) v1.1 - LS06-S Phototransistor",
+   "codes": [],
+   "modelRefs": [
+    "LS06-S"
+   ],
+   "brand": "Seeed Studio",
+   "chip": "",
+   "topics": [
+    "Cảm biến & đo lường"
+   ],
+   "group": "Cảm biến & đo lường",
+   "summary": "Cảm biến độ sáng dùng quang transistor LS06-S, chuẩn cắm Grove, dùng được với Arduino.",
+   "summaryNote": "Tự động thêm từ Seeed Studio: sản phẩm mới. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Cảm biến độ sáng dùng quang transistor LS06-S, chuẩn cắm Grove, dùng được với Arduino.",
+   "viecDung": "Dùng để biết trời sáng hay tối, so độ sáng trong phòng.",
+   "duAn": [
+    "Đèn ngủ tự bật khi tối",
+    "Rèm tự đóng mở theo nắng",
+    "Báo phòng quên tắt đèn"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "Cảm biến ánh sáng Grove Light Sensor (P) v1.1"
+    ],
+    "en": [
+     "Grove - Light Sensor (P) v1.1 - LS06-S Phototransistor"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2027-01-02",
+     "evidence": "Bộ quét tìm thấy tại Seeed Studio: sản phẩm mới, lượt r20270102071946"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "maker",
+     "label": "Seeed Studio: sản phẩm mới: Grove - Light Sensor (P) v1.1 - LS06-S Phototransistor",
+     "url": "https://seeedstudio.com/Grove-Light-Sensor-P-v1-1-p-2693.html",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://seeedstudio.com/Grove-Light-Sensor-P-v1-1-p-2693.html",
+     "title": "Grove - Light Sensor (P) v1.1 - LS06-S Phototransistor",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2027-01-02"
+    }
+   ],
+   "scan": {
+    "runId": "r20270102071946",
+    "sourceId": "seeed-new"
+   }
+  },
+  {
    "id": "sc-grove-light-sensor-v1-2-ls06-s-26cf",
    "kind": "component",
    "status": "published",
@@ -25145,6 +25946,89 @@
    }
   },
   {
+   "id": "sc-heltec-rc32-68-wi-fi-halow-board-3970",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Bo Wi-Fi HaLow tầm xa Heltec RC32-68",
+   "nameEn": "Heltec RC32-68 Wi-Fi HaLow board",
+   "codes": [
+    "RC32-68"
+   ],
+   "modelRefs": [],
+   "brand": "Heltec",
+   "chip": "",
+   "topics": [
+    "RF, LoRa, Zigbee & anten"
+   ],
+   "group": "RF, LoRa, Zigbee & anten",
+   "summary": "Bo ESP32-S3 kèm chip Wi-Fi HaLow Morse Micro MM6108, có bản 868MHz và 915MHz. Nạp được phần mềm mở HaLowRouter để nối mạng tầm xa.",
+   "summaryNote": "Tự động thêm từ CNX Software (RSS). Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Bo ESP32-S3 kèm chip Wi-Fi HaLow Morse Micro MM6108, có bản 868MHz và 915MHz. Nạp được phần mềm mở HaLowRouter để nối mạng tầm xa.",
+   "viecDung": "Dùng một cặp để nối mạng giữa hai nơi cách xa nhau. Cần chọn băng tần được phép ở nơi sử dụng.",
+   "duAn": [
+    "Nối mạng ra chòi vườn",
+    "Camera ở cổng xa nhà",
+    "Trạm cảm biến ngoài ruộng"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "khoảng $45.99 (Amazon)",
+   "keywords": {
+    "vi": [
+     "Bo Wi-Fi HaLow tầm xa Heltec RC32-68"
+    ],
+    "en": [
+     "Heltec RC32-68 Wi-Fi HaLow board"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2027-01-02",
+     "evidence": "Bộ quét tìm thấy tại CNX Software (RSS), lượt r20270102071946"
+    },
+    "announcedAt": {
+     "date": "2026-12-30",
+     "sourceUrl": "https://www.cnx-software.com/2026/12/30/open-source-wi-fi-halow-router-firmware-targets-heltec-rc32-68-and-xiao-esp32s3-platforms/",
+     "sourceLabel": "CNX Software (RSS)"
+    }
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "project",
+     "label": "CNX Software (RSS): Heltec RC32-68 Wi-Fi HaLow board",
+     "url": "https://www.cnx-software.com/2026/12/30/open-source-wi-fi-halow-router-firmware-targets-heltec-rc32-68-and-xiao-esp32s3-platforms/",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.cnx-software.com/2026/12/30/open-source-wi-fi-halow-router-firmware-targets-heltec-rc32-68-and-xiao-esp32s3-platforms/",
+     "title": "Heltec RC32-68 Wi-Fi HaLow board",
+     "fields": [
+      "tên",
+      "giá"
+     ],
+     "checkedAt": "2027-01-02"
+    }
+   ],
+   "scan": {
+    "runId": "r20270102071946",
+    "sourceId": "cnx-software"
+   }
+  },
+  {
    "id": "sc-hifi-esp32-from-sonocotta-0608",
    "kind": "component",
    "status": "published",
@@ -25463,6 +26347,85 @@
    "scan": {
     "runId": "r20261230071951",
     "sourceId": "cnx-software"
+   }
+  },
+  {
+   "id": "sc-hlk-20d2412-92a2",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Module nguồn cách ly Hi-Link HLK-20D2412",
+   "nameEn": "HLK-20D2412",
+   "codes": [
+    "HLK-20D2412"
+   ],
+   "modelRefs": [],
+   "brand": "Hi-Link",
+   "chip": "",
+   "topics": [
+    "Nguồn AC–DC & cách ly"
+   ],
+   "group": "Nguồn AC–DC & cách ly",
+   "summary": "Module nguồn DC-DC cách ly 1.5kV, vào 9–36V, ra 12V 1.66A, công suất 20W.",
+   "summaryNote": "Tự động thêm từ LCSC: tìm theo từ khóa. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Module nguồn DC-DC cách ly 1.5kV, vào 9–36V, ra 12V 1.66A, công suất 20W.",
+   "viecDung": "Dùng lấy nguồn 12V ổn định, tách nhiễu giữa nguồn vào và mạch.",
+   "duAn": [
+    "Nguồn 12V cho mạch trên xe tải 24V",
+    "Cấp nguồn cách ly cho mạch RS485",
+    "Nguồn thiết bị chạy ắc quy"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "từ $8.4621 (hết hàng)",
+   "keywords": {
+    "vi": [
+     "Module nguồn cách ly Hi-Link HLK-20D2412"
+    ],
+    "en": [
+     "HLK-20D2412"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2027-01-02",
+     "evidence": "Bộ quét tìm thấy tại LCSC: tìm theo từ khóa, lượt r20270102071946"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "LCSC: tìm theo từ khóa: HLK-20D2412",
+     "url": "https://www.lcsc.com/product-detail/Power-Modules_HI-LINK-HLK-20D2412_C2761165.html",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.lcsc.com/product-detail/Power-Modules_HI-LINK-HLK-20D2412_C2761165.html",
+     "title": "HLK-20D2412",
+     "fields": [
+      "tên",
+      "giá"
+     ],
+     "checkedAt": "2027-01-02"
+    }
+   ],
+   "scan": {
+    "runId": "r20270102071946",
+    "sourceId": "lcsc-tu-khoa"
    }
   },
   {
@@ -34874,6 +35837,85 @@
    }
   },
   {
+   "id": "sc-mini560-pro-5a-dc-dc-step-down-buck-module-3-3v-5v-9v-12v-bc7d",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Mạch hạ áp Mini560 Pro 5A",
+   "nameEn": "Mini560 Pro 5A DC-DC Step Down Buck Module (3.3V/5V/9V/12V)",
+   "codes": [],
+   "modelRefs": [
+    "Mini560",
+    "Pro 5A"
+   ],
+   "brand": "",
+   "chip": "",
+   "topics": [
+    "DC–DC hạ áp/tăng áp"
+   ],
+   "group": "DC–DC hạ áp/tăng áp",
+   "summary": "Mạch hạ áp nhỏ, dòng 5A theo tên sản phẩm, có các bản ra 3.3V, 5V, 9V, 12V.",
+   "summaryNote": "Tự động thêm từ AliExpress: tìm theo từ khóa. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Mạch hạ áp nhỏ, dòng 5A theo tên sản phẩm, có các bản ra 3.3V, 5V, 9V, 12V.",
+   "viecDung": "Dùng cấp nguồn khỏe cho mạch điều khiển từ pin hoặc nguồn cao hơn.",
+   "duAn": [
+    "Nguồn 5V cho Raspberry Pi trên robot",
+    "Cấp điện dây LED 5V",
+    "Nguồn servo cho tay máy"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "Mạch hạ áp Mini560 Pro 5A"
+    ],
+    "en": [
+     "Mini560 Pro 5A DC-DC Step Down Buck Module (3.3V/5V/9V/12V)"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2027-01-02",
+     "evidence": "Bộ quét tìm thấy tại AliExpress: tìm theo từ khóa, lượt r20270102071946"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "AliExpress: tìm theo từ khóa: Mini560 Pro 5A DC-DC Step Down Buck Module (3.3V/5V/9V/12V)",
+     "url": "https://www.aliexpress.com/item/1005005766969893.html",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.aliexpress.com/item/1005005766969893.html",
+     "title": "Mini560 Pro 5A DC-DC Step Down Buck Module (3.3V/5V/9V/12V)",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2027-01-02"
+    }
+   ],
+   "scan": {
+    "runId": "r20270102071946",
+    "sourceId": "aliexpress-tu-khoa"
+   }
+  },
+  {
    "id": "sc-mo-han-co-man-hinh-lcd-hien-thi-908dr-80w-41eb",
    "kind": "component",
    "status": "published",
@@ -36600,6 +37642,86 @@
    }
   },
   {
+   "id": "sc-mpx53dp-cam-bien-ap-suat-0-50kpa-542f",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Cảm biến áp suất MPX53DP 0-50kPa",
+   "nameEn": "MPX53DP Cảm Biến Áp Suất 0~50kPa",
+   "codes": [
+    "MPX53DP"
+   ],
+   "modelRefs": [
+    "MPX53DP C"
+   ],
+   "brand": "",
+   "chip": "",
+   "topics": [
+    "Cảm biến & đo lường"
+   ],
+   "group": "Cảm biến & đo lường",
+   "summary": "Cảm biến áp suất, dải đo 0–50kPa.",
+   "summaryNote": "Tự động thêm từ ThegioiIC. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Cảm biến áp suất, dải đo 0–50kPa.",
+   "viecDung": "Dùng đo áp suất khí thấp trong mạch tự làm.",
+   "duAn": [
+    "Đo mức nước qua áp suất",
+    "Theo dõi áp lực ống khí",
+    "Báo tắc bộ lọc khí"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "Cảm biến áp suất MPX53DP 0-50kPa"
+    ],
+    "en": [
+     "MPX53DP Cảm Biến Áp Suất 0~50kPa"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2027-01-02",
+     "evidence": "Bộ quét tìm thấy tại ThegioiIC, lượt r20270102071946"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "ThegioiIC: MPX53DP Cảm Biến Áp Suất 0~50kPa",
+     "url": "https://www.thegioiic.com/mpx53dp-cam-bien-ap-suat-0-50kpa",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.thegioiic.com/mpx53dp-cam-bien-ap-suat-0-50kpa",
+     "title": "MPX53DP Cảm Biến Áp Suất 0~50kPa",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2027-01-02"
+    }
+   ],
+   "scan": {
+    "runId": "r20270102071946",
+    "sourceId": "thegioiic"
+   }
+  },
+  {
    "id": "sc-ms1100-voc-gas-sensor-module-0720",
    "kind": "component",
    "status": "published",
@@ -38259,6 +39381,90 @@
    }
   },
   {
+   "id": "sc-nucode-nu-54v-dk-nrf54l15-development-board-7e06",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Bo phát triển NUCODE NU-54V DK chip nRF54L15",
+   "nameEn": "NUCODE NU-54V DK (nRF54L15) development board",
+   "codes": [],
+   "modelRefs": [
+    "NU-54V",
+    "nRF54L15"
+   ],
+   "brand": "NUCODE",
+   "chip": "",
+   "topics": [
+    "Vi điều khiển & board"
+   ],
+   "group": "Vi điều khiển & board",
+   "summary": "Bo dùng module NU-54V với chip Nordic nRF54L15, hỗ trợ Bluetooth LE 6.0, Thread, Zigbee, Matter và NFC. Có sẵn mạch gỡ lỗi, cổng Qwiic, USB-C, 4 nút và 4 đèn LED.",
+   "summaryNote": "Tự động thêm từ CNX Software (RSS). Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Bo dùng module NU-54V với chip Nordic nRF54L15, hỗ trợ Bluetooth LE 6.0, Thread, Zigbee, Matter và NFC. Có sẵn mạch gỡ lỗi, cổng Qwiic, USB-C, 4 nút và 4 đèn LED.",
+   "viecDung": "Dùng để lập trình thiết bị không dây tiết kiệm điện bằng Arduino.",
+   "duAn": [
+    "Cảm biến cửa chạy pin",
+    "Nút bấm điều khiển nhà thông minh Matter",
+    "Thẻ NFC mở trang cấu hình thiết bị"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "48.000 KRW (khoảng $36), hãng đang tạm ngừng bán",
+   "keywords": {
+    "vi": [
+     "Bo phát triển NUCODE NU-54V DK chip nRF54L15"
+    ],
+    "en": [
+     "NUCODE NU-54V DK (nRF54L15) development board"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2027-01-02",
+     "evidence": "Bộ quét tìm thấy tại CNX Software (RSS), lượt r20270102071946"
+    },
+    "announcedAt": {
+     "date": "2027-01-02",
+     "sourceUrl": "https://www.cnx-software.com/2027/01/02/nucode-nu-54v-dk-nrf54l15-board-is-supported-by-an-open-source-zephyr-based-arduino-core/",
+     "sourceLabel": "CNX Software (RSS)"
+    }
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "project",
+     "label": "CNX Software (RSS): NUCODE NU-54V DK (nRF54L15) development board",
+     "url": "https://www.cnx-software.com/2027/01/02/nucode-nu-54v-dk-nrf54l15-board-is-supported-by-an-open-source-zephyr-based-arduino-core/",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.cnx-software.com/2027/01/02/nucode-nu-54v-dk-nrf54l15-board-is-supported-by-an-open-source-zephyr-based-arduino-core/",
+     "title": "NUCODE NU-54V DK (nRF54L15) development board",
+     "fields": [
+      "tên",
+      "giá"
+     ],
+     "checkedAt": "2027-01-02"
+    }
+   ],
+   "scan": {
+    "runId": "r20270102071946",
+    "sourceId": "cnx-software"
+   }
+  },
+  {
    "id": "sc-nvidia-jetson-orin-nano-super-developer-kit-9597",
    "kind": "component",
    "status": "published",
@@ -38412,6 +39618,88 @@
    "scan": {
     "runId": "r20261223071936",
     "sourceId": "lcsc-tu-khoa"
+   }
+  },
+  {
+   "id": "sc-olimex-esp32-p4-pc-70ec",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Bo máy tính mini Olimex ESP32-P4-PC",
+   "nameEn": "Olimex ESP32-P4-PC",
+   "codes": [
+    "ESP32-P4-PC"
+   ],
+   "modelRefs": [],
+   "brand": "Olimex",
+   "chip": "",
+   "topics": [
+    "Vi điều khiển & board"
+   ],
+   "group": "Vi điều khiển & board",
+   "summary": "Bo dùng ESP32-P4 của Olimex. Trong bài, bo chạy phần mềm giả lập mã nguồn mở ESPC386 để mở Windows 95, Windows 3.1, FreeDOS và trò chơi DOS.",
+   "summaryNote": "Tự động thêm từ CNX Software (RSS). Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Bo dùng ESP32-P4 của Olimex. Trong bài, bo chạy phần mềm giả lập mã nguồn mở ESPC386 để mở Windows 95, Windows 3.1, FreeDOS và trò chơi DOS.",
+   "viecDung": "Dùng để làm máy tính nhỏ, thử giả lập máy tính cũ và học lập trình ESP32-P4.",
+   "duAn": [
+    "Máy chơi game DOS",
+    "Máy tính Windows 95 mini trưng bày",
+    "Bảng điều khiển có màn hình"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "Bo máy tính mini Olimex ESP32-P4-PC"
+    ],
+    "en": [
+     "Olimex ESP32-P4-PC"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2027-01-02",
+     "evidence": "Bộ quét tìm thấy tại CNX Software (RSS), lượt r20270102071946"
+    },
+    "announcedAt": {
+     "date": "2026-12-30",
+     "sourceUrl": "https://www.cnx-software.com/2026/12/30/run-windows-95-freedos-dos-games-and-more-on-esp32-p4-pc-board-with-espc386-x86-emulator/",
+     "sourceLabel": "CNX Software (RSS)"
+    }
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "project",
+     "label": "CNX Software (RSS): Olimex ESP32-P4-PC",
+     "url": "https://www.cnx-software.com/2026/12/30/run-windows-95-freedos-dos-games-and-more-on-esp32-p4-pc-board-with-espc386-x86-emulator/",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.cnx-software.com/2026/12/30/run-windows-95-freedos-dos-games-and-more-on-esp32-p4-pc-board-with-espc386-x86-emulator/",
+     "title": "Olimex ESP32-P4-PC",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2027-01-02"
+    }
+   ],
+   "scan": {
+    "runId": "r20270102071946",
+    "sourceId": "cnx-software"
    }
   },
   {
@@ -41846,6 +43134,91 @@
    }
   },
   {
+   "id": "sc-raltron-rdt-series-piezo-transducers-2-khz-4-khz-6743",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Còi áp điện Raltron dòng RDT 2kHz và 4kHz",
+   "nameEn": "Raltron RDT series piezo transducers (2 kHz / 4 kHz)",
+   "codes": [
+    "RDT-4.000-1212-ZF-NS1",
+    "RDT-2.000-1212-ZF-NS1",
+    "RDT-4.000-1207-XE-NS1",
+    "RDT-4.000-1407-XE-NS1"
+   ],
+   "modelRefs": [],
+   "brand": "Raltron",
+   "chip": "",
+   "topics": [
+    "Mạch âm thanh, DAC & DSP"
+   ],
+   "group": "Mạch âm thanh, DAC & DSP",
+   "summary": "Bốn mẫu còi áp điện ít tốn điện, loại dán 12×12 mm và loại cắm lỗ 12 hoặc 14 mm, kêu ở 2kHz hoặc 4kHz, mức âm tối thiểu 70–85dB tùy mẫu và điện áp.",
+   "summaryNote": "Tự động thêm từ Electronics-Lab (RSS). Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Bốn mẫu còi áp điện ít tốn điện, loại dán 12×12 mm và loại cắm lỗ 12 hoặc 14 mm, kêu ở 2kHz hoặc 4kHz, mức âm tối thiểu 70–85dB tùy mẫu và điện áp.",
+   "viecDung": "Dùng phát tiếng bíp báo hiệu; cần mạch tạo xung để còi kêu.",
+   "duAn": [
+    "Chuông báo hết giờ",
+    "Còi báo cửa mở",
+    "Tiếng bíp cho thiết bị đo"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "Còi áp điện Raltron dòng RDT 2kHz và 4kHz"
+    ],
+    "en": [
+     "Raltron RDT series piezo transducers (2 kHz / 4 kHz)"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2027-01-02",
+     "evidence": "Bộ quét tìm thấy tại Electronics-Lab (RSS), lượt r20270102071946"
+    },
+    "announcedAt": {
+     "date": "2027-01-01",
+     "sourceUrl": "https://www.electronics-lab.com/news/raltron-adds-four-low-power-piezo-transducers-to-rdt-series/",
+     "sourceLabel": "Electronics-Lab (RSS)"
+    }
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "project",
+     "label": "Electronics-Lab (RSS): Raltron RDT series piezo transducers (2 kHz / 4 kHz)",
+     "url": "https://www.electronics-lab.com/news/raltron-adds-four-low-power-piezo-transducers-to-rdt-series/",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.electronics-lab.com/news/raltron-adds-four-low-power-piezo-transducers-to-rdt-series/",
+     "title": "Raltron RDT series piezo transducers (2 kHz / 4 kHz)",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2027-01-02"
+    }
+   ],
+   "scan": {
+    "runId": "r20270102071946",
+    "sourceId": "electronics-lab"
+   }
+  },
+  {
    "id": "sc-raspberry-pi-5-8gb-5403",
    "kind": "component",
    "status": "published",
@@ -43828,6 +45201,164 @@
    ],
    "scan": {
     "runId": "r20261216071739",
+    "sourceId": "lcsc-tu-khoa"
+   }
+  },
+  {
+   "id": "sc-scd41-co2-temperature-humidity-i2c-sensor-modulefun-ac52",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Module cảm biến CO2, nhiệt độ, độ ẩm SCD41 ModuleFun",
+   "nameEn": "SCD41 CO2 Temperature Humidity I2C Sensor (ModuleFun)",
+   "codes": [],
+   "modelRefs": [
+    "SCD41"
+   ],
+   "brand": "ModuleFun",
+   "chip": "",
+   "topics": [
+    "Cảm biến & đo lường"
+   ],
+   "group": "Cảm biến & đo lường",
+   "summary": "Module dùng cảm biến Sensirion SCD41, đo CO2 400–5000 ppm cùng nhiệt độ và độ ẩm, giao tiếp I2C, cấp nguồn 2.4–5.5V.",
+   "summaryNote": "Tự động thêm từ Tindie: module cộng đồng. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Module dùng cảm biến Sensirion SCD41, đo CO2 400–5000 ppm cùng nhiệt độ và độ ẩm, giao tiếp I2C, cấp nguồn 2.4–5.5V.",
+   "viecDung": "Dùng để theo dõi độ thoáng khí trong phòng kín.",
+   "duAn": [
+    "Báo phòng ngủ bí khí",
+    "Quạt thông gió tự bật theo CO2",
+    "Theo dõi CO2 nhà kính trồng cây"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "$29.50",
+   "keywords": {
+    "vi": [
+     "Module cảm biến CO2, nhiệt độ, độ ẩm SCD41 ModuleFun"
+    ],
+    "en": [
+     "SCD41 CO2 Temperature Humidity I2C Sensor (ModuleFun)"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2027-01-02",
+     "evidence": "Bộ quét tìm thấy tại Tindie: module cộng đồng, lượt r20270102071946"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "Tindie: module cộng đồng: SCD41 CO2 Temperature Humidity I2C Sensor (ModuleFun)",
+     "url": "https://www.tindie.com/products/modulefun/scd41-co2-sensor-breakout/",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.tindie.com/products/modulefun/scd41-co2-sensor-breakout/",
+     "title": "SCD41 CO2 Temperature Humidity I2C Sensor (ModuleFun)",
+     "fields": [
+      "tên",
+      "giá"
+     ],
+     "checkedAt": "2027-01-02"
+    }
+   ],
+   "scan": {
+    "runId": "r20270102071946",
+    "sourceId": "tindie"
+   }
+  },
+  {
+   "id": "sc-scr410t-k03-pcb-7978",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Bo thử cảm biến tốc độ xoay Murata SCR410T-K03",
+   "nameEn": "SCR410T-K03-PCB",
+   "codes": [
+    "SCR410T-K03-PCB"
+   ],
+   "modelRefs": [],
+   "brand": "Murata",
+   "chip": "",
+   "topics": [
+    "Cảm biến & đo lường"
+   ],
+   "group": "Cảm biến & đo lường",
+   "summary": "Bo đánh giá cho cảm biến tốc độ xoay SCR410T-K03, dải ±300°/giây, giao tiếp SPI, nguồn 3–3.6V.",
+   "summaryNote": "Tự động thêm từ LCSC: tìm theo từ khóa. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Bo đánh giá cho cảm biến tốc độ xoay SCR410T-K03, dải ±300°/giây, giao tiếp SPI, nguồn 3–3.6V.",
+   "viecDung": "Dùng để thử đo tốc độ xoay trước khi đưa cảm biến vào mạch.",
+   "duAn": [
+    "Robot giữ thăng bằng",
+    "Giá camera chống rung",
+    "Đo góc quay của xe tự hành"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "từ $26.0854 (hết hàng)",
+   "keywords": {
+    "vi": [
+     "Bo thử cảm biến tốc độ xoay Murata SCR410T-K03"
+    ],
+    "en": [
+     "SCR410T-K03-PCB"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2027-01-02",
+     "evidence": "Bộ quét tìm thấy tại LCSC: tìm theo từ khóa, lượt r20270102071946"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "LCSC: tìm theo từ khóa: SCR410T-K03-PCB",
+     "url": "https://www.lcsc.com/product-detail/C21327487.html",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.lcsc.com/product-detail/C21327487.html",
+     "title": "SCR410T-K03-PCB",
+     "fields": [
+      "tên",
+      "giá"
+     ],
+     "checkedAt": "2027-01-02"
+    }
+   ],
+   "scan": {
+    "runId": "r20270102071946",
     "sourceId": "lcsc-tu-khoa"
    }
   },
@@ -47402,6 +48933,86 @@
    }
   },
   {
+   "id": "sc-sparkfun-iot-redboard-esp32-p4-esp32-c5-wifi-ble-6441",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Bo SparkFun IoT RedBoard ESP32-P4 và ESP32-C5",
+   "nameEn": "SparkFun IoT RedBoard - ESP32-P4 & ESP32-C5 (WiFi/BLE)",
+   "codes": [],
+   "modelRefs": [
+    "ESP32-P4",
+    "ESP32-C5"
+   ],
+   "brand": "SparkFun",
+   "chip": "",
+   "topics": [
+    "Vi điều khiển & board"
+   ],
+   "group": "Vi điều khiển & board",
+   "summary": "Bo phát triển kết hợp ESP32-P4 xử lý chính và ESP32-C5 lo Wi-Fi, Bluetooth.",
+   "summaryNote": "Tự động thêm từ SparkFun: sản phẩm mới. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Bo phát triển kết hợp ESP32-P4 xử lý chính và ESP32-C5 lo Wi-Fi, Bluetooth.",
+   "viecDung": "Dùng cho dự án cần xử lý mạnh kèm kết nối không dây.",
+   "duAn": [
+    "Bảng điều khiển nhà thông minh",
+    "Thiết bị xử lý âm thanh nối mạng",
+    "Bộ thu thập dữ liệu cảm biến"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "$49.95",
+   "keywords": {
+    "vi": [
+     "Bo SparkFun IoT RedBoard ESP32-P4 và ESP32-C5"
+    ],
+    "en": [
+     "SparkFun IoT RedBoard - ESP32-P4 & ESP32-C5 (WiFi/BLE)"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2027-01-02",
+     "evidence": "Bộ quét tìm thấy tại SparkFun: sản phẩm mới, lượt r20270102071946"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "maker",
+     "label": "SparkFun: sản phẩm mới: SparkFun IoT RedBoard - ESP32-P4 & ESP32-C5 (WiFi/BLE)",
+     "url": "https://www.sparkfun.com/sparkfun-iot-redboard-esp32-p4-esp32-c5-wifi-ble.html",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.sparkfun.com/sparkfun-iot-redboard-esp32-p4-esp32-c5-wifi-ble.html",
+     "title": "SparkFun IoT RedBoard - ESP32-P4 & ESP32-C5 (WiFi/BLE)",
+     "fields": [
+      "tên",
+      "giá"
+     ],
+     "checkedAt": "2027-01-02"
+    }
+   ],
+   "scan": {
+    "runId": "r20270102071946",
+    "sourceId": "sparkfun-new"
+   }
+  },
+  {
    "id": "sc-sparkfun-openlog-7981",
    "kind": "component",
    "status": "published",
@@ -48431,6 +50042,85 @@
    }
   },
   {
+   "id": "sc-starflo-12v-dc-80psi-4lpm-self-priming-diaphragm-water-pump-5372",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Bơm màng tự mồi STARFLO 12V 80PSI 4 lít/phút",
+   "nameEn": "STARFLO 12V DC 80PSI 4LPM Self Priming Diaphragm Water Pump",
+   "codes": [],
+   "modelRefs": [
+    "STARFLO 12V",
+    "DC 80PSI"
+   ],
+   "brand": "STARFLO",
+   "chip": "",
+   "topics": [
+    "DIY chế tạo máy"
+   ],
+   "group": "DIY chế tạo máy",
+   "summary": "Bơm màng 12VDC tự hút nước, áp 80PSI, lưu lượng 4 lít/phút, dùng cho bình phun nông nghiệp.",
+   "summaryNote": "Tự động thêm từ AliExpress: tìm theo từ khóa. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Bơm màng 12VDC tự hút nước, áp 80PSI, lưu lượng 4 lít/phút, dùng cho bình phun nông nghiệp.",
+   "viecDung": "Dùng để hút và đẩy nước có áp, như phun tưới, phun rửa.",
+   "duAn": [
+    "Hệ phun sương sân vườn",
+    "Bình phun thuốc chạy ắc quy",
+    "Vòi rửa di động"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "Bơm màng tự mồi STARFLO 12V 80PSI 4 lít/phút"
+    ],
+    "en": [
+     "STARFLO 12V DC 80PSI 4LPM Self Priming Diaphragm Water Pump"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2027-01-02",
+     "evidence": "Bộ quét tìm thấy tại AliExpress: tìm theo từ khóa, lượt r20270102071946"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "AliExpress: tìm theo từ khóa: STARFLO 12V DC 80PSI 4LPM Self Priming Diaphragm Water Pump",
+     "url": "https://www.aliexpress.com/item/1005012908774744.html",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.aliexpress.com/item/1005012908774744.html",
+     "title": "STARFLO 12V DC 80PSI 4LPM Self Priming Diaphragm Water Pump",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2027-01-02"
+    }
+   ],
+   "scan": {
+    "runId": "r20270102071946",
+    "sourceId": "aliexpress-tu-khoa"
+   }
+  },
+  {
    "id": "sc-stc12c5204ad-35i-sop20-3968",
    "kind": "component",
    "status": "published",
@@ -48666,6 +50356,85 @@
    "scan": {
     "runId": "r20261216071739",
     "sourceId": "icdayroi"
+   }
+  },
+  {
+   "id": "sc-stm32g071rbt6-66c9",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Vi điều khiển STM32G071RBT6",
+   "nameEn": "STM32G071RBT6",
+   "codes": [
+    "STM32G071RBT6"
+   ],
+   "modelRefs": [],
+   "brand": "STMicroelectronics",
+   "chip": "",
+   "topics": [
+    "Vi điều khiển & board"
+   ],
+   "group": "Vi điều khiển & board",
+   "summary": "Vi điều khiển 32 bit ARM Cortex-M0+ 64MHz, 128KB Flash, 36KB RAM, 60 chân vào ra, có ADC và DAC 12 bit, vỏ LQFP-64.",
+   "summaryNote": "Tự động thêm từ LCSC: tìm theo từ khóa. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Vi điều khiển 32 bit ARM Cortex-M0+ 64MHz, 128KB Flash, 36KB RAM, 60 chân vào ra, có ADC và DAC 12 bit, vỏ LQFP-64.",
+   "viecDung": "Dùng làm chip chính cho bo mạch tự thiết kế cần nhiều chân.",
+   "duAn": [
+    "Bộ điều khiển nhiều relay",
+    "Mạch đo nhiều cảm biến",
+    "Bàn phím nhiều phím"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "từ $2.2952",
+   "keywords": {
+    "vi": [
+     "Vi điều khiển STM32G071RBT6"
+    ],
+    "en": [
+     "STM32G071RBT6"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2027-01-02",
+     "evidence": "Bộ quét tìm thấy tại LCSC: tìm theo từ khóa, lượt r20270102071946"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "LCSC: tìm theo từ khóa: STM32G071RBT6",
+     "url": "https://www.lcsc.com/product-detail/microcontrollers-mcu-mpu-soc_stmicroelectronics-stm32g071rbt6_C432213.html",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.lcsc.com/product-detail/microcontrollers-mcu-mpu-soc_stmicroelectronics-stm32g071rbt6_C432213.html",
+     "title": "STM32G071RBT6",
+     "fields": [
+      "tên",
+      "giá"
+     ],
+     "checkedAt": "2027-01-02"
+    }
+   ],
+   "scan": {
+    "runId": "r20270102071946",
+    "sourceId": "lcsc-tu-khoa"
    }
   },
   {
@@ -51997,6 +53766,84 @@
    }
   },
   {
+   "id": "sc-tzt-dd4012sa-1a-5-40v-to-3v-12v-buck-converter-module-d471",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Mạch hạ áp mini DD4012SA 5-40V ra 3-12V 1A",
+   "nameEn": "TZT DD4012SA 1A 5-40V to 3V-12V Buck Converter Module",
+   "codes": [
+    "DD4012SA"
+   ],
+   "modelRefs": [],
+   "brand": "TZT",
+   "chip": "",
+   "topics": [
+    "DC–DC hạ áp/tăng áp"
+   ],
+   "group": "DC–DC hạ áp/tăng áp",
+   "summary": "Mạch hạ áp nhỏ, nhận 5–40V, ra mức 3–12V, dòng 1A theo tên sản phẩm.",
+   "summaryNote": "Tự động thêm từ AliExpress: tìm theo từ khóa. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Mạch hạ áp nhỏ, nhận 5–40V, ra mức 3–12V, dòng 1A theo tên sản phẩm.",
+   "viecDung": "Dùng lấy điện áp thấp từ ắc quy hoặc nguồn 12V, 24V.",
+   "duAn": [
+    "Cấp 5V cho Arduino từ ắc quy",
+    "Nguồn cảm biến trong tủ 24V",
+    "Cấp nguồn module thu phát trên xe"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "",
+   "keywords": {
+    "vi": [
+     "Mạch hạ áp mini DD4012SA 5-40V ra 3-12V 1A"
+    ],
+    "en": [
+     "TZT DD4012SA 1A 5-40V to 3V-12V Buck Converter Module"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2027-01-02",
+     "evidence": "Bộ quét tìm thấy tại AliExpress: tìm theo từ khóa, lượt r20270102071946"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "AliExpress: tìm theo từ khóa: TZT DD4012SA 1A 5-40V to 3V-12V Buck Converter Module",
+     "url": "https://www.aliexpress.com/item/1005005269976021.html",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.aliexpress.com/item/1005005269976021.html",
+     "title": "TZT DD4012SA 1A 5-40V to 3V-12V Buck Converter Module",
+     "fields": [
+      "tên"
+     ],
+     "checkedAt": "2027-01-02"
+    }
+   ],
+   "scan": {
+    "runId": "r20270102071946",
+    "sourceId": "aliexpress-tu-khoa"
+   }
+  },
+  {
    "id": "sc-ucc14130qdwnrq1-0718",
    "kind": "component",
    "status": "published",
@@ -54215,6 +56062,91 @@
    }
   },
   {
+   "id": "sc-waveshare-esp32-c5-relay-1ch-u-din-rail-relay-b089",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Relay Wi-Fi 1 kênh gắn ray DIN Waveshare ESP32-C5-Relay-1CH-U",
+   "nameEn": "Waveshare ESP32-C5-Relay-1CH-U DIN rail relay",
+   "codes": [
+    "ESP32-C5-Relay-1CH-U"
+   ],
+   "modelRefs": [
+    "ESP32-C5-Relay-1CH"
+   ],
+   "brand": "Waveshare",
+   "chip": "",
+   "topics": [
+    "Relay, timer & logic điều khiển"
+   ],
+   "group": "Relay, timer & logic điều khiển",
+   "summary": "Relay 1 kênh 10A/250VAC hoặc 10A/30VDC, dùng ESP32-C5 có Wi-Fi 6 hai băng tần, Bluetooth, Zigbee/Thread và RS485 cách ly. Cấp nguồn 5–36VDC.",
+   "summaryNote": "Tự động thêm từ CNX Software (RSS). Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Relay 1 kênh 10A/250VAC hoặc 10A/30VDC, dùng ESP32-C5 có Wi-Fi 6 hai băng tần, Bluetooth, Zigbee/Thread và RS485 cách ly. Cấp nguồn 5–36VDC.",
+   "viecDung": "Dùng để bật tắt một thiết bị trong tủ điện từ xa qua Wi-Fi hoặc RS485.",
+   "duAn": [
+    "Bật tắt bơm nước từ xa",
+    "Hẹn giờ đèn sân vườn",
+    "Điều khiển quạt thông gió tủ điện"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "$20.99",
+   "keywords": {
+    "vi": [
+     "Relay Wi-Fi 1 kênh gắn ray DIN Waveshare ESP32-C5-Relay-1CH-U"
+    ],
+    "en": [
+     "Waveshare ESP32-C5-Relay-1CH-U DIN rail relay"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2027-01-02",
+     "evidence": "Bộ quét tìm thấy tại CNX Software (RSS), lượt r20270102071946"
+    },
+    "announcedAt": {
+     "date": "2026-12-31",
+     "sourceUrl": "https://www.cnx-software.com/2026/12/31/compact-esp32-c5-1-channel-din-rail-relay-combines-dual-band-wi-fi-6-and-rs485/",
+     "sourceLabel": "CNX Software (RSS)"
+    }
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "project",
+     "label": "CNX Software (RSS): Waveshare ESP32-C5-Relay-1CH-U DIN rail relay",
+     "url": "https://www.cnx-software.com/2026/12/31/compact-esp32-c5-1-channel-din-rail-relay-combines-dual-band-wi-fi-6-and-rs485/",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.cnx-software.com/2026/12/31/compact-esp32-c5-1-channel-din-rail-relay-combines-dual-band-wi-fi-6-and-rs485/",
+     "title": "Waveshare ESP32-C5-Relay-1CH-U DIN rail relay",
+     "fields": [
+      "tên",
+      "giá"
+     ],
+     "checkedAt": "2027-01-02"
+    }
+   ],
+   "scan": {
+    "runId": "r20270102071946",
+    "sourceId": "cnx-software"
+   }
+  },
+  {
    "id": "sc-waveshare-esp32-dev-kit-wroom-wrover-05d4",
    "kind": "component",
    "status": "published",
@@ -55426,6 +57358,88 @@
    "scan": {
     "runId": "r20261212071753",
     "sourceId": "seeed-new"
+   }
+  },
+  {
+   "id": "sc-xk-2412-24-ac-110v-220v-to-dc-24v-6a-switching-power-supply--e18e",
+   "kind": "component",
+   "status": "published",
+   "origin": "scan",
+   "nameVi": "Mạch nguồn xung 220VAC ra 24VDC XK-2412-24",
+   "nameEn": "XK-2412-24 AC 110V/220V to DC 24V 6A switching power supply board",
+   "codes": [
+    "XK-2412-24"
+   ],
+   "modelRefs": [
+    "AC 110V",
+    "DC 24V"
+   ],
+   "brand": "",
+   "chip": "",
+   "topics": [
+    "Nguồn AC–DC & cách ly"
+   ],
+   "group": "Nguồn AC–DC & cách ly",
+   "summary": "Mạch nguồn nhận điện AC 85–265V, ra 24VDC 4–6A, công suất 100W, có bảo vệ quá áp và quá dòng.",
+   "summaryNote": "Tự động thêm từ Tindie: module cộng đồng. Công dụng và dự án gợi ý do bộ quét viết theo loại linh kiện, chưa kiểm chứng thông số",
+   "congDung": "Mạch nguồn nhận điện AC 85–265V, ra 24VDC 4–6A, công suất 100W, có bảo vệ quá áp và quá dòng.",
+   "viecDung": "Dùng cấp nguồn 24V cho máy tự làm. Mạch trần có điện lưới nguy hiểm, phải đặt trong vỏ kín.",
+   "duAn": [
+    "Nguồn cho động cơ bước 24V",
+    "Nguồn máy bơm 24V",
+    "Nguồn đèn LED 24V"
+   ],
+   "function": "",
+   "principle": "",
+   "uses": "",
+   "examples": [],
+   "specs": [],
+   "price": "$11.00 (đang hết hàng)",
+   "keywords": {
+    "vi": [
+     "Mạch nguồn xung 220VAC ra 24VDC XK-2412-24"
+    ],
+    "en": [
+     "XK-2412-24 AC 110V/220V to DC 24V 6A switching power supply board"
+    ],
+    "zh": []
+   },
+   "image": {
+    "kind": "illustration",
+    "motif": "board",
+    "label": "Minh họa, không phải ảnh sản phẩm"
+   },
+   "dates": {
+    "discoveredAt": {
+     "date": "2027-01-02",
+     "evidence": "Bộ quét tìm thấy tại Tindie: module cộng đồng, lượt r20270102071946"
+    },
+    "announcedAt": null
+   },
+   "verification": "Tự động thêm từ nguồn, chưa xác minh thông số",
+   "difficulty": "",
+   "links": [
+    {
+     "type": "seller",
+     "label": "Tindie: module cộng đồng: XK-2412-24 AC 110V/220V to DC 24V 6A switching power supply board",
+     "url": "https://www.tindie.com/products/blinkingsilver/power-supply-module/",
+     "relevance": "chinh-xac"
+    }
+   ],
+   "sourceRecords": [
+    {
+     "url": "https://www.tindie.com/products/blinkingsilver/power-supply-module/",
+     "title": "XK-2412-24 AC 110V/220V to DC 24V 6A switching power supply board",
+     "fields": [
+      "tên",
+      "giá"
+     ],
+     "checkedAt": "2027-01-02"
+    }
+   ],
+   "scan": {
+    "runId": "r20270102071946",
+    "sourceId": "tindie"
    }
   },
   {
